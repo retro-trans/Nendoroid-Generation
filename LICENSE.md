@@ -17,6 +17,6 @@ link to https://github.com/retro-trans/Nendoroid-Generation, name the license, a
 ## Not covered
 
 - **The game.** *Nendoroid Generation*, its script, characters, music and artwork belong to their owners, including Bandai Namco and the
-  owners of the characters. The screenshots in `work/ui/` show that artwork. These licenses cover only our own work and give no rights to the game.
+  owners of the characters. The screenshots in `work/ui/` and the box cover in `docs/social-preview.png` show that artwork. These licenses cover only our own work and give no rights to the game.
 - **The font.** Noto Sans, in `tools/fonts/` and as drawn in the patch, stays under the SIL Open Font License 1.1. See
   [tools/fonts/README.md](tools/fonts/README.md).
