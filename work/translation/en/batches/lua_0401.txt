@@ -1,0 +1,210 @@
+401|If you had chosen one of them, only one person would have gotten hurt.
+402|Even if you did turn on each other afterwards.
+403|But you went and chose the path where all three of you get hurt. If that's not stupid, what is?
+404|That's not true.\n<Louise>'s answer wasn't wrong!
+405|That's right.\nWe're not the ones who are going to get hurt!
+406|We're going to beat up every last one of you!
+407|<Louise> learned {Explosion}!
+408|How's that? We win! Now do you understand? My answer was the right one!
+409|Answer...?\nWhat were we talking about again...?
+410|Huh?\nWhy am I in a place like this...?
+411|So this is another "I don't remember" thing? ...Haah. Never mind. Good work.
+412|This quiz was a mean one too, wasn't it?\nMy heart was pounding...
+413|I'm not sure "mean" is the word... What is <Illya> thinking, asking a question like that...?
+414|At this point, it looks like we'll just have to ask her ourselves... And to do that...
+415|Let's all head for the goal together!
+416|Yes, let's!
+417|What now?\nAnother quiz?
+418|<Millhiore>. I need to talk to you.\nCome over here for a moment.
+419|Me?\nWhat is it?
+420|I'm sure you don't know this, but those two have been saying nasty things behind your back.
+421|Wh-What did you say!?
+422|"She's got dog ears and a tail, it's weird." "She's too full of herself for a dog." It was really brutal.
+423|No...!\nHow could anyone say such things...!
+424|That's horrible...!\nI can't forgive this...!
+425|Wh-What's wrong, <Millhi>?
+426|This person told me that you two have been saying nasty things about me. And it made me so angry...!
+427|Nasty things about you!? Why would we ever do something like that...!
+428|It's horrible...!\nI absolutely can't forgive it...!
+429|I can't forgive these people for saying such a thing!!!
+430|Phew. So it's not us you're angry at.
+431|<Millhiore>, I took you for an honest, trusting girl. So why didn't you believe it about the nasty things they said?
+432|Was it because you trusted those two? Did you think they'd never say anything bad about you?
+433|No... I'm not perfect. It wouldn't be strange if there were things about me that they don't like.
+434|But... neither <Nanoha> nor <Louise> is the kind of person who would ever say such things behind my back!
+435|That's why what this person told me is a lie!
+436|I see... So you got angry that someone tried to deceive you.
+437|No, I didn't. I'm angry at the lie that slandered <Nanoha> and <Louise> by claiming they had said nasty things about me!
+438|<Millhi>...!\nYou did it for us...!
+439|You really do care about your friends, don't you... It makes me sick.
+440|<Illya>...!
+441|Hey! We're the ones who had something horrible done to us! Why are you the one getting angry!?
+442|Oh, that's right. As an apology, I'll let you blow off some steam. Go wild to your heart's content.
+443|We win!\nNow, please apologize for telling such a horrible lie!
+444|Huh? Um...?\nWhat lie...?
+445|Are you going to play dumb? If you're still not sorry, I'll just have to punish you some more!
+446|Eek! I'm sorry! I don't really get it, but please have mercy!!!
+447|Hmmm...\nDon't you think there really is something strange about this game?
+448|What do you mean by strange?
+449|I can't explain it very well... The three of us are supposed to clear the trials together, but it feels like the game wants us to fight each other...
+450|The last quiz was like that too.
+451|Now that you mention it, you're right... Then perhaps the trial is for the three of us to cooperate and not get into a fight?
+452|I see!\nI'm sure that's it!
+453|You really do look on the bright side of everything... Well, we may find some things out at the goal, so let's just go.
+454|Yeah!
+455|We won!\nThe victory is ours!
+456|This time we really did it!\n<Millhi>, <Louise>!
+457|Kh...!\nI didn't think you'd be this strong... I underestimated you a little...!
+458|DAMN IIIIT!!!\nYou'll pay for this!
+459|The next time we meet, I'm definitely going to make you cry!
+460|Something came out of Illya!? Hey, what is this all about!?
+461|A-A ghost!?\nWhat do we do, <Millhi>!?
+462|Huh!?\nWh-What should we do!?\nAn exorcism, maybe?
+463|Who are you calling a ghost!!! I'm an energy life-form! Don't lump me in with the paranormal!
+464|Wa... Wait, right... there... You toyed... with my body...! I won't... forgive you...!
+465|<Illya>!\nAre you okay!?
+466|Don't let her... get away...
+467|<Illya>, hang in there!
+468|See you later, then!\nBye-byeee!
+469|Hey!?\nWhat is going on here!?\nSomebody explain it to me!!!
+470|You people have the wrong idea, don't you?
+471|Um... What are you talking about?
+472|You think that I, noble as I am, was drawn in by the fun atmosphere and entered the game tournament on a whim, don't you?
+473|We don't think that.
+474|It seems I must fight you to clear up this misunderstanding.
+475|How does that make any sense!?
+476|I see you have a little skill.
+477|But don't get the wrong idea. I was playing here first, and then you people went and started a game tournament.
+478|Is that so?
+479|I'll forgive you this once, but play somewhere else next time.
+480|Sh-She left, didn't she...?
+481|What was that all about!?
+482|Congratulations! This is the goal. You're the first ones to make it here with all three members.
+483|Does that mean we're in first place!?
+484|We did it, <Millhi>, <Louise>!
+485|You had me with you, so of course we did!\n...Wait, no! Didn't you have something to ask <Illya>!?
+486|Oh, that's right!\nLook, <Illya>...\nThe thing is...
+487|It's too early to celebrate...\nThe game isn't over yet, after all.
+488|Huh!?\nBut you just said that this is the goal...
+489|Yes. This is the goal. But only one of you three can pass through it.
+490|Only one!?\nWe never heard about a rule like that!
+491|Of course not. I didn't tell you. But all the trials on the way here were meant to pick out the one of you who would win through.
+492|And yet you beat every trial and reached this place all three together... Which means I'll just have to make the choice here.
+493|To choose the one who survives.
+494|What do you mean, survives!? Are you going to give us another one of your stupid quizzes?
+495|This is the goal, so I'll get straight to the point.
+496|Fight each other, right here!\nAll three of you, friend against friend!
+497|Fight!?\nThe three of us!?
+498|That's right! And I'll declare the last one standing the champion!
+499|What do you mean, champion?
+500|Why!? We signed up for this game as a team of three, so why do we have to fight!? Why do we have to pick just one!?
+501|Why...?\nIsn't it obvious?\nBecause I want to see it.
+502|You want to see it?\nSee what...?
+503|You came all this way together, acting like such good friends. I want to see you fight, hurt each other and grieve!
+504|N-No...!\nThat's horrible...!
+505|Yes, yes. That's the kind of face I want to see more of. Now, fight! Until there's only one of you left!
+506|No way! We finally made it here, all three of us. Who's going to fight now!?
+507|That's right. Game tournaments are held so that everyone can smile.
+508|And yet you say you want to see us grieve... Illya, you are wrong!
+509|What's wrong with it? When I see your sad faces, it makes me smile. Isn't it a wonderful game?
+510|If you have a problem with that, I'll just make you fight by force.
+511|Bring it on. We'll beat you, and then the three of us are going to clear this game tournament together!
+512|How amusing! I can't wait to see what faces you'll make once I've knocked you off your high horse!
+513|We're not going to lose, no matter what!
+514|Tutturu♪ Mayushii has discovered a friend she's never seen before!
+515|I'm Mayushii☆.\nWho are you?
+516|Ah!\nCome here, come here!
+517|You had better get away from it.\nIt's dangerous.
+518|Whaaat? Really?\nMayushii is so surprised!
+519|Tch...! Who are you? I almost had her as my minion, and you got in my way!
+520|It talked!\nThat one just talked!
+521|Is there something wrong with talking!? You're making fun of me! I'll make you hurt for that!
+522|C-Calm down!\nI'm not making fun of you!
+523|You can't reason with that thing.\nLeave this to me.
+524|Um... And you are...?
+525|I'm <Dead Master>.
+526|Damn it!\nYou'll pay for thiiis!!!
+527|I don't even care to remember your face.
+528|Th-Thank you, <Dead Master>, for saving Mayushii.
+529|I have to thank you somehow.\nWhat would be good?
+530|Thank me, hm... Then I'd be glad if you came along with me for a while. I'm looking for something here.
+531|That's easy! What is it you're looking for? Is it something important?
+532|Yes. Something very important. It's hard to describe, but it's quite big, so I think we'll find it soon.
+533|Okay.\nThen let's look for it together!
+534|Thank you.\nI'm counting on you.
+535|<Dead Master> joined the party!
+536|This... cave...\nDark. Watch feet.
+537|Big rock block path.\nMoving rock is our job.
+538|Up ahead, there are stairs to underground.
+539|I'm hunting for treasure, but it's not that easy to find.
+540|If you find anything, let me know!
+541|Another dead end...\nI'd better be careful not to get stranded.
+542|Oh, no! Those girls are with a scary creature! I have to tell them!
+543|Heeey, everybody!\nIt's dangerous!\nRun awaaay!
+544|^{Nendoro Cave}
+545|Hmmmm...\nThere's nothing here either...
+546|How about over here?
+547|What's wrong, guma?\nDid you lose something, guma?\nGumako will help too, guma!
+548|Huh? Noooo.\nI didn't lose anything.
+549|Mayushii is searching for something.
+550|What are you searching for, guma?
+551|If it's a flower, Gumako has one, guma.
+552|Wow. What a pretty flower! Mayushii is deeply moved! But I'm not searching for a flower.
+553|Then what is it, guma?
+554|Actually, Mayushii doesn't know what she's searching for either.
+555|You're searching for something you don't know, guma? Then Gumako doesn't know either, guma.
+556|A little while ago, there was a big flash of light and a loud BOOM around here.
+557|So Mayushii is searching for whatever that was.
+558|So that's it, guma!\nThen Gumako will help too, guma!
+559|Really?♪\nBut didn't you have something to do, <Gumako>?
+560|Aah! That's right, guma! Gumako was on her way to offer a flower at the {Temple}, guma!
+561|Oh, I see.\nThen you'd better hurry♪
+562|You're right, guma.\nSorry I can't help, guma.
+563|Don't worry about it.\nSee you later! Tutturu♪
+564|See you, guma♪
+565|All right!\nMayushii will now continue her search♪
+566|Are you lost and in trouble? If you use a {Migratory Charm}, you can get home safely.
+567|Ugh... Uuugh...
+568|Dark, cramped places... scare me...
+569|Who are they? They've got guts, barging in here.
+570|Huh!? Um...? Are you misunderstanding something? Mayushii just wants to say that creature is scary, so you should run away.
+571|It seems you're a little too late to warn them. They're already being controlled.
+572|Being controlled?\nWhat do you mean...?
+573|Let's go!\nGet them!!!
+574|Whaaaat!?
+575|Damn it!\nYou'll pay for thiiis!!!
+576|I heard that same line a moment ago. Even small fry should put some thought into their parting lines.
+577|Ugh... Uugh...\nHuh...?\nWhat was I...?
+578|You seem to have come to your senses. If you don't want to go through that again, leave this place at once.
+579|I don't really get it, but...\nI'll do that.
+580|Ummm... What happened to those girls? What do you mean, they were being controlled?
+581|They were under mind control. Something was manipulating their hearts. The {Egoisters}.
+582|{Egoisters}?\nIs that what that scary creature was?
+583|Yes. {Egoisters} have a power that's like hypnosis. Once it takes hold of you, you'll do whatever they say.
+584|So that's why those girls suddenly attacked us. Now Mayushii understands.
+585|But why do the {Egoisters} do such horrible things? Mayushii doesn't understand it...
+586|Maybe they didn't like that I chased off one of their own. So they came to get back at me.
+587|Or maybe they want to get in the way of our search.
+588|No...\nThat's so mean...
+589|In that case, we can't run away, can we? We have to free the girls who are being controlled.
+590|Free them...!\nSo we're going to rescue them!
+591|Yes. As you just saw, a shock will break the mind control. I feel a little sorry for them, but it's better than having their hearts controlled.
+592|Yeah...\nYou're right...!
+593|And while we're at it, please help me with my search, too.
+594|Leave it to me!\nMayushii will do her best!
+595|I am a wandering dancer. I've come to tell you that a dance hall has opened nearby.
+596|About {"Dance Mode"}
+597|You can now choose {Dance Mode} from the top menu.
+598|In {Dance Mode}, you can watch your Nendoroids dance to the music.
+599|Now, without further ado... Allow me to perform a dance of mine that doubles as an explanation.
+600|To the music, you'll be dancing... Dance with everyone, oh what fun♪
+601|To the music, you'll be dancing... A great {Mood} makes you dance great♪
+602|To the music, you'll be dancing... Do it well and win a {Prize}, what a very tempting thing♪
+603|To the music, you'll be dancing... Even if you're bad at dancing, every try makes you improve♪
+604|Whew...\nIt's about time to say goodbye.\nI must be off to the next place.
+605|I am a wandering dancer. My mission is to spread the wonders of dance to all...
+606|<Rin Tohsaka> joined the party!
+607|(I'm getting a sinister vibe from this girl... Who is she...?)
+608|Hey, there's something I want to ask. Do you have any idea where this thing you're looking for is?
+609|Yes.\nIt's just a little further ahead.
+610|Really!?\nI'm so excited♪

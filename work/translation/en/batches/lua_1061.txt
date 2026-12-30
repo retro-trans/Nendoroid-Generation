@@ -1,0 +1,239 @@
+1061|Huh?\nGumako spaced out for a second there, guma...
+1062|A technique for controlling hearts...
+1063|I dunno what they were doing to you, but are you two okay?
+1064|I was so close, and you had to get in my way! Now I'll just shut you up first and then take control of your minds!
+1065|You're the ones who'll be shutting up! I'm not letting you strut around our Academy any longer!
+1066|We win, guma!\nNow, bad guy!\nTurn everyone back to normal, guma!
+1067|Tch! Don't go thinking you've won just because of this! I'll make you cry later!
+1068|The hostile forces have begun to flee.
+1069|While I was off with <Haruhi> and the others hunting for whoever made the {Statue of Smiles} cry, this place turned into THIS...
+1070|I got a bad feeling along the way and came back on my own. Looks like that was the right call.
+1071|You saved us, guma!\nThank you, <Arf>.
+1072|You don't have to thank me. More to the point, those guys are the reason the Academy's like this, right?
+1073|Let's go beat 'em, and fast!
+1074|Yeah!
+1075|<Gumako> finished her errand at the {Temple} and returned to {Nendoro Academy}.
+1076|Gumako's back, guma!
+1077|Now then, Gumako has to talk to everyone about the school festival, guma.
+1078|...Huh? What?
+1079|What's this, guma!? There are weird patterns all over, guma!? Is this graffiti, guma!?
+1080|But maybe there's a reason for it, guma. What could it be, guma? Gumako wants to know too, guma!
+1081|But what awaited <Gumako> was even worse graffiti than before! Who could have done this...? First, search the Academy!
+1082|I'm practicing my dancing.\nI wonder if I'm any good?
+1083|Why is something like this drawn here, guma? Is there some reason for it, guma?
+1084|...
+1085|Why won't you tell Gumako anything, guma? Then is it okay to clean it off, guma?
+1086|Clean it off...?\nThis graffiti...?
+1087|Oh. So it really was graffiti, guma. Then Gumako will clean it off, guma!
+1088|So you're defying the {Negacry Army}?
+1089|The {Negacry Army}...?\nWhat are you talking about, guma?
+1090|Rebels are to be arrested on the spot!
+1091|W-Wait a minute, gumaaa!
+1092|Gumako beat her up without thinking, guma! Are you okay, guma?
+1093|Huh...?\nWhat am I doing in a place like this? What have I been doing all this time?
+1094|Oh, nooo!!! Did you lose your memory, guma!? It might be Gumako's fault, guma! We're going to the nurse's office right now, guma!
+1095|Oh, <Yuki>!\nMust not do what, guma?\nIs it better not to move her, guma?
+1096|The nurse's office is dangerous. The room is under the control of the {Negacry Army}.
+1097|Under their control?
+1098|In addition, this entire Academy is under the control of the {Negacry Army}.
+1099|The {Negacry Army} again, guma? Gumako doesn't know what that is, guma.
+1100|An incident occurred in which the {Statue of Smiles}, the symbol of the Academy, changed to a crying face. Agitation spread among the students.
+1101|Whaaat!? The {Statue of Smiles} is crying, guma!? That's terrible, guma! What should we do, guma!?
+1102|With the Academy in chaos and full of agitated students, a group of monsters calling themselves the {Negacry Army} suddenly arrived.
+1103|They occupied the Academy, captured the students and are controlling their hearts.
+1104|Wh-Whaaaat!!? Doesn't that mean the Academy has been taken over, guma!?
+1105|That understanding is not incorrect.
+1106|This is terrible, guma!!!\nWe have to do something, guma!!!
+1107|By observing your actions, I have learned something.
+1108|A strong stimulus can free the hearts of the students who are being controlled.
+1109|So if we beat them up, we can turn everyone back to normal, guma!
+1110|Yes.\nThis person has in fact returned to her senses.
+1111|My heart was being controlled...!?\nI'm so scared!
+1112|Ah. She's gone, guma.
+1113|It is now possible to return the controlled students to normal.
+1114|Gumako gets it, guma! We just have to keep going like this and save everyone, guma! The graffiti can wait, guma!
+1115|Acknowledged.\nMission start.
+1116|Hm? You live in this manor?
+1117|Perfect timin'! I told the maid just now too, but we're done fixin' the {Elevator}!
+1118|...Well, it's not all fixed yet, so it only goes up to the {2nd Floor}...
+1119|I'll be back to fix it some more, so see you then!
+1120|The {Elevator} has been repaired. You can now go to the {2nd Floor}!
+1121|The answer is simple.
+1122|Because I do not like it.
+1123|Whaaat!? <Rider>, did you hate the Academy, guma!?
+1124|In this case, it is reasonable to assume that she is also under mind control.
+1125|This place is overflowing with joy and hope. I cannot leave such an eyesore alone.
+1126|For the sake of Lady <Negacry>.
+1127|Besides, it is fun to make friends fight each other like this.
+1128|You guys really do have nasty taste. I'll snap you out of it!
+1129|Tch! Not yet!\nWe haven't lost yet!
+1130|Whoa!?\nA monster came out of <Rider>, guma!
+1131|Confirmed that they are capable not only of mind control, but also of possession.
+1132|Not just hearts, they take over bodies too! Is there any dirty trick you people won't use!?
+1133|Say what you like!\nI'll make you cry if it's the last thing I do!
+1134|<Rider> joined the party!
+1135|Keh keh keh... You did well to make it this far. But this is where it ends.
+1136|I'm not like the small fry you've faced so far. I'm gonna make you bawl your eyes out right here! Better brace yourselves!!!
+1137|Time to make a run for it!!!
+1138|Aah! Wait!\nWe're coming too!
+1139|Hold it!\nAt least tell us how to turn the {Statue of Smiles} back!
+1140|<Arf> has left the party for now.
+1141|Come to think of it, what is the {Negacry Army} going to do after they take control of everyone, guma? Gumako has no idea, guma.
+1142|The ones who took over the Academy are probably in with whoever made the {Statue of Smiles} cry.
+1143|Seems like those guys like to watch other people cry and get angry.
+1144|They have peculiar tastes.
+1145|But they made the {Statue of Smiles} cry and took over this Academy. What they're hoping to get out of that sure is a mystery...
+1146|Ugh...\nWhat have I been doing...?
+1147|Are you okay, <Rider>, guma?\nDoes anything feel strange, guma?
+1148|Shouldn't you be resting? I mean, you were possessed by something weird.
+1149|Possessed...? Now that you mention it, a strange creature came along... They say it possessed me...!
+1150|And it made you fight us.
+1151|No...\nHow could that...!
+1152|Um, we'll beat up this {Negacry Army}, guma, so you get out of here, <Rider>, guma.
+1153|No. I will fight too. I cannot forgive them for doing such a thing. Please. Let me come with you!
+1154|When you put it like that, how can we say no...?
+1155|You're right, guma. Let's get rid of them together and free the Academy, guma!
+1156|I have found you...! That is the leader of the monsters who attacked the Academy and took control of us!
+1157|...Wait, him!\nHe came back!?
+1158|You know him, guma!?
+1159|Are you kidding!? He's the very one who made the {Statue of Smiles} cry!
+1160|It is darkest under the lamppost.
+1161|Last time I just dropped by, but this time's different. I've come to steal the smiles from this world, for Lady <Negacry>!
+1162|As one of the {Negacry Army}'s {Big Four}, <Barizogarn>!
+1163|The {Big Four} sounds really tough, guma! What do we do, guma!?
+1164|Don't you worry. We've already beaten him once. We won't lose this time either!
+1165|Don't flatter yourselves! I'm one of the {Big Four} now!
+1166|I'll pay you back for last time and crush you all while I'm at it!
+1167|You are the one who should not expect to get home unharmed after toying with our hearts and bodies. You will be punished right here!
+1168|Go ahead and try, if you think you can!!!
+1169|Oh, crap! I lost!!!\nThis is baaad!!!\nWhat do I dooooo!?
+1170|Stop making a fuss and turn everyone back to normal, guma!
+1171|Everyone? Oh, you mean the mind control! I forgot all about it, but who cares about that!?
+1172|WE care very much!
+1173|Confirmed that the hostile forces have fled.
+1174|He's amazing at running away, guma!
+1175|Huuuh...?\nWhat was I doing here again...?
+1176|It seems that everyone is back to normal, at least.
+1177|Thank goodness, guma!\nIt's our victory, guma!
+1178|Yeah, but we still have no clue how to turn the {Statue of Smiles} back...
+1179|What remains is the graffiti in the Academy.
+1180|The graffiti that won't come off, huh...? Now that you mention it, it wouldn't be strange if they were connected somehow.
+1181|So if we get rid of all the graffiti in the Academy that won't come off, the {Statue of Smiles} might go back to normal, guma!
+1182|I estimate that the probability is high. However, at present it cannot be removed.
+1183|I hear that the graffiti is filled with some sort of mysterious power. Then why don't we rely on a mysterious power too?
+1184|What do you mean by that?
+1185|I mean the {Holy Stone} in the {cave}. Rumor has it that the {Holy Stone} has a mysterious power.
+1186|The {Holy Stone} is said to be a crystallization of the Power of Smiles that supports this world.
+1187|It is said to be a sacred stone that naughty children cannot hold in their hands.
+1188|With the {Holy Stone}, we might even be able to clean off the graffiti that won't come off, guma! Let's go look for it now, guma!
+1189|Oh. That reminds me, I totally forgot about <Haruhi> and the others.
+1190|I'll go let those two know about this <Barizogarn> guy.
+1191|Sorry, but I'm counting on you to take care of the {Holy Stone}!
+1192|Now, let us look for the {Holy Stone}.
+1193|Eek! The {Negacry Army} is here too, guma! It's dangerous to get close, guma!
+1194|You know about us!?\nThen let's start with brute force!
+1195|Phew.\nWho'd have thought the {Negacry Army} would be here too, guma?
+1196|<Louise> joined the party!
+1197|It looks like you're not with those {Negacry Army} people.
+1198|Of course not. I came to look for the {Holy Stone} so we can remove some graffiti that won't come off.
+1199|In that case, lend me a hand!
+1200|Why, guma?
+1201|Because the {Negacry Army} is trying to destroy the {Holy Stone}!
+1202|But why!?
+1203|I don't know why, but they're after the {Holy Stone}. <Millhi> and the others are holding them off! I came to call for help!
+1204|So lend me a hand!
+1205|Gumako doesn't really get it, but okay, guma! Let's protect the {Holy Stone} together, guma!
+1206|Ah! <Millhi>!\nAre you all right!?\nI brought help!
+1207|We're here to help, guma! With Gumako around, you've got the strength of a hundred, guma!
+1208|Hello.
+1209|Is the {Holy Stone} safe?
+1210|You're a lifesaver, <Louise>! Actually, <Nanoha> is in trouble...! A strong person with a really big sword showed up...
+1211|So she's fighting all alone...!\nHonestly, she's so reckless...!
+1212|She's trying to keep them away from the {Holy Stone}... <Nanoha> is fighting up ahead. Please, let's hurry and help her!
+1213|Well? That's what happens when we get serious! Now do you understand which of us is stronger!?
+1214|The worst suits me just fine! No, it's the BEST! And that's why I'm gonna smash the {Holy Stone}!!!
+1215|No!\nPlease stop!!!
+1216|Ugh...!?\nUwaaaaaaaaaaah!!!!!
+1217|H-He disappeared...!?\nWhat's going on!?
+1218|Now Gumako remembers, guma! Naughty children can't touch the {Holy Stone}, guma!
+1219|So that's how it is. If they couldn't touch it, maybe we didn't have to worry at all.
+1220|<Nanoha Takamachi> and <Black Gold Saw> joined the party!
+1221|There she is!\nIt's <Nanoha>!
+1222|Are you all right, <Nanoha>!?
+1223|Thank you...!\nI'm okay...!
+1224|You're okay? You can still put on a brave face like that? You've got some spirit.
+1225|But holding it in isn't good for you. I'll play with you a little longer, so be honest with yourself.
+1226|Is that the one you were talking about, <Millhi>...?
+1227|Yes.\nThat's <Black Gold Saw>...\nShe's very strong...!
+1228|That's right. You're no match for me. Give up your useless struggle, and watch quietly while the {Holy Stone} is destroyed.
+1229|It looks like you're getting carried away, just because <Nanoha> can't get serious against someone whose heart is being controlled...
+1230|Are you saying she could win if she got serious? You're the ones getting carried away. I'll prove it to you right now.
+1231|Go ahead and try!\nWe're not going to lose!
+1232|We'll fight to the very end, for <Nanoha>'s sake, too!
+1233|We'll do our best, guma!
+1234|Sh-Shut up!!!\nWho gives a damn about that!!!
+1235|Ah. It came out, guma!
+1236|Aah! It came out!
+1237|Are you okay, <Black Gold Saw>?
+1238|Yeah... I hurt in all sorts of places, but somehow I feel refreshed...
+1239|My goal is to smash this {Holy Stone} thing!
+1240|I don't give a damn about fightin' you people!!!
+1241|Destroy the {Holy Stone}!? Why would you want to do such a horrible thing!?
+1242|This whole area's buzzin' with the dreams and hopes and joy that Lady <Negacry> hates!
+1243|And that {Holy Stone} seems to be the source of it all, so of course I'm gonna smash it!
+1244|There's no "of course" about it! You must never, ever destroy something precious to other people just because you don't like it!
+1245|When Lady <Negacry> sees you in shock because something precious to you got smashed, he'll be even happier!
+1246|And then it won't be just a dream for me, <Isekotz>, to skip right past the {Big Four} and become Lady <Negacry>'s right-hand man!
+1247|So in the end, you're just giving everyone trouble for your own sake! You're the worst!
+1248|The {Holy Stone} is amazing, guma! With this power, even graffiti that won't come off is sure to come off, guma!
+1249|Let's take it back right away and get rid of the graffiti, guma!
+1250|Before that, could you help us look for <Illya>?
+1251|<Illya>'s body was taken over by one of the {Negacry Army} too, and she ended up doing some bad things.
+1252|She got her body back, but she said she couldn't forgive the one who did it, and she left to find them and beat them up...
+1253|We were about to go after her, but then those guys from before came pouring in, and this is what happened.
+1254|Gumako is worried about <Illya>, guma... Then let's split up and look for her, guma!
+1255|I'll go together with <Nanoha>. It seems I did something horrible to her while my body was taken over.
+1256|Don't worry about it. But thank you! Let's look for <Illya> together!
+1257|<Illya>?\nIf it's her you want, she's collapsed right here.
+1258|Whaaat!?\nAre you okay, <Illya>!?
+1259|Now that's an unexpected way to find her.
+1260|She collapsed...?\nWhat happened?
+1261|Well, it looks like--
+1262|Was that...\nsomeone's stomach growling?
+1263|Yep. <Illya>'s. It looks like this girl got so hungry that she collapsed.
+1264|Now that you mention it, I don't think <Illya> ate anything after she woke up!
+1265|She said she was so angry that she couldn't swallow a thing...
+1266|I sort of know how she feels.
+1267|You don't remember being controlled, and all your strength and energy are drained, but you feel sort of angry.
+1268|Yes.\nI know that feeling well.
+1269|She was hungry, and angry...!?
+1270|<Nanoha Takamachi> has left the party for now.
+1271|<Haruhi Suzumiya> and <Black★Rock Shooter> joined the party!
+1272|From here on, this place is occupied by the {Negacry Army}! If you want to go any further, state your purpose!
+1273|You guys are everywhere, aren't you? You're like house dust.
+1274|Don't lump us in with dust! We're going to conquer this world! We're much worse than that! So, what did you come here for!?
+1275|We're looking for <Illya>. We don't know if she's here or not, though...
+1276|You're looking for someone!\nAll right, I'll get in your way!
+1277|It's amazing how much you love getting in other people's way.
+1278|They are consistent about that, at least.
+1279|We love it!\nSo let us get in your way!
+1280|Not a chance, of course!
+1281|That's <Black★Rock Shooter>. Could she be under control, too...?
+1282|What!? <Black Gold Saw>...!\nCould you be under control, too...?
+1283|If you're both on your guard against each other, then it looks like nobody's being controlled.
+1284|<Arf>! So you managed to meet up with everyone. Did you tell them about the {Statue of Smiles}?
+1285|Yeah, of course.\nBut what are you all doing in a place like this?
+1286|We're looking for <Illya>.\nHave you seen her?
+1287|Is somebody there?
+1288|Ah!? Um...!\nI-I'm sorry...!
+1289|What!?\nWh-What's wrong, <Sakura>!?
+1290|<Sakura Matou>? What's she doing here? And why did she run away?
+1291|I don't really understand it, but shouldn't we go after her?
+1292|Heh heh. Of course we should! I have a very strong feeling that this is going to be interesting!
+1293|That is your reason!?\nThen I have no choice but to come along as well...!
+1294|Hang on a sec. What about <Illya>? We can't just leave her like this, can we?
+1295|Leave that to me! I'll carry her to the Academy and let her rest.
+1296|I'll help too, Nanoha.
+1297|Thank you, everyone.
+1298|Sorry, <Nanoha>.\nBe careful on the way to the Academy.
+1299|You too, <Black★Rock Shooter>.\nWell, see you later!

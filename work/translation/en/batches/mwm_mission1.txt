@@ -1,0 +1,267 @@
+m1268|An outfit for Black★Rock Shooter only, designed for ease of movement.
+m1269|Sturdy armor woven from magic. An outfit for Saber only.
+m1270|A simple jet-black dress. An outfit for Dead Master only.
+m1271|A mage's outfit made of magic. An outfit for Nanoha only.
+m1272|An outfit for Fate only, made of magic to take advantage of high-speed movement.
+m1273|An outfit for Rider only that is both beautiful and mobile.
+m1274|The Magic Academy uniform, known for its cloak. An outfit for Louise only.
+m1275|An outfit for Black Gold Saw only that is both sexy and easy to move in.
+m1276|An outfit for Rin only, with a stylish cross as its accent.
+m1277|The Misaki High uniform. Shana's outfit.
+m1278|A sexy bikini that's just right for the seaside.
+m1279|The familiar outfit from PE class.
+m1280|A high school girl's outfit, fresh and pure.
+m1281|The outfit of a policewoman, who fights crime day after day.
+m1282|One cheer and you'll feel a hundred times better! A cute cheerleader outfit.
+m1283|If you got hurt, you'd want her to take care of you! Everyone's favorite, the nurse outfit.
+m1284|A maid outfit that makes you want to devote yourself to your master.
+m1285|A sexy leotard modeled on a rabbit. * {Downloadable Content}
+m1286|The uniform of the private Seisho Elementary School. For Nanoha only.
+m1287|A jacket-type school uniform.
+m1288|Clothes for exercise, designed for ease of movement.
+m1289|Fate's casual clothes, with a stylish yellow ribbon.
+m1290|The outfit of a shrine maiden, who fights evil spirits.
+m1291|An outfit for Gumako only, as stretchy and as firm as udon.
+m1292|An outfit for Haruhi only, with a shining brigade chief armband.
+m1293|An outfit for Yuki only. The North High uniform with a simple cardigan.
+m1294|A cosplay maid outfit that brings out all of your cuteness. For Mikuru only.
+m1295|An outfit for Arf only that specializes in ease of movement.
+m1296|Skeleton (White) outfit.
+m1297|Skeleton (Black) outfit.
+m1298|Skeleton (Red) outfit.
+m1299|The Homurahara Academy uniform, known for the ribbon on its chest. For Sakura only.
+m1300|A Chinese dress, known for its sexy slit.
+m1301|A swimsuit for students. Wear it and you'll be dying to go swimming.
+m1302|An outfit for women who fight in the office.
+m1303|A bikini that comes with cat ears to make it even cuter.
+m1304|The outfit of a nun, who has taken her vows and leads a life of abstinence.
+m1305|The outfit of a pirate, who sails the high seas in search of treasure.
+m1306|A dancer's outfit inspired by a swan.
+m1307|A sexy outfit for dancing with passion.
+m1308|The outfit of a cowgirl, who races across the wilderness with her horse.
+m1309|The outfit of Santa Claus, who hands out happiness on Christmas Eve.
+m1310|A dancer's outfit from a desert country that flourished long ago.
+m1311|The outfit of a flight attendant, who escorts you on your journey through the skies.
+m1312|The outfit of a matador, who fights bulls with style.
+m1313|The outfit of a cook, who lives to make delicious food.
+m1314|The outfit worn by soldiers heading for the battlefield.
+m1315|An idol's outfit that pursues cuteness to the limit.
+m1316|The outfit of a kunoichi, who carries out missions under cover of night.
+m1317|Every girl dreams of wearing this! A dress with a splendid design. * {Downloadable Content}
+m1318|An outfit for Illya only that keeps out the cold.
+m1319|Shrine garb with a distinctive design. An outfit for Reimu only.
+m1320|An outfit for enjoying festivals even more. * {Downloadable Content}
+m1321|A town girl's outfit. You can't help but want to protect her.
+m1322|A witch's outfit, mainly in black. For Marisa only.
+m1323|An outfit for Kurisu only, known for its red tie.
+m1324|A simple and adorable light-blue dress. An outfit for Mayuri only.
+m1325|Madoka's outfit.
+m1326|A yukata that includes the latest fashions, perfect for summer.
+m1327|An outfit that brings to mind the near future, made with cutting-edge technology and materials.
+m1328|The outfit of a race queen, the star of the racetrack.
+m1329|A caveman's outfit, made with the bare minimum of materials.
+m1330|Noble clothes that put cuteness front and center. An outfit for Remilia only.
+m1331|So intense it overwhelms anyone who sees it! The outfit for any gang boss. * {Downloadable Content}
+m1332|"The battlefield is the only life I know..." The outfit of a warrior who lives by the sword.
+m1333|A combat outfit fitted with every feature you need for battle.
+m1334|Mannequin outfit.
+m1335|Rabbit Monster outfit.
+m1336|Ghost Monster outfit.
+m1337|A dress both adorable and refined. An outfit for Millhiore only.
+m1338|Rabbit Monster, Black outfit.
+m1339|Rabbit Monster, White outfit.
+m1340|Ghost Monster, Purple outfit.
+m1341|Ghost Monster, White outfit.
+m1342|Striped pajamas.
+m1343|An elegant outfit made with plenty of the finest fur.
+m1344|An agent-style outfit that is both noble and cool.
+m1345|An outfit to wear to a party. Its bare shoulders make it sexy.
+m1346|An outfit said to be a favorite of the woman warriors who race across the battlefield.
+m1347|A modern and refined outfit that combines the cultures of West and East.
+m1348|A cosplay outfit that turns you into a sexy miniskirt cop.
+m1349|An outfit whose charm is its neat and tidy look.
+m1350|A waitress outfit that emphasizes the chest.
+m1351|Sturdy armor favored by the knights of the West.
+m1352|Straw outfit.
+m1353|Straw, Green outfit.
+m1354|Straw, Red outfit.
+m1355|One-Eyed Monster outfit.
+m1356|One-Eyed Monster, Blue outfit.
+m1357|One-Eyed Monster, Gold outfit.
+m1358|A sexy leotard modeled on a rabbit.
+m1359|Kokurei's outfit. A superb piece that is both elegant and durable.
+m1360|Papkina's outfit. It's made from a magic pumpkin and is sturdier than it looks.
+m1361|Isekotz's outfit. The design is comical, but it heightens magical power.
+m1362|Final Boss, Form 1 outfit.
+m1363|Final Boss, Form 2 outfit.
+m1364|The outfit of a chef, who lives to make delicious food.
+m1365|A sexy dress with an eye-catching flower on the chest. * {Downloadable Content}
+m1366|A casual outfit that's easy to move in.
+m1367|A tuxedo outfit that's perfect for parties.
+m1368|Wear it and you'll train both mind and body!? A karate uniform.
+m1369|The outfit of a bus guide, who keeps you company on long journeys.
+m1370|Devoted to cooking! A sushi chef's outfit.
+m1371|A business suit that will make your job hunt perfect!?
+m1372|Is that creepy look cute!? A yukata with a gothic lolita twist!
+m1373|A neat dress made even cuter.
+m1374|A striped swimsuit that makes you want to go to a southern island.
+m1375|A biker's outfit that makes you want to race down the highway.
+m1376|An army outfit, designed for mobility.
+m1377|A sleeveless and slightly sexy dress. * {Downloadable Content}
+m1378|A kimono outfit, graceful as a proper Japanese lady...
+m1379|A school uniform full of the bittersweet scent of youth.
+m1380|Does it make you feel smart? A doctor's outfit.
+m1381|A mysterious outfit that's black all over.
+m1382|Will wearing this make you hugely popular!? A comedian's outfit.
+m1383|An outfit modeled on a hero standing on the battlefield.
+m1384|You might have sweet dreams if you sleep in these!? Pajamas overflowing with cuteness.
+m1385|"I can live as long as I have my sword..." The rugged outfit of a ronin.
+m1386|A riding outfit that lets you ride your horse with elegance.
+m1387|You wouldn't want to meet this in the dark! A horrifying mummy outfit.
+m1388|An angel outfit with cute little wings.
+m1389|A little devil outfit that makes you look like you're up to no good.
+m1390|The folk costume of people who live in the great outdoors.
+m2106|Is that creepy look cute!? A yukata with a gothic lolita twist!
+m2167|Strange Rumors
+m2168|It seems that strange things are happening at Nendoro Academy.
+m2169|Investigate the strange rumors at the Academy!
+m2170|Strange Events at the Academy
+m2171|Some students suddenly started fighting! Somebody, please stop them!
+m2172|Investigate the strange events!
+m2173|On the Academy Roof
+m2174|There's a suspicious figure on the roof of the Academy... Could someone please look into it?
+m2175|Go to the roof of the Academy!!
+m2176|The Game Tournament Begins!
+m2177|A game tournament is being held in Nendoro Forest! If you're interested, please come and join in♪
+m2178|Get past the obstacles of the game tournament!
+m2179|The Best Friends Quiz?
+m2180|It's the main event of the game tournament, the Best Friends Quiz! Show us how strong your bonds are!
+m2181|Aim to win and clear the game tournament!
+m2182|Head for the Goal!
+m2183|It's not far to the goal now! All participants, please head for the goal together as good friends.
+m2184|Head for the goal!
+m2185|Treasure of Nendoro Cave
+m2186|They say there's an amazing treasure lying in Nendoro Cave. Why not go look into it?
+m2187|Investigate Nendoro Cave!
+m2188|The Battle for the Treasure!
+m2189|Looks like there's an uproar over some treasure. It's noisy, so could you put a stop to it?
+m2190|Search for the treasure lying in Nendoro Cave!
+m2191|What Is the Treasure?
+m2192|It looks like the one who started all the uproar went deep into the cave.
+m2193|Head for the depths of Nendoro Cave.
+m2194|Wishing for Smiles
+m2195|We're looking for something to present at the school festival. The theme is... "things that make you smile"♪
+m2196|Make something for the school festival!
+m2197|Where's the Fruit!?
+m2198|Someone is trying to keep all the fruit in Nendoro Forest for themselves! Please teach them a lesson!
+m2199|Gather fruit to make a delicious cake!
+m2200|A Wish to the Sacred Tree
+m2201|They say there's a scoundrel hurting the Sacred Tree in Nendoro Forest! Someone, find them!
+m2202|Go to the Sacred Tree!
+m2203|Trouble at Nendoro Academy
+m2204|More and more students are running wild at the Academy... Someone, please find out why!
+m2205|Investigate the trouble at the Academy.
+m2206|Suspicious Figures at the Academy
+m2207|Many suspicious figures have been seen in the Academy. For the safety of the school, could you investigate?
+m2208|Go after the suspicious figures in the Academy!
+m2209|In Search of the Holy Stone
+m2210|They say there's a mysterious stone called the Holy Stone in Nendoro Cave.
+m2211|Find the Holy Stone!
+m2212|The Black and Gold Swordswoman
+m2213|There's a scary-eyed swordswoman hiding deep in the cave... She's frightening, so please do something!
+m2214|Go and meet the swordswoman hiding in Nendoro Cave!
+m2215|The Negacry Army!!
+m2216|Monsters are gathering in Nendoro Forest! Somebody get rid of them!
+m2217|Go after the monsters gathered in Nendoro Forest!
+m2218|The Girl in Nendoro Forest
+m2219|I saw a girl going deep into Nendoro Forest all alone. I wonder if she's all right...
+m2220|Look for Sakura in Nendoro Forest!
+m2221|A Prayer at the Sacred Tree
+m2222|There's a suspicious army deep in Nendoro Forest... Please do something before they get up to no good!
+m2223|The Mysterious Witch
+m2224|I was looking for the Holy Stone in the cave when someone who looked like a witch picked a fight with me...
+m2225|Go to Nendoro Cave and look for the Holy Stone!
+m2226|The Power of the Eraser Stone
+m2227|There's more and more graffiti at the Academy...! Isn't there anyone who can do something about it?
+m2228|Erase the graffiti at the Academy!
+m2229|The Light in the Cave
+m2230|I was exploring the cave when I saw an amazing light! What could it have been...?
+m2231|Go find out about the amazing light in Nendoro Cave!
+m2232|Rumors of the Temple
+m2233|It's j-just a rumor, but it seems the Negacry Army has made the Temple its base. If you're interested, please go...
+m2234|Go to the Temple!
+m2235|Showdown! The Negacry Army
+m2236|It seems the r-rumor was true... There's a huge evil aura in the Temple...
+m2237|Go deep into the Temple!
+m2238|Door to an Unknown World
+m2239|Something strange is happening in the Temple!? Oh, God! Please save Nendoro World!
+m2240|Investigate what happened in the Temple!
+m2241|A Forest of Giants!?
+m2242|A forest of giants...? What does that mean...? And there are people going there...?
+m2243|Go to Real Forest!
+m2244|Beware of Fakes
+m2245|Somebody called Fate is playing pranks! Somebody stop her!
+m2246|Go after the fake Fate!
+m2247|Negacry Castle!
+m2248|A castle giving off an evil aura has been found beneath Real Forest! Please investigate it at once!!
+m2249|Go to Negacry Castle!
+m2250|Battle at Negacry Castle
+m2251|Lately I feel like my strength is draining away. Is it just my imagination? What... is happening?
+m2252|Win the battle against the Negacry Army!
+m2253|As Long as There Are Smiles
+m2254|I heard that there are people fighting the Negacry Army. Please do your best!
+m2255|Labyrinth in Another World
+m2256|It's j-just a rumor, but it seems a big labyrinth has appeared somewhere in this world!
+m2257|Explore the labyrinth that appeared in another world!
+m2258|With All Our Strength
+m2259|Have you h-heard of the Negacry Labyrinth? What a name... Where could it be...?
+m2260|Win the battle at the Negacry Labyrinth!
+m2261|A Vow of Smiles
+m2262|To those who are fighting somewhere: we are praying that everyone's smiles will return.
+m2263|Settle things once and for all!
+m2264|Main Mission 34
+m2265|Display the description of Main Mission 34 here.
+m2266|Display the goal of Main Mission 34 here.
+m2267|Main Mission 35
+m2268|Display the description of Main Mission 35 here.
+m2269|Display the goal of Main Mission 35 here.
+m2270|Item Collecting
+m2271|I dropped 2 Lucky Cards at the Academy... Somebody, please find them!
+m2272|Collect 2 Lucky Cards!
+m2273|Small Fry Battle!
+m2274|Skeletons are running wild at the Academy! Somebody get rid of them!
+m2275|Defeat 2 Skeletons!
+m2276|One Against a Hundred
+m2277|A suspicious army has appeared at the Academy!? Somebody get rid of them!
+m2278|Defeat the army of small fry!
+m2279|Missing Person
+m2280|My friend is lost. Somebody, please look for her!
+m2281|Look for the missing person!
+m2282|Showing Off Fashion
+m2283|Put on something that protects your chest... and come and meet me.
+m2284|Go to the dungeon in a certain outfit!
+m2285|Boss Battle
+m2286|The skeletons' boss has appeared! Please defeat it.
+m2287|Defeat the boss!
+m2288|Rescue
+m2289|My friend got lost in the dungeon... Please rescue her!
+m2290|Rescue the person lost deep in the dungeon!
+m2291|The Endless Corridor
+m2292|The Endless Corridor has appeared! Please go and investigate it!
+m2293|Investigate the Endless Corridor!
+m2294|Skeleton Extermination
+m2295|Skeletons are running wild at the Academy! Somebody, please teach them a lesson.
+m2296|Defeat 4 Skeletons!
+m2297|Monsters Living at the Academy
+m2298|Monsters are playing pranks at the Academy! Please teach them a lesson!
+m2299|Defeat 3 Wild Rabbits and 3 Four Eyes!
+m2300|Sailor Uniform's Challenge
+m2301|I'm said to be the strongest in the Academy, and I'm looking for someone brave enough to fight me.
+m2302|Win the battle against Sailor Uniform!
+m2303|Sailor Uniform's Second Challenge
+m2304|I lost last time, but I've trained, and now I'm back! I'll be waiting in the same classroom!
+m2305|Sailor Uniform's Third Challenge
+m2306|This is the final battle! I've finished my secret training! Come and get me!
+m2307|Stolen Student IDs
+m2308|A monster stole my student ID and my 2 friends' IDs too... Please get them back!
+m2309|Collect 3 Student IDs and give them to the client!

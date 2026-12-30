@@ -1,0 +1,230 @@
+831|Then {blueberries}. They're close to {eggplant} in color, too.
+832|{Blueberries} would be lovely.
+833|{Strawberries}, {melon} and {blueberries}. Such vivid colors. It sounds delicious...! Then let us go and look for them at once!
+834|{Strawberries} and {melon} and {blueberries}, huh? Kyaha! Now that's good to know♪
+835|Hweeeh! Wh-Wh-Wh-What is it, everyone...?
+836|This forest is off limits!\nLeave at once!
+837|Off limits...?\nWhy on earth is that?
+838|Because we want to give you trouble!
+839|That's the reason!?
+840|If you put it that plainly, I don't know what to say back... Hunyuu...
+841|Even so, we have no intention of backing down!
+842|Because we must make a cake!!!
+843|Then we'll just have to remove you by force!
+844|H-Hey, wait a minute!\nLet's all calm down first!
+845|It cannot be helped.\nWe accept your challenge!
+846|Hweh! <Saber> is raring to go, too...
+847|I cannot stray from my chosen path!\nFor the sake of the cake!!!
+848|Ow ow ow... Huh? What was I doing in a place like this again?
+849|Do you understand now?
+850|We have risen up for the sake of peace in this world, and the likes of you cannot stop us!
+851|Huh!?\nUm...?\nWhat are you talking about...?
+852|If you understand, then it is you who should leave at once!
+853|Y-Yes, ma'am!
+854|Ummm...\nCan I ask you something? Did we rise up for the sake of world peace?
+855|If you stretch the meaning, you could put it that way.
+856|But what was that just now? They said they made it off limits to give us trouble...
+857|Could it be that there is someone who does not want us to make a cake?
+858|Is there really anyone like that?\nI can't imagine who...
+859|You're right. It's hard to believe... Maybe something we'd never even think of is going on...
+860|Could it have something to do with the decrease in the Power of Smiles...?
+861|If they wish to give us trouble, they are certain to get in our way further ahead as well.
+862|That is all the more reason to press on. We must find out what they are really after. And besides--
+863|We need to make a cake, right?
+864|Exactly.\nLet us go, <Kurisu>, <Mikuru>!
+865|Oh, all right.
+866|O-Okay!
+867|Welcome home. I would like to inform you that a new room is now available.
+868|The room now available to you is the {Guest Room}. You may use it when you have guests.
+869|About {"Communication"}
+870|You can now choose {Communication} from the {top menu}.
+871|You can invite Nendoroids to the {Guest Room}, where you can talk to them and play minigames.
+872|A Nendoroid's {Mood} goes up or down depending on how the {Communication} turns out.
+873|Their {Mood} changes how they react to you, and can also increase the number of minigames you can play.
+874|I will let you know when a guest arrives.
+875|Now, please have a good rest and prepare for your next adventure.
+876|Oh?\nEveryone is gathered over there...\nWhat could they be doing?
+877|I've got nothing but a bad feeling about this, but let's go and see.
+878|I did it! At long last, the {strawberries} I have longed for are mine! Ah, how beautifully they shine!
+879|Wow, they look delicious!\nI'm so happy for you, <Saber>.
+880|Then let's head for the {Sacred Tree} deep in the forest!
+881|{Fruit}? It doesn't grow around here. Hmm... I think I saw some {melons} by the pond up north.
+882|I found them, <Kurisu>!\nThe {blueberries}!\nIsn't that wonderful!
+883|Huh?\nOh, yeah, I'm thrilled.
+884|By the way, in Nendoro World, fruit grows pretty much however it likes!
+885|Then let's start gathering them!
+886|Please stay away from that tree!
+887|First of all, we have obtained the {blueberries}! Isn't that wonderful, <Kurisu>!
+888|Huh? Yeah...\nThanks.
+889|Now we just need the {strawberries} and the {melon}. Let's all do our best to find them.
+890|Ah! I found it, <Mikuru>!\nA {melon}! Look!
+891|Oh, you're right.\nIt looks delicious.
+892|But I bet they're not just going to let us pick it...
+893|You there!\nLeave this place at once!
+894|It is a {melon}, <Mikuru>.\nIsn't that wonderful!
+895|Yes!\nThank you, <Saber>.
+896|That just leaves the {strawberries}. Let's look for them as we go.
+897|The {blueberries} are ready to pick! There's a {blueberry} tree just down this path.
+898|So you have shown yourselves...! Are you going to get in our way again!?
+899|Just out of curiosity, why can't we go near it?
+900|Because that tree is OUR tree!
+901|Oh, i-is it?
+902|...No, it isn't! This forest belongs to everyone! Not a single tree here is anybody's!
+903|Anyway, we won't let you have a single {blueberry}! Even if we have to use force!
+904|So much for logic or reason.
+905|It seems that you simply want to give us trouble after all... Then we shall fight you without holding back!
+906|Hweeeh, so we do end up fighting!?
+907|Now, tell us. Why were you trying to give us trouble?
+908|Give you trouble? Us...?\nWe wouldn't do that...
+909|You would not? Until a moment ago, you were trying to stop us from picking {blueberries}!
+910|{Blueberries}? Now that you mention it, I think someone told us to guard the {blueberries}...
+911|Wh-Who would tell you to do something like that?
+912|Ummm...\nI don't know who it was.
+913|You listened to someone you do not even know!? Why!?
+914|D-Don't get mad at me! I don't know why either! I'm going home now!
+915|Oh, they're gone. In the end, we didn't really find out anything. Haah.
+916|No. But we did find out that they don't really know what they were doing themselves.
+917|And also that somebody gave them orders...
+918|I do not know who it is, but we cannot lose to someone like that. Let us fight! And let us finish our cake!
+919|It sounds like something terrible is going on... Um, so... we're going to gather the {blueberries}, right?
+920|I knew it... So, what is it this time? Are you going to claim that the {melons} here belong to you?
+921|These {melons} are being targeted by pests! We have to exterminate those pests!
+922|Oh, is that what's happening?\nThat sounds terrible.
+923|If it is pest extermination, I shall help as well. To protect the precious {melons}!
+924|That would be a great help. In that case, please stay right there and keep still.
+925|Keep still? But I cannot exterminate any pests that way...
+926|Oh, yes you can.\nThat's perfectly fine!
+927|Hweeeh!? Wh-Wh-Why are you getting ready to fight!?
+928|Because the pests that are after the {melons} are YOU!
+929|What!?\nSo that's what you meant!?
+930|That's what we meant!\nSo now we'll exterminate you!
+931|That is not the kind of help I can give!!!
+932|Well, what do you say now?\nWill you still treat us like pests?
+933|P-Pests!?\nWe'd never do such an awful thing!
+934|Hweh... Do these people not remember what they were doing either?
+935|Did somebody you don't know give you orders, too? Like, to exterminate the pests swarming around the {melons}?
+936|Now that you mention it, maybe so...
+937|Where did you meet that person?
+938|Ummm... I feel like it was in this forest... but maybe it wasn't...
+939|Never mind.\nLet's just get the {melon} for now.
+940|Oh? I smell something sweet and pleasant... Could this be...!
+941|L-Look! {Strawberries}! They are eating {strawberries}!!! Let us have some as well, right away!!!
+942|We're not here to eat them, though. We're here to pick them, right...?
+943|Well, she's having such a good time, so let's be a little lenient with her.
+944|No!\nWe can't let you eat any {strawberries}!!!
+945|Why not!? Hah! It cannot be... Are you also trying to get in our way...!?
+946|Because we have to eat every single {strawberry} that grows here!
+947|You'll get a tummy ache if you eat them all. I don't think you should do that.
+948|<Mikuru> is certainly right about that.
+949|Even if our stomachs burst, we have to eat them! So that you can't have any {strawberries}!
+950|You poor things... You have been ordered to eat the {strawberries}, even at the cost of your own health...
+951|Then we shall save you.\nYou, and the {strawberries}!!!
+952|A-Are you all right, everyone...?
+953|Ugh... I think I'm kind of full...\nI feel sick...
+954|Did somebody you don't know give you orders, too? To eat the {strawberries}?
+955|Now that you mention it, maybe so... But... urp...! I don't want to eat any {strawberries} for a while...
+956|Kh...! To do such cruel things to these innocent girls and {strawberries}! What a despicable person!
+957|This is unforgivable...!
+958|Hmm. So who is it after all?
+959|But, but! It looks like we'll get the {strawberries}. Thank goodness.
+960|Now that we've come this far, I won't be satisfied until we find out who this mystery person is.
+961|I feel the same way. Let us find the one who tried to give us trouble!
+962|Hweh?\nHow are we going to find them?
+963|If they're plotting to get in our way, they should still be in this forest. So let's just keep going.
+964|That reminds me. I have heard that if you pray to the {Sacred Tree} deep in this forest, it will bear very delicious fruit.
+965|Let us get that fruit as well while we are at it!
+966|Oh, that sounds like a rare fruit.\nI'd like to see it too.
+967|Then let's head for the {Sacred Tree} for now.
+968|Before that, please do not forget the {strawberries}!
+969|Whoa! Sorry, but I can't let you have this mushroom!
+970|No.\nWe are not gathering mushrooms.
+971|What!?\nAre you makin' fun of mushrooms!?
+972|I can't let that slide.\nI'll take you on!
+973|Hweeeh!?\nReally?
+974|Oh, so you weren't tryin' to make fun of mushrooms. You should've said so from the start.
+975|As a matter of fact, we never said a single word about mushrooms!
+976|Then I'll just help myself to this mushroom. Thanks!
+977|N-Not at all. You're welcome.
+978|A mushroom of that color does not look edible. What is she going to use it for...?
+979|Is this the {Sacred Tree}?\nWooow, what a magnificent treeee.
+980|And if we pray to this tree, it'll bear delicious fruit?
+981|So I have heard. Now, let us all pray that it will bear delicious fruit!
+982|Ooh. So this was the {Sacred Tree}. There are so many trees, I couldn't tell.
+983|Okay, everybody! Let's snap that tree in half!
+984|Where did that come from!?\nWho are you!?
+985|I don't wanna tell you!
+986|Do not toy with us!
+987|We are looking for the person who has been trying to give us trouble. Could that be you!?
+988|Kyahaha! You got mad! How fun! I bet you'll get even madder if I snap that tree! I can't wait!
+989|Snap the {Sacred Tree}...!?\nYou must never do something so horrible!
+990|Aww... Well, in that case...
+991|I'll beat you all first, and then let you have a good long look while I snap it!
+992|You are not one to listen to what others say, are you?
+993|Then we shall defeat you and protect the {Sacred Tree}!
+994|<Saber> learned {Excalibur}!
+995|Do you understand now!? We will not let you lay a finger on the {Sacred Tree}!
+996|Waaah! I lost!\nThis is no fun!!!
+997|"No fun," she says...\nYou're not sorry at all, are you?
+998|Um...?\nWhat were we supposed to do again...?
+999|Ah. That's enough.\nYou can go home now. Go on, go home.
+1000|S-So you were the one controlling everyone!
+1001|Why did you want to give us trouble? We've never even met you.
+1002|I just happened to see you. You were all like, "Let's gather {strawberries} and {melon} and {blueberries}!"
+1003|So I thought it might be fun to get in your way!
+1004|Th-That was the reason...!?\nYou got everyone involved for a reason like that...!?
+1005|Kyaha!\nYou're mad again!\nHow fun!
+1006|Someone who enjoys seeing people get angry... That's impossible in this world...! What in the world are you...?
+1007|I don't know about hard stuff like that!
+1008|Hweeeh...\nWhat should we do? About her...
+1009|What should we do...?\nWhat SHOULD we do...?
+1010|Hey, hey. Weren't you saying you were gonna pray to that tree? Aren't you gonna do it?
+1011|We will, without you telling us to! What is it? Do you still plan to get in our way?
+1012|It sounds kinda fun, so I wanna do it too.
+1013|Hweh? You're going to help us!? Isn't that great, everyone?
+1014|Ugh...\nCan we really trust her...?
+1015|How do you pray?\nHey, how do you do it?
+1016|I understand, so please settle down... First, stand in front of the {Sacred Tree}.
+1017|Okaaay!
+1018|And then, you pray.\nYou say that you wish to eat delicious fruit.
+1019|Should we ask for a certain flavor and shape, too?
+1020|G-Good idea! We'd be in trouble if it grew something like an {eggplant}.
+1021|Let us pray for something sweet, then. Something sweet and delicious.
+1022|Roger that.\nDid you get that, too?
+1023|I've got it down pat!\nCome on, come on, let's pray!
+1024|Now, everyone.\nJoin your hearts together...
+1025|Wow!\nIt really grew!\nHow fun!
+1026|That's amazing!\nIt looks delicious!
+1027|It looks like a star fruit.\nI can't wait to see how it tastes.
+1028|Let us have a taste!\nOne bite each! That is all right, is it not!?
+1029|Good idea. I'm for it.
+1030|You'll give me some too?
+1031|Of course.\nYou prayed together with us, after all.
+1032|Then, let's eat!
+1033|Bitter!!!\nWhat is this? It's like mud!!!
+1034|Hweeeh! A-And it's sour, too! It got really sour afterwards!
+1035|Wh...!\nHow awful it tastes...!!!\nI am truly in despair...!!!
+1036|How could this happen...!!!
+1037|Kyahaha!!! It really did turn out yucky, just like I prayed! It's a huge success!!!
+1038|This was... your... doing...!?
+1039|N-No...!\nWhy would you do such a thing...!?
+1040|Isn't it obvious!?\nBecause it's fun!
+1041|Because I looove watching people suffer like that!
+1042|Kh...!\nWhat kind of a person... are you...!?
+1043|Kyahaha!\nBye-byeee!
+1044|W...!\nWa... it... righ... t... there...
+1045|Feeling sick from the awful fruit, the party decided to return to {Nendoro Manor} for now...
+1046|I'm cleaning right now.\nCould you come back later?
+1047|You must not.
+1048|<Yuki Nagato> joined the party!
+1049|Hmm... Is fighting like this the only way to turn everyone back to normal, guma...?
+1050|Even if it's to set their hearts free, Gumako doesn't like having to fight everyone, guma...
+1051|Found you!\nSo you're the ones running wild!
+1052|They are the ones manipulating everyone's hearts.
+1053|Gumako found the bad guys, guma! Now hurry up and turn everyone back to normal, guma!
+1054|Shut up!\nFirst, look into my eyes!
+1055|Gumako just has to look into your eyes, guma...?
+1056|This is...
+1057|That's the way... Just keep looking into my eyes like that... and your mind will sink into the deep darkness...
+1058|Huuuh...?\nGumako's head is getting all fuzzy, guma...
+1059|What do you two think you're doing!!!
+1060|Tch! An intruder!

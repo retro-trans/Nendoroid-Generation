@@ -1,0 +1,184 @@
+m1509|Strength +5
+m1510|Raises Strength.
+m1511|Strength +10
+m1512|Strength +15
+m1513|Strength +20
+m1514|Strength +25
+m1515|Strength +30
+m1516|Cuteness +5
+m1517|Raises Cuteness.
+m1518|Cuteness +10
+m1519|Cuteness +15
+m1520|Cuteness +20
+m1521|Cuteness +25
+m1522|Cuteness +30
+m1523|Toughness +5
+m1524|Raises Toughness.
+m1525|Toughness +10
+m1526|Toughness +15
+m1527|Toughness +20
+m1528|Toughness +25
+m1529|Toughness +30
+m1530|Agility +5
+m1531|Raises Agility.
+m1532|Agility +10
+m1533|Agility +15
+m1534|Agility +20
+m1535|Agility +25
+m1536|Agility +30
+m1537|Heart +5
+m1538|Raises Heart.
+m1539|Heart +10
+m1540|Heart +15
+m1541|Heart +20
+m1542|Heart +25
+m1543|Heart +30
+m1544|Luck +5
+m1545|Raises Luck.
+m1546|Luck +10
+m1547|Luck +15
+m1548|Luck +20
+m1549|Luck +25
+m1550|Luck +30
+m1558|Strength -5
+m1559|Lowers Strength.
+m1560|Strength -10
+m1561|Strength -15
+m1562|Strength -20
+m1563|Strength -25
+m1564|Strength -30
+m1565|Cuteness -5
+m1566|Lowers Cuteness.
+m1567|Cuteness -10
+m1568|Cuteness -15
+m1569|Cuteness -20
+m1570|Cuteness -25
+m1571|Cuteness -30
+m1572|Toughness -5
+m1573|Lowers Toughness.
+m1574|Toughness -10
+m1575|Toughness -15
+m1576|Toughness -20
+m1577|Toughness -25
+m1578|Toughness -30
+m1579|Agility -5
+m1580|Lowers Agility.
+m1581|Agility -10
+m1582|Agility -15
+m1583|Agility -20
+m1584|Agility -25
+m1585|Agility -30
+m1586|Heart -5
+m1587|Lowers Heart.
+m1588|Heart -10
+m1589|Heart -15
+m1590|Heart -20
+m1591|Heart -25
+m1592|Heart -30
+m1593|Luck -5
+m1594|Lowers Luck.
+m1595|Luck -10
+m1596|Luck -15
+m1597|Luck -20
+m1598|Luck -25
+m1599|Luck -30
+m1607|Lovestruck Halved
+m1608|Halves the chance of becoming Lovestruck.
+m1609|Lovestruck Immune
+m1610|Makes you immune to Lovestruck.
+m1611|Lovestruck Doubled
+m1612|Doubles the chance of becoming Lovestruck.
+m1613|Timid Halved
+m1614|Halves the chance of becoming Timid.
+m1615|Timid Immune
+m1616|Makes you immune to Timid.
+m1617|Timid Doubled
+m1618|Doubles the chance of becoming Timid.
+m1619|Anger Halved
+m1620|Halves the chance of Anger.
+m1621|Anger Immune
+m1622|Makes you immune to Anger.
+m1623|Anger Doubled
+m1624|Doubles the chance of Anger.
+m1625|Crying Halved
+m1626|Halves the chance of Crying.
+m1627|Crying Immune
+m1628|Makes you immune to Crying.
+m1629|Crying Doubled
+m1630|Doubles the chance of Crying.
+m1631|Sleep Halved
+m1632|Halves the chance of Sleep.
+m1633|Sleep Immune
+m1634|Makes you immune to Sleep.
+m1635|Sleep Doubled
+m1636|Doubles the chance of Sleep.
+m1637|Ear Ringing Halved
+m1638|Halves the chance of Ear Ringing.
+m1639|Ear Ringing Immune
+m1640|Makes you immune to Ear Ringing.
+m1641|Ear Ringing Doubled
+m1642|Doubles the chance of Ear Ringing.
+m1643|Shock Halved
+m1644|Halves the chance of Shock.
+m1645|Shock Immune
+m1646|Makes you immune to Shock.
+m1647|Shock Doubled
+m1648|Doubles the chance of Shock.
+m1679|Critical Up (S)
+m1681|Critical Up (M)
+m1682|Critical Up (L)
+m1683|Critical Down (S)
+m1685|Critical Down (M)
+m1686|Critical Down (L)
+m1687|Accuracy Up (S)
+m1689|Accuracy Up (M)
+m1690|Accuracy Up (L)
+m1691|Accuracy Down (S)
+m1693|Accuracy Down (M)
+m1694|Accuracy Down (L)
+m1695|Evasion Up (S)
+m1697|Evasion Up (M)
+m1698|Evasion Up (L)
+m1699|Evasion Down (S)
+m1701|Evasion Down (M)
+m1702|Evasion Down (L)
+m1703|Slash Resist (S)
+m1704|You take less slash damage from enemies.
+m1705|Slash Resist (M)
+m1706|Slash Resist (L)
+m1707|Slash Weakness (S)
+m1708|You take more slash damage from enemies.
+m1709|Slash Weakness (M)
+m1710|Slash Weakness (L)
+m1711|Shot Resist (S)
+m1712|You take less shot damage from enemies.
+m1713|Shot Resist (M)
+m1714|Shot Resist (L)
+m1715|Shot Weakness (S)
+m1716|You take more shot damage from enemies.
+m1717|Shot Weakness (M)
+m1718|Shot Weakness (L)
+m1719|Blunt Resist (S)
+m1720|You take less blunt damage from enemies.
+m1721|Blunt Resist (M)
+m1722|Blunt Resist (L)
+m1723|Blunt Weakness (S)
+m1724|You take more blunt damage from enemies.
+m1725|Blunt Weakness (M)
+m1726|Blunt Weakness (L)
+m1727|Pierce Resist (S)
+m1728|You take less pierce damage from enemies.
+m1729|Pierce Resist (M)
+m1730|Pierce Resist (L)
+m1731|Pierce Weakness (S)
+m1732|You take more pierce damage from enemies.
+m1733|Pierce Weakness (M)
+m1734|Pierce Weakness (L)
+m1735|Mind Resist (S)
+m1736|You take less mind damage from enemies.
+m1737|Mind Resist (M)
+m1738|Mind Resist (L)
+m1739|Mind Weakness (S)
+m1740|You take more mind damage from enemies.
+m1741|Mind Weakness (M)
+m1742|Mind Weakness (L)

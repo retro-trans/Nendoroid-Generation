@@ -1,0 +1,238 @@
+m2310|Lost Property Hunt
+m2311|I lost my precious pencils... Somebody, please find them!
+m2312|Collect 3 Golden Pencils that were dropped at Nendoro Academy!
+m2313|A Runaway!?
+m2314|Someone, please look for my friend who ran away from home. She's probably... at Nendoro Academy.
+m2315|Gather information and look for the missing person!
+m2316|Fashion Showdown!
+m2317|I am the most fashionable in all of Nendoro World. Come and meet me in an outfit with the scent of youth.
+m2318|Go and meet the Fashion Master at Nendoro Academy!
+m2319|The Latest Fashion?
+m2320|I am the most fashionable in all of Nendoro World. Come and meet me in an outfit with the scent of the future.
+m2321|A Battle of Teamwork!!
+m2322|Do you have the courage to fight us, the team with the best teamwork in this Academy?
+m2323|Win consecutive battles against the cheerleaders!
+m2324|The Uniform Squad Appears!!
+m2325|We're looking for a team that can beat us. Teams who are sure of their skills, please come and fight us.
+m2326|Win consecutive battles against the Sailor Uniforms!
+m2327|Ghost Extermination
+m2328|Please get rid of the ghosts making trouble in the forest. I think they'll settle down once you beat 3 or so.
+m2329|Defeat 3 Four Eyes!
+m2330|Strange Residents of the Forest
+m2331|Please beat the straw dolls that play pranks on people who visit the forest!
+m2332|Defeat 3 Scarecrows!
+m2333|Shinobi Showdown!
+m2334|I am a genius at hiding... I shall give a reward to the one who finds me...
+m2335|Win the battle against the Kunoichi!
+m2336|Shinobi Showdown, Continued!
+m2337|I was beaten last time, but this time is different. Try to find me.
+m2338|Shinobi Showdown: The Final Battle
+m2339|This time, this time for sure, I won't lose! Try to find me!
+m2340|Get the Pendants Back☆
+m2341|The Wild Rabbits stole 3 pendants from my stock. Pretty please get them back☆
+m2342|Collect 3 Pendants and give them to the client!
+m2343|Find the Local Specialty☆
+m2344|Please find 3 seeds of the legendary Silver Apple! I'll buy them at a high price☆
+m2345|Collect 3 Silver Apple Seeds in Nendoro Forest!
+m2346|The Forest's Hidden Treasure
+m2347|Will you find a Star Emerald for me? I'll buy it at a super high price!
+m2348|Collect 1 Star Emerald in Nendoro Forest!
+m2349|Find the Lost Girl!
+m2350|I went on a picnic and got lost... Won't you help me...?
+m2351|Rescue the client, who got lost in Nendoro Forest!
+m2352|Where Is the Nurse?
+m2353|There's something I'd like you to tell the nurse. Could you please go and find her?
+m2354|Oni Extermination
+m2355|Please beat 4 or so of the Cyclopes that are running wild in Nendoro Cave! Thanks!
+m2356|Defeat 4 Cyclopes!
+m2357|The Captain's Challenge
+m2358|It seems you've been using the name of my pirate crew to do wrong. I'll punish you!
+m2359|Win the battle against the Pirate!
+m2360|The Captain's Challenge: 2nd Letter
+m2361|I was beaten last time, but I won't lose this time. I challenge you again!
+m2362|The Captain's Challenge: 3rd Letter
+m2363|I absolutely can't lose again! My crew's survival is at stake, so please fight me once more!
+m2364|What the Monsters Dropped
+m2365|Oni horns can be used as medicine. Could you bring me 3 or so?
+m2366|Collect 3 Oni Horns and give them to the client!
+m2367|Missing Persons Report
+m2368|Two students who went to the cave haven't come back. Could someone please help me look for them?
+m2369|Rescue the 2 people who got lost in Nendoro Cave!
+m2370|Distress Signal
+m2371|They say that an adventurer is trapped in the cave. Could someone please go to the rescue?
+m2372|Rescue the person in distress in Nendoro Cave!
+m2373|Fashion That Makes You Strong?
+m2374|I am the most fashionable in all of Nendoro World. Come and meet me in an outfit with the scent of battle.
+m2375|Go and meet the Fashion Master in Nendoro Cave!
+m2376|The Captain's Challenge: The Last Letter
+m2377|I found the ones using my crew's name to do wrong. Fight them with me!
+m2378|Win consecutive battles against the Mannequins in pirate outfits!
+m2379|The Labyrinth in the Cave
+m2380|They say that an Endless Corridor has appeared in the cave. I want someone brave to investigate it.
+m2381|Escape from the Endless Corridor!
+m2382|One-Eyed Giants
+m2383|Please teach a lesson to 4 Cyclopes who are trying to wreck the Temple!
+m2384|The Temple's Prankster Rabbits
+m2385|Won't you beat 8 Tricky Bunnies that are playing pranks on the Temple?
+m2386|Defeat 8 Tricky Bunnies!
+m2387|A Matador's Dignity
+m2388|I'm looking for someone strong. If you're confident you can beat my splendid skills, please come to the Temple.
+m2389|Win the battle against the Matador!
+m2390|A Matador's Pride
+m2391|O strong one. I have polished my skills. I would like to fight you again.
+m2392|A Matador's Way of Life
+m2393|O strong one. My skills are now perfect. I want one last battle, with my pride at stake.
+m2394|King of the Mannequins
+m2395|A "Mannequin" is running wild in the Temple!! They say it's pretty strong!
+m2396|Win the battle against Manneking!
+m2397|Emperor of the Mannequins
+m2398|They say that strong "Mannequin" has appeared again. It's supposed to be stronger than last time!
+m2399|Win the battle against Mannekaiser!
+m2400|Treasures of the Temple
+m2401|I'd like you to find 4 pieces of Ancient Earthenware used by the people of old. Thank you in advance.
+m2402|Collect 4 pieces of Ancient Earthenware in the Temple!
+m2403|Sexy Fashion?
+m2404|I am the most fashionable in all of Nendoro World. Come and meet me in a sexy outfit.
+m2405|Go and meet the Fashion Master in the Temple!
+m2406|The Ancient Labyrinth
+m2407|Please investigate the Temple's Endless Corridor, thought to have been made by the ancients.
+m2408|Escape from the Endless Corridor.
+m2409|A Cute Gang of Thieves!?
+m2410|It seems that a gang of thieves in cute outfits is hiding in the Temple. Please teach them a lesson!
+m2411|Win consecutive battles against the gang of thieves!
+m2412|Recruits Wanted!
+m2413|We are looking for recruits who are sound in body and mind. If you want to enlist, come and see me.
+m2414|Win the battle against the Major!
+m2415|Recruits Wanted!!
+m2416|To the one who defeated our army's Major: I want to see your skills. Come and see me.
+m2417|Win the battle against the Lieutenant Colonel!
+m2418|Recruits Wanted!!!
+m2419|To the one who defeated our army's Lieutenant Colonel: I would very much like you to enlist. Come and see me.
+m2420|Win the battle against the Colonel!
+m2421|Jewel Hunt in the Forest
+m2422|Could you go and collect 4 Rainbow Swallowtails for me? They're called living jewels.
+m2423|Collect 4 Rainbow Swallowtails in Real Forest!
+m2424|Mushroom Thief
+m2425|My Umami Mushrooms, the most delicious mushrooms in the world, were stolen! Please get them back!
+m2426|Collect 3 Umami Mushrooms and give them to the client!
+m2427|My Friend Hasn't Come Back!
+m2428|I went on a picnic and got separated from my friend... Someone, please help.
+m2429|Rescue the person who got lost in Real Forest!
+m2430|An Army Is Formed!
+m2431|Rumor has it that the monsters have formed an army! Please teach them a lesson before they do something bad!
+m2432|Win consecutive battles against the White Mages!
+m2433|Nature's Labyrinth
+m2434|They say there's an Endless Corridor in the forest that you can never leave once you enter. Could you investigate it?
+m2435|Escape from the Endless Corridor.
+m2436|The Queen's Melancholy
+m2437|I am perfect in both strength and beauty. Would you care for a match with me?
+m2438|Win the battle against the Queen!
+m2439|The Queen's Wrath
+m2440|I trained and trained, and now I'm even more powerful. Fight me!! I'm not going to lose!!
+m2441|The Queen Rises
+m2442|I've done nothing but lose so far, but this time I'm not the same...! I absolutely won't lose!
+m2443|The Title of Small Fry Hunter
+m2444|I hear you're all very strong. I'll see for myself what you can do.
+m2445|Win the battle against the Hunter!
+m2446|The Treasure in Negacry Castle
+m2447|The Mannequins stole the keys to the warehouse. Somebody get back the 3 Star Keys!!
+m2448|Collect 3 Star Keys and give them to the client!
+m2449|Please Find the Keys...
+m2450|I lost my important key card... Counting my friends' cards, there are 3. Somebody, please find them...
+m2451|Collect 3 Key Cards in Negacry Castle!
+m2452|A Tour of Negacry Castle
+m2453|It seems that a student from Nendoro Academy went into Negacry Castle. Could you please rescue her?
+m2454|Rescue the person who got lost in Negacry Castle!
+m2455|Beauty and the Armor
+m2456|It seems that someone leading armored soldiers is up to no good in Negacry Castle. Please teach them a lesson!
+m2457|Win consecutive battles against the Sexy Ladies!
+m2458|The Silver Oni
+m2459|Please get rid of the White Ogres! They should settle down once you beat 4 or so.
+m2460|Defeat 4 White Ogres!
+m2461|The Warrior Who Leapt Through Time
+m2462|I would like to fight the strong people of this age, so please come and meet me.
+m2463|Win the battle against the Future Soldier!
+m2464|The Warrior Who Leapt Through Time, Part 2
+m2465|The people of this age seem to be quite tough. I will fight you in place of my subordinate.
+m2466|The Warrior Who Leapt Through Time, Part 3
+m2467|You took good care of my subordinates. This time I, their boss, will be your opponent.
+m2468|Hidden Treasure
+m2469|The Power Stone. It is a beautiful stone. I will give a big reward to anyone who finds 2 of them.
+m2470|Collect 2 Power Stones in the Negacry Labyrinth!
+m2471|The Sulking Boss
+m2472|Our boss lost a battle... and got so sulky that she ran away... Won't you comfort her?
+m2473|Cheer up the boss!
+m2474|Mannequin Coliseum
+m2475|They say the Mannequins are gathering and plotting something. Please stop them before they do anything!
+m2476|Win consecutive battles against all sorts of Mannequins!
+m2477|Fate's Challenge
+m2478|Named Boss Battle
+m2479|On hold
+m2480|Arf's Challenge
+m2481|The Magical Girl and Her Familiar
+m2482|Rider's Challenge
+m2483|Marisa's Challenge
+m2484|Remilia's Challenge
+m2485|The Great Bullet Barrage
+m2486|Dead Master's Challenge
+m2487|Black Gold Saw's Challenge
+m2488|Wild Dance of Scythe and Sword
+m2489|Isekotz's Challenge
+m2490|Papkina's Challenge
+m2491|Kokurei's Challenge
+m2492|Negacry's Challenge
+m2493|Defeat the boss.
+m2494|Terror! School Ghost Stories!
+m2495|Beat ghost after ghost at the Academy! Join forces with your partner and clear the way! * {Downloadable Content}
+m2496|Defeat 10 each of Skeletons, Cyclopes and Four Eyes!
+m2497|After Them! The 3 Kunoichi Sisters!
+m2498|Get the 3 books of secrets from the kunoichi sisters! They soon run away, so take them out fast! * {Downloadable Content}
+m2499|Defeat the 3 kunoichi sisters and get the books of secrets!
+m2500|Found! The Pirates' Hidden Treasure!
+m2501|Collect the treasure the pirates are hiding! There might be other special items too...?! * {Downloadable Content}
+m2502|Get 3 of the mysterious treasures the pirates have!
+m2503|Fighting Spirit! Battle Champion!
+m2504|A serious one-on-one battle! Drive back the assassins who attack you and win the crown! * {Downloadable Content}
+m2505|Win consecutive battles against the Fighting Kings!
+m2506|Delicious! Gourmet Fight!
+m2507|A challenge from the Cook King! Win the Gourmet Fight with the cooks and taste a miracle dish! * {Downloadable Content}
+m2508|Win consecutive battles against the Cook Kings!
+m2509|Dummy for checking
+m2510|Free Map 1
+m2511|Display the description of Free Map 1 here.
+m2512|Display the goal of Free Map 1 here.
+m2513|Free Map 2
+m2514|Display the description of Free Map 2 here.
+m2515|Display the goal of Free Map 2 here.
+m2516|The 100-Floor Dungeon
+m2517|Try to conquer all 100 floors!
+m2518|Reach the 100th floor.
+m2998|You got the following present!\n[STR present]\n[PAGE]
+m2999|New wallpaper was added.\nYou can see it with the "Look" command.\n[PAGE]
+m3000|What will you do?
+m3001|Call
+m3002|Look
+m3003|Change Character
+m3004|Leave Room
+m3005|Talk
+m3006|Pat
+m3007|Take a Break
+m3008|Play
+m3009|What will you play?
+m3010|Look That Way!
+m3011|Flag Raising
+m3012|Guess the Face
+m3013|Wake Up
+m3014|Which mode will you play?
+m3015|Normal Mode
+m3016|Endless Mode
+m3017|High Score:
+m3018|Score:
+m3019|+[NUM add]
+m3020|Back to Minigames
+m3021|Quit Minigame
+m3022|Do you want to quit?
+m3023|Character Selection
+m3024|Choose a character to play with.
+m3025|You will play with [STR character].
+m3026|Change the character. Is that OK?

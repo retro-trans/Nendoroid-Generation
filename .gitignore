@@ -1,0 +1,14 @@
+# original game data and anything holding the Japanese script
+*.iso
+work/source/
+work/local/
+work/emulator/
+work/xdelta/
+work/output/
+incoming/
+work/translation/en/*.json
+!work/translation/en/*.en.json
+__pycache__/
+work/playtests/
+# redrawn picture sheets: mostly the game's own art, made again by tools/textures.py
+work/translation/en/textures/

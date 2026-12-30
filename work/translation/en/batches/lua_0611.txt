@@ -1,0 +1,220 @@
+611|If you already know where it is, why do you need Mayuri's help?
+612|That's simple. Because--
+613|You there!\nWe won't let you go any further!
+614|Whoa!? An enemy appeared!\nBe careful, everyone!
+615|Oh, come on!\nWay to interrupt!
+616|Uh-oh! These girls are strong!\nWe have to report to the boss!
+617|Heh. The boss, is it...?\nSomeone's gotten full of himself.
+618|We beat them, so let's keep going!\nYeah♪
+619|Not so fast! I want to hear the answer to my question. Why are you taking <Mayuri> with you?
+620|There's something I can't do on my own. Will that answer satisfy you?
+621|She says it's really big. The thing <Dead Master> is searching for.
+622|I see...\nWell, fine...
+623|Now that <Rin> is satisfied, let's keep going! Yeah♪
+624|(Those small fry from before didn't seem to want us to go any further.)
+625|(Could it have something to do with what <Dead Master> is looking for...?)
+626|We're here. This is the place... What I'm looking for should be around here...
+627|Really!?\nWhere could it beee?
+628|What is this place...?
+629|There are fragments of something scattered all over. What happened here...?
+630|I have a really bad feeling about this... Could this place be connected to that light...?
+631|I heard there were some people sniffing around here. That'd be you lot, eh?
+632|Tutturu♪\nIt's <Rin>!\nHeeey, <Rin>!
+633|<Mayuri>?\nWhat are you doing in a place like this? Don't tell me you've gone crazy too...!
+634|Ah! Maybe <Rin> is being controlled by an {Egoister} too...!
+635|From the way she's acting... I think she's probably all right.
+636|Really!?\nThank goodness!\n<Rin>, tutturu♪
+637|Tutturu♪ ...Wait, <Mayuri>!? You're okay, right? You're not going to suddenly attack me, right?
+638|Of course not!\nBut <Rin>, why are you in a place like this?
+639|I came to find out what that mysterious light a while ago was. Then I was suddenly attacked, so I wondered if it had something to do with that light...
+640|What about you, <Mayuri>?\nAnd who's that girl with you...?
+641|This is <Dead Master>. Mayushii came all this way to help <Dead Master> search for something.
+642|Search for something...?\nWhat is it?
+643|It's something very important. Right, <Dead Master>?
+644|No, that's not what I mean... I'm asking what exactly you're searching for.
+645|It's a little hard to explain.\nI'm sorry.
+646|I see... I don't really get it, but I can't leave <Mayuri> alone in a dangerous place like this. I'm coming with you. That's okay, right?
+647|You're coming with us!?\nThat's reassuring, isn't it, <Dead Master>?
+648|Yes, that would be a help.\nI'm glad to have you, <Rin>.
+649|Likewise.\nAll right, let's go.
+650|I hear you've been having your way with my minions, but it ends here!
+651|...Huh? Wait a sec.\nNow that I get a good look, it's YOU!!!
+652|You only noticed now?\nImpressive, as always...
+653|...Then you did come looking for that thing! You even gathered up some minions. What a lot of trouble to go to!
+654|Minions...!\nDoes he mean us!?
+655|Well, too bad for you. There's nothing here anymore! You can search all you like, but it's no use, no use at all!
+656|Where did you hide it?
+657|Huh? I didn't hide it. I got rid of it, you hear? Got rid of it. I smashed it to bits!
+658|You couldn't possibly have done that! Now tell me where you've hidden it!
+659|You just don't know when to quit... If you'd been a good little minion of mine, you wouldn't have had to get hurt.
+660|I see you want to play the boss while our master is unable to move. But I won't allow it. Never...!
+661|Our master...?\nWho does she mean?
+662|So I have no intention of becoming your minion, or of getting hurt!
+663|Then I'll knock you flat right here and make you my servant by force! Get 'em, boys!!!
+664|Yes, boss!
+665|Wait, what!?\nWhat is going on here!?
+666|Mayushii has no idea either!
+667|N-Not bad...! But give it up! I already got rid of that thing! You'll never find it!!!
+668|Stop!\nTell me where you hid it!
+669|YOU stop! Explain to us what's going on, and explain it properly!
+670|What is this "thing"? Who is "our master"? And it sounded like you know that one they called the boss.
+671|Going after him comes first! I'm sure that what I'm looking for is wherever he's headed!
+672|Stop dodging the question!\nWhat's going on!?
+673|No, you two!\nStop fighting!
+674|We're not fighting... Aren't you curious, <Mayuri>? About how <Dead Master> is connected to those {Egoisters}?
+675|I am curious, but...
+676|But she's searching for something very important to her, so let's go after that boss for now!
+677|<Mayuri>...
+678|Thank you, <Mayuri>.\nI can tell you this much.
+679|I'm not on his side.\nIn fact, I can't stand him.
+680|Well... I guess it did look that way...
+681|So I won't let him do as he pleases.\nNever!
+682|I understand, <Dead Master>. Come on, let's all go after them! Right, <Rin>?
+683|Oh, for...!\nYou're going to explain yourself properly later!
+684|The wrong idea?\nAbout what?
+685|You think that I, noble as I am, was intrigued by the mysterious light seen around here and came to investigate, don't you?
+686|We didn't think that at all.
+687|How did you come to that conclusion?
+688|It seems you have a little skill. But don't get the wrong idea. I was simply playing here. There's nothing more to it.
+689|Is that so?
+690|It is. Goodbye, then.
+691|Sh-She left...\nWhat was that about?
+692|She didn't seem to be under mind control, so I don't think it meant anything in particular.
+693|Ah! We found him!
+694|You just don't quit! I told you, I got rid of it! If you're not gonna be my minions, go home!
+695|Um... There's an obviously suspicious spot right over there.
+696|So that's where you buried it!\nDig it up this instant!
+697|Wh-What are you talking about? I haven't got a clue!
+698|Ummm...
+699|We think <Dead Master>'s important thing is buried there, so we'd like you to dig it up right now!
+700|I know that!\nI'm just playing dumb!
+701|He just admitted he's playing dumb...
+702|Damn it! You tricked me! Now you've done it!!! I'll beat the lot of you to a pulp!!!
+703|Oh, for crying out loud...
+704|I'll drill it into those dumb heads of yours what happens to anyone who gets in my way! In other words--
+705|You're ALL gonna cry!!!
+706|Silence!\nYou're the one who will cry!!!
+707|Huh...?\nWhat was I doing here...?
+708|Don't worry about the details, just hurry home. There's no telling what might happen.
+709|Huh!?\nO-Okay...!
+710|Now then, you're going to dig it up...!
+711|Are you serious...? After I went and buried it so perfectly... What's the big deal? That thing's only gonna--
+712|If you have no intention of digging it up, I have no use for you. I'll erase you right here.
+713|Erase him...!?\nYou can't say scary things like that...!
+714|Your turn comes a little later.\nSorry, but keep out of this for now.
+715|<Dead Master>...
+716|Now, hurry up and decide which it will be...
+717|O-Okay...\nI'll dig it up!\nJust wait a minute!
+718|What on earth is going to come out of there...?
+719|Here you go! The thing you've been waiting for! Happy now!?
+720|Aah...!\nHow terribly they've treated you...!
+721|A {capsule}?\nWhat is that...?
+722|I knew you couldn't lay a hand on it... Breaking it would be the same as setting her free. And that's not what you want.
+723|Even so, if our master were to find out that you buried her like that, what do you think would happen to you?
+724|Grr...! Shut up...! It's no use threatening me! You can't do anything about it either, can you?
+725|You can have that piece of junk!
+726|If you had handed it over from the start, I wouldn't have had to go to all this trouble...
+727|But thanks to you, I found some unexpected helpers, so I'll let it go.
+728|Now, <Mayuri>.\nIt's your turn.
+729|Huh...?\nWhat should Mayushii do?
+730|Please open this.
+731|Open it...? There are sticker things stuck all over it. Is it okay to tear them?
+732|Yes.\nGo right ahead, as hard as you can.
+733|You fool! If she touches that thing, it'll break your mind control over her!
+734|She'll come to her senses before she can break the seal, and that'll be the end of your plan!!!
+735|Seal? Plan? I don't like where this is going! <Mayuri>, let me see that capsule!
+736|Here goes Mayushii♪\nHiii-yah!!!
+737|Hey! Why are you ripping them off like that!?
+738|Whaaat?\nBut that's what she asked me to do...
+739|No way!?\nThey weren't under mind control?
+740|Really...\nHow lucky that there are so many fools.
+741|Huh...!?\nWhaaat...!!?\nWhat's going ooon!!!?
+742|Get away from it, <Mayuri>!!!!!
+743|Ugh... Ooh... It's been so long since I was outside... And yet... what is this air...?
+744|S-Someone came out!\nMayushii is so surprised!
+745|Oh, man...! He really came back to life...! I mean...! Our master has returned to us...!
+746|It's overflowing with joy and hope... What disgusting air... I can hardly even breathe...
+747|You two...\nWhat are you doing...!?
+748|Eeek!!!\nI-I'm terribly sorry!!!
+749|I think the person who came out is more important than that boss.
+750|Wh-What is she...!? I can feel an overwhelming power...! She's really bad news...!
+751|My deepest apologies for being so late in coming to your aid.
+752|My one and only absolute master, Lady {Negacry}...!
+753|{Negacry}...? Is that her name...!? So <Dead Master> was trying to get her out of that capsule...!?
+754|I wondered who it was, and it was you. What's this? Have you gotten yourself another new body?
+755|Yes. This body is quite easy to use. I thought I would make use of it for a while.
+756|Make use of a body...?\nMayushii doesn't understand a word of this...!
+757|Mind control isn't the only power {Egoisters} have. We can also take over bodies, like this.
+758|Take over bodies!?
+759|Although we can only take them over when the other person is unconscious.
+760|You...!\nYou tricked us!
+761|I like that look on your face. You must be so frustrated. It makes tricking you worth the effort.
+762|And thank you, <Mayuri> and <Rin>. Because of you, I was able to break Lady {Negacry}'s seal.
+763|You have my heartfelt gratitude.
+764|No...!\nThis can't be happening...!
+765|Ooh...! What a pleasant aura you're giving off!
+766|It seems the prey in this world will also give me plenty of enjoyment...
+767|I must hurry and fill this world... with sorrow and despair...!
+768|Yes! As you wish.\nLord {Negacry}!
+769|Let us go, my minions!\nAll for my smile!
+770|All for Lady {Negacry}'s smile!
+771|Wh-What...?\nWhat's about to happen now...!?
+772|^{Temple}
+773|This place is dedicated to the god who watches over {Nendoro World}.
+774|This flower is really pretty, guma. Gumako grew it herself, guma.
+775|It's a gift for you, God, so please light up the world with your smiley Power of Smiles, guma!
+776|Thank you very much, gumaaa!
+777|An offering for God? That's a good attitude. If that stabilizes the Power of Smiles that supports this world, I couldn't ask for more.
+778|The Power of Smiles...?
+779|Come to think of it, <Black★Rock Shooter> was also saying that the Power of Smiles is decreasing, guma...
+780|Why is something like that happening, guma?
+781|I don't know the reason. That's why I'm here investigating it. I, <Kurisu Makise>.
+782|You're amazing, <Kurisu>, guma! Isn't there anything Gumako can do to help, guma?
+783|Thank you. Then leave the investigation to me and go do something fun, so that the Power of Smiles gets at least a little more stable.
+784|Okay, guma! Gumako will go back to the Academy and talk to everyone about it, guma! A school festival sounds fun, guma♪
+785|Yes. I think that's a pretty good idea. If you hold a school festival, I'll come and have some fun too.
+786|You're more than welcome, guma! We'll do our best so that everyone can smile, guma! Bye-bye, gumaaa!
+787|I'm looking forward to something fun!
+788|A school festival! How splendid! It sounds like fun. The stalls, for example. Especially the delicious food.
+789|Yes, I think it'll be fun.\nEven apart from the food.
+790|However, it would not be right to only let others feed us. We must make something as well.
+791|Something delicious.
+792|So it has to be food.
+793|How about a big cake?\nI think everyone would be happy.
+794|A big cake...?\nThat does sound kind of fun.
+795|What!? Um... <Kurisu>, can you make one? A cake...?
+796|How rude! Of course I can!\nI've just never made one before!
+797|As long as I know the recipe, I think I could even put my own twist on it!
+798|So you plan to put your own twist on it from the start. I understand. Let us look for someone who seems good at making cakes!
+799|Seems good at it? You're just going by looks?
+800|Now that that is decided, there is no time to lose. Let us go, <Kurisu>!
+801|Ah, okay...
+802|<Mikuru Asahina>!\nYou look like you would be good at making cakes!
+803|Hweh!? Wh-What is it!?\nCakes!? Whaaat!?
+804|Well, she's certainly dressed like someone who could make a cake... Can you really make one, though?
+805|A cake...? Um, I have made one before, but I wouldn't say I'm good at it...
+806|Excellent.\nI like how modest you are.
+807|What does that have to do with cooking?
+808|Please, <Mikuru>!\nMake a cake together with us!
+809|Huh...? Ah, okay...\nSure.
+810|<Mikuru Asahina> joined the party!
+811|Thank you, <Mikuru>. Now, let us all go to {Nendoro Forest} to look for ingredients!
+812|Hweh?\nSo you haven't even gotten that far yet.
+813|Sorry. We came up with this on the spur of the moment. For now, let's just have fun making it.
+814|O-Okay.\nI look forward to it!
+815|This is the {Temple}.\nHave you come to pray as well?
+816|And so, we shall now gather the fruit that we will use in the cake.
+817|What fruit would everyone like?\nI want {strawberries}, of course.
+818|"Of course," she says.
+819|Then, how about a {melon}? I think it would make the cake look fancy...
+820|Excellent. That does sound fancy.\nThen we shall use it.
+821|Then how about an {eggplant}?
+822|An {eggplant}!?
+823|We are choosing fruit to use in a cake. How does an {eggplant} come into it!?
+824|Huh? Wasn't "fruit" the setup for a joke? You two are picking vegetables too, like {strawberries} and {melons}!
+825|{Strawberries} and {melons} are vegetables!? I didn't know that.
+826|If it grows on a leafy plant, it's a vegetable. Fruit is what grows on trees.
+827|Oh, really?\nYou know so much, <Kurisu>.
+828|I see now why you chose {eggplant}. But that does not mean I will allow {eggplant} in a cake!
+829|Really?\nI thought it would taste interesting.
+830|There is no need to make it interesting, so please choose another fruit.

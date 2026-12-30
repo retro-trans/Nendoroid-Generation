@@ -1,0 +1,340 @@
+{
+ "screen": [
+  480,
+  272
+ ],
+ "screens": [
+  {
+   "id": "dialogue",
+   "title": "Dialogue window",
+   "elements": [
+    {
+     "name": "speaker name",
+     "box": [
+      22,
+      173,
+      100,
+      16
+     ],
+     "source": "speakers.json ([TALK name] tag)",
+     "limit": ""
+    },
+    {
+     "name": "dialogue text",
+     "box": [
+      40,
+      201,
+      396,
+      60
+     ],
+     "source": "lua.json, SetMes",
+     "limit": "396 x 3 ([TALK_L/R]: 330 x 4)"
+    }
+   ]
+  },
+  {
+   "id": "choice",
+   "title": "Choice over a system message",
+   "elements": [
+    {
+     "name": "choice list",
+     "box": [
+      310,
+      123,
+      158,
+      58
+     ],
+     "source": "lua.json, choice call",
+     "limit": ""
+    },
+    {
+     "name": "message",
+     "box": [
+      40,
+      201,
+      396,
+      60
+     ],
+     "source": "lua.json, SetMes",
+     "limit": "396 x 3"
+    }
+   ]
+  },
+  {
+   "id": "title",
+   "title": "Title menu",
+   "elements": [
+    {
+     "name": "menu entry (image)",
+     "box": [
+      190,
+      218,
+      102,
+      22
+     ],
+     "source": "textures: title",
+     "limit": ""
+    }
+   ]
+  },
+  {
+   "id": "hub",
+   "title": "Hub wheel",
+   "elements": [
+    {
+     "name": "entry / place name",
+     "box": [
+      92,
+      205,
+      140,
+      18
+     ],
+     "source": "msg_immenu, msg_mapstage",
+     "limit": ""
+    }
+   ]
+  },
+  {
+   "id": "battle_command",
+   "title": "Battle command wheel",
+   "elements": [
+    {
+     "name": "command",
+     "box": [
+      80,
+      206,
+      92,
+      17
+     ],
+     "source": "msg_battlemenu",
+     "limit": ""
+    },
+    {
+     "name": "party name",
+     "box": [
+      346,
+      46,
+      134,
+      12
+     ],
+     "source": "msg_character",
+     "limit": ""
+    }
+   ]
+  },
+  {
+   "id": "battle_skill",
+   "title": "Battle skill list",
+   "elements": [
+    {
+     "name": "skill name",
+     "box": [
+      6,
+      51,
+      250,
+      20
+     ],
+     "source": "msg_skill_*",
+     "limit": "about 330 x 1"
+    },
+    {
+     "name": "skill description",
+     "box": [
+      6,
+      164,
+      280,
+      56
+     ],
+     "source": "msg_skill_*",
+     "limit": "272 x 3"
+    }
+   ]
+  },
+  {
+   "id": "game_over",
+   "title": "Game Over",
+   "elements": [
+    {
+     "name": "banner (image)",
+     "box": [
+      64,
+      78,
+      340,
+      88
+     ],
+     "source": "textures: bt_game_over",
+     "limit": ""
+    }
+   ]
+  },
+  {
+   "id": "chapter_card",
+   "title": "Chapter card",
+   "elements": [
+    {
+     "name": "chapter title (image)",
+     "box": [
+      100,
+      100,
+      284,
+      48
+     ],
+     "source": "textures: chapter titles",
+     "limit": ""
+    }
+   ]
+  },
+  {
+   "id": "options",
+   "title": "Options",
+   "elements": [
+    {
+     "name": "option label (image)",
+     "box": [
+      0,
+      34,
+      100,
+      20
+     ],
+     "source": "textures: option",
+     "limit": ""
+    },
+    {
+     "name": "value (image)",
+     "box": [
+      170,
+      34,
+      240,
+      20
+     ],
+     "source": "textures: option",
+     "limit": ""
+    },
+    {
+     "name": "help bar",
+     "box": [
+      10,
+      252,
+      460,
+      16
+     ],
+     "source": "msg_optionmenu",
+     "limit": "610 x 1 at 0.76"
+    }
+   ]
+  },
+  {
+   "id": "install",
+   "title": "Data Install (system dialog)",
+   "elements": [
+    {
+     "name": "dialog text",
+     "box": [
+      115,
+      65,
+      250,
+      120
+     ],
+     "source": "eboot.json",
+     "limit": "about 40 letters x 6, then it scrolls"
+    }
+   ]
+  },
+  {
+   "id": "dance_menu",
+   "title": "Dance Mode menu",
+   "elements": [
+    {
+     "name": "list entry",
+     "box": [
+      34,
+      50,
+      150,
+      96
+     ],
+     "source": "msg_bgm, msg_dancestage, msg_dance",
+     "limit": "197 x 1 at 0.76 (songs: 2 lines)"
+    },
+    {
+     "name": "help bar",
+     "box": [
+      10,
+      252,
+      460,
+      16
+     ],
+     "source": "msg_dance",
+     "limit": "610 x 1 at 0.76"
+    }
+   ]
+  },
+  {
+   "id": "dance_result",
+   "title": "Dance results (build before the text fix)",
+   "elements": [
+    {
+     "name": "result message",
+     "box": [
+      238,
+      184,
+      227,
+      40
+     ],
+     "source": "msg_dance",
+     "limit": "215 x 2"
+    }
+   ]
+  },
+  {
+   "id": "room_menu",
+   "title": "Room menu",
+   "elements": [
+    {
+     "name": "menu lines",
+     "box": [
+      22,
+      108,
+      88,
+      112
+     ],
+     "source": "msg_ndch",
+     "limit": "100 x 1"
+    }
+   ]
+  },
+  {
+   "id": "minigame_rules",
+   "title": "Minigame rules (image)",
+   "elements": [
+    {
+     "name": "rules card (image)",
+     "box": [
+      46,
+      28,
+      394,
+      216
+     ],
+     "source": "textures: ndch rules",
+     "limit": ""
+    }
+   ]
+  },
+  {
+   "id": "minigame_pause",
+   "title": "Minigame pause",
+   "elements": [
+    {
+     "name": "menu lines",
+     "box": [
+      178,
+      100,
+      122,
+      72
+     ],
+     "source": "msg_ndch",
+     "limit": "118 x 1"
+    }
+   ]
+  }
+ ]
+}

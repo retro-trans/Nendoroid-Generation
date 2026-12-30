@@ -1,0 +1,238 @@
+2901|Wh...! How did you find me...!?
+2902|They told you to come, didn't they...?
+2903|But!\nI'm not listening to anyone!
+2904|I've decided. From now on, I'm going to live quietly, all alone, without anyone ever noticing me.
+2905|So leave me alone!
+2906|Fight us, the mannequin army!
+2907|Keeheehee... I'm next!
+2908|Gufufu... Not yet...!!
+2909|Not bad. But there are still more of us!!!
+2910|Aren't you getting worn out by now?
+2911|Kyahah!!
+2912|You're a tough one...!!\nBut this is the end!!
+2913|We're the last. After fighting for so long, you must be exhausted. This fight is ours!!
+2914|Unbelievable... To fight so many of us and win... Amazing...
+2915|You've utterly defeated us.
+2916|You have returned to {Nendoro Manor}.\n* Your current mission was canceled.
+2917|Hmm...\nI don't feel so well today...
+2918|Hello. Let's do our best with a smile today, too!
+2919|If you're going on an adventure, may I come with you?
+2920|Text message for midgame, bad mood
+2921|Text message for midgame, normal mood
+2922|Text message for midgame, good mood
+2923|Text message for late game, bad mood
+2924|Text message for late game, normal mood
+2925|Text message for late game, good mood
+2926|Text message for postgame, bad mood
+2927|Text message for postgame, normal mood
+2928|Text message for postgame, good mood
+2929|Uuu... Gumako is feeling down, guma. At times like this, udon is...
+2930|Want some udon, guma? Gumako will make it for you, guma.
+2931|Gumako is full of energy, guma!
+2932|Save
+2933|Load
+2934|Quit
+2935|It isn't moving...\nIt seems to be broken.
+2936|Welcomeee.
+2937|Yes. How may I help you?
+2938|I have received a request for a new investigation. Please have a look at it.
+2939|...
+2940|...
+2941|...Let's go together.
+2942|What? I'm in a bad mood right now.
+2943|Man, this is boring.
+2944|Oh. It's you.\nTake me somewhere, will you?
+2945|I am hungry...\nI want something delicious...
+2946|Peaceful moments such as this are important as well.
+2947|If you are going somewhere, I shall accompany you. Protecting those who matter is a knight's duty.
+2948|I'm not in the mood today.\nCould you come back later?
+2949|Isn't there anything fun to do?
+2950|Hey, why don't we go on an adventure? I'm sure it'll be fun!
+2951|...What is it?
+2952|Hello. This manor is a really comfortable place to be.
+2953|Are you going somewhere?\nI'd like you to take me along.
+2954|Ah.\n...I feel so sluggish.
+2955|You look well. That's good to see, I suppose.
+2956|Are you going somewhere? Maybe I should get out for once, too.
+2957|Phew...\nI am not in the mood...
+2958|Is there nothing to ride in this manor? I feel like racing through the wind.
+2959|Are you going somewhere?\nI shall accompany you.
+2960|...
+2961|Leave it to me. I am skilled at manipulating information.
+2962|...I feel well.
+2963|Don't talk to me. It's a waste of my time.
+2964|A brigade chief has to live up to expectations, of course!
+2965|I'm on fire today!
+2966|...\nMy stomach is growling.
+2967|Hello. You're looking lively today, too♪
+2968|Shall I make you something delicious to eat?
+2969|...What?
+2970|...Hello.
+2971|I'm bored... Won't you take me somewhere...?
+2972|Mayushii is in a little bit of a bad mood...
+2973|Mayushii wants everyone to wear the costumes she made.
+2974|Tutturu♪\nMayushii is in a great mood♪
+2975|Haven't you been slacking off lately? That's proof you've put flab on your heart.
+2976|Isn't there any incident that smells like money? If something comes up, tell me.
+2977|Aren't you going on an adventure today? I wouldn't mind coming along.
+2978|What...? I have nothing in particular to say to you.
+2979|This mansion isn't bad at all. I can eat delicious pies here, too.
+2980|Hey, are you going somewhere?\nT-Take me with you... okay?
+2981|...
+2982|...Hm?
+2983|...Yeah.
+2984|Pfft. I'm not in the mood.
+2985|I'm going to do my best at full power again today!
+2986|Are you going on an adventure somewhere? Take me with you!
+2987|Th-That's classified information...
+2988|Please cheer up.
+2989|I'll help you♪
+2990|When I am in a bad mood... it would be better not to come too close, you know?
+2991|I prefer the night to the day.\nI'm not fond of the sun...
+2992|Heh heh heh. Won't you go on an adventure somewhere? I have strength to spare.
+2993|What...? I'm in a bad mood...
+2994|If you have trouble with youkai, call me. That's the kind of work I do.
+2995|Aren't you going on an adventure today? I'm bored.
+2996|Need somethin'?\nSorry. I'll pass today...
+2997|Hey! You doin' well?
+2998|I've got nothin' to do!\nTake me somewhere!
+2999|You can't carry any more [COL SYS_NAM][STR ITEM_NAME][COL SYS_DEF], so you can't take it.
+3000|Obtained [COL SYS_NAM][STR ITEM_NAME][COL SYS_DEF].
+3001|Keh keh keh! I'm back again, the great <Statue of Smiles>!
+3002|I can't let you go any further.\nIf you can beat me...
+3003|{I'll let STATUE through}, huh!?\nOh, shut up!!!
+3004|...
+3005|...
+3006|All riiight, here I coooome!!!
+3007|Ughhhhhh...
+3008|I'll give you this, but you'd better remember it!!!
+3009|Keh keh keh!
+3010|Huff, huff, huff...
+3011|So you're here! You beat the living daylights out of me just now...
+3012|No, no, no! That statue just now has nothing to do with me, got it?
+3013|And I sure didn't run all the way here in a hurry so I could be the guard here, got it?
+3014|...
+3015|Whoa!?
+3016|You got me to blab all my secrets, didn't you...?
+3017|Now you've done it!\nLet's fiiiiight!!!
+3018|Grrrrrr...\nI lost again...
+3019|No, I lost for the first time...!
+3020|Man, I lost, I lost. Ahh, I lost, I lost. Lost for the very first time.
+3021|I'll give you this, so hurry up and move on!
+3022|Oh, no!? So <Barizogarn> lost to you...
+3023|Honestly... What am I going to do with that boy? He gets carried away and doesn't think.
+3024|Well, enough grumbling...
+3025|Your opponent is ME, the great <Bisteri>, the one with <"the prettiest eyes in the Negacry Army">!
+3026|Huh?\nThey're not that pretty?
+3027|Kyiii!
+3028|They ARE pretty!
+3029|They're TOO pretty!
+3030|They're my best feature! When you think of me, you think of these eyes!
+3031|Oh!!!! I won't forgive you! Let's fight!
+3032|Oh!!! Ohh!!! OHHH!!!\nI lost!! It's so frustratiiing!!!
+3033|Hurry up and move on already!!
+3034|Oh, one more thing.\nTake this!\nDon't be shy, just take it!!
+3035|The loser needs no pity.\nJust go on ahead!!
+3036|You people are late!\nI got tired of waitin'!
+3037|One of the {Negacry Army's Big Four}, the great <Isekotz>, is back from the depths of hell yet again to get in your way!!!
+3038|I can't let you pass through here. 'Cause I'm the {Gatekeeper of Hell}...
+3039|(The {Gatekeeper of Hell}...\nOhhh. That sounds so cool...\nThe {Gatekeeper of Hell}... Heh heh...)
+3040|Hah!?
+3041|That was close, that was close.\nI got lost in my own little world!
+3042|Your opponent is the {Gatekeeper of Hell}, the great <Isekotz>! Come and get me!
+3043|I... lost... Damn iiiit!
+3044|I can't believe it...\nDamn iiiiit!
+3045|But I'm the {Gatekeeper of Hell}... I'll give you this and let you through, so pretend it never happened!!!
+3046|Okay, okaaay! You made it! I was so bored!
+3047|Hey, hey. Listen to this. They told me to stand guard in a place like this. It's, like, super boring.
+3048|<Barizogarn> comes over to hang out every now and then, but he's just hyper all the time and it wears me out.
+3049|Geez. A job where you just wait for people in a dark place like this is so not okay.
+3050|If it was on some super cute stage, all sparkly and stuff, then maybe I wouldn't mind waiting for you.
+3051|But I can say goodbye to all that boredom. Because now I get to play with you!
+3052|So thaaat meeeans... let's play♪
+3053|I looost.\nThis is, like, super boring.
+3054|I wasn't even being serious.
+3055|I have to give you this, huh? But I wanted it for myself. It's super cute, you know♪
+3056|Why don't you just move on? I'm not in the mood anymore, so I don't really care.
+3057|{We are!}
+3058|{The Big Four Squadron!}
+3059|{The NEGACRANGERS!!}
+3060|...
+3061|Keh keh keh!\nWe nailed it!
+3062|Where!? Which part of that made you think we nailed it!?
+3063|Isn't the problem that {"Big Four Squadron"} just doesn't click?
+3064|Maybe it should be {"The Squadron Led by the Great Isekotz, Gatekeeper of Hell"}...?
+3065|Eww. That's such a mouthful. {Isekotz being the lead} is minus 100 points. And I don't even care about squadrons.
+3066|Shut up! Who cares!? Who cares about the little details!? It's COOL!!!
+3067|You said it would be cool, so I tried it, but it was just painful to watch!!! I was so embarrassed!!
+3068|Enough already!! Anyway! If you want to go any further, you face us, led by <the Great Isekotz, Gatekeeper of He>--
+3069|Okay, okaaay! So, all of us are going to take you on here. Let's fight♪
+3070|Gwahhh! Even the four of us together couldn't do it...?
+3071|Geez!! It's because <Barizogarn> got in the way. I couldn't get serious!
+3072|I did absolutely everything I could!\nDon't go blaming other people!
+3073|Okay, okay. Let's all be good and admit we lost, shall we?
+3074|Okaaay! I had fun, so it's fine. Even though <Barizogarn> dragged us down.
+3075|You really are strong. Here, you can have this.
+3076|Don't just hand it over!
+3077|Ahh, whatever. Go on, you lot! Hurry up and go!
+3078|So you've finally come...
+3079|It seems the {Big Four} were defeated. What a useless bunch...
+3080|{Big Four Squadron}? How ridiculous...
+3081|And what is this {Negacranger} thing...? Is it a joke!? I'll never forgive them for insulting Lady <Negacry>...!
+3082|They have no idea how much I care about Lady <Negacry>!
+3083|These feelings are so strong that, every morning, I {gaze at a photo of her and write one poem a day}!!
+3084|...
+3085|Wh-What!? I-It's nothing! How dare you listen to me talking to myself!!
+3086|Now, fight me!\nI will vent... this anger on you!
+3087|You're s... strong...
+3088|But... she will surely avenge... my regret...
+3089|This is your reward... Take it.
+3090|Ahead of you is the one who is strong, {beautiful}, noble, charismatic, {beautiful}, intelligent and {beautiful}.
+3091|Prepare yourself... before you go on...
+3092|So it was you who came, after all.
+3093|Countless adventurers have challenged this labyrinth, but you're the only ones who have made it this far.
+3094|Just as I'd expect. I'll praise you for it.
+3095|...
+3096|...Um... you see...
+3097|After all that, I was thinking about lots of things, like what to do from now on, and before I knew it, I'd ended up here.
+3098|And at some point, all my {minions}... went off somewhere...
+3099|What's more, I can hear the {sounds of people running around and having a great time} from up above...
+3100|...N-No, it's not like I'm {lonely} or anything, not in the least!
+3101|...W-Well, since I'm here anyway, I've been killing time by giving adventurers who come this deep the best welcome I can.
+3102|But... most of them take one look at me and run away... Honestly... What cowards...
+3103|Now! Enough chatting!! If you want to pass through here, beat me in battle!!
+3104|I'll give you the best welcome I've got! Let's fight!!
+3105|Ugh... I... lost...
+3106|Take this.
+3107|How was it? My welcome...\nDid you enjoy it?
+3108|I see!! You enjoyed it!!
+3109|I see, I see... So this is how you get to know each other better...
+3110|You can move on. And the road from here on gets even harder, so be on your guard.
+3111|Heh heh heh...
+3112|You must be surprised!! You never thought I'd transform and be here waiting for you, did you!?
+3113|Huh? You're not that surprised... No... It can't be... I put my heart and soul into this surprise!!!!
+3114|Anyway! You're going to get another taste of how terrifying my true power is!!
+3115|Let's fight!! Prepare yourselves!!
+3116|Ughhhhhh.\nI lost...
+3117|But... I thought you'd be a bit more surprised... You couldn't have expected this...! It's {me, powered up}, you know!!
+3118|Not even a surprise can shake you... You really are something...
+3119|Take this...
+3120|From here on, even I don't know what awaits you...
+3121|Do try to be careful. Heh heh heh...
+3122|...
+3123|Are you surprised?
+3124|I'm not the <Negacry> you know.
+3125|I am the other me...
+3126|I wished to be stronger than you, and by enduring the ultimate loneliness...
+3127|...I was able to power up even further...
+3128|Although the one who's most surprised that it turned out like this is me...
+3129|Ahem... Anyway, let me thank you...
+3130|Now, this is really the final battle!!
+3131|Because I can't... think of any more surprises!!
+3132|This overflowing power!! I don't feel like I can lose!! Let's fight with everything we've got!!!
+3133|I... I lost... Me, after I gained the ultimate power...
+3134|It's f-frustrating...! And I d-don't want to admit it!! But you're strong... too strong...
+3135|This is proof that you beat me...\nTake it with you...
+3136|Well... It feels a bit odd to say this after I went on such a rampage, but...
+3137|Anyway... Congratulations on clearing this place.
+3138|I'll be here for the time being. Come again... And let's fight... again.

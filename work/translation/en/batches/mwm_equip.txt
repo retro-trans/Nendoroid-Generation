@@ -1,0 +1,557 @@
+m822|Breaker Gorgon
+m823|Glasses
+m824|Police Cap
+m825|Red Ribbon
+m826|Nurse Cap: Pink
+m827|Maid Headband
+m828|Droopy Bunny Ears: Red
+m829|Simple Glasses
+m830|Pink Headband
+m831|Beginner's Goggles
+m832|Cat Ears: Blue
+m833|Cat Ears: Red
+m834|Tail
+m835|Pirate Hat
+m836|Eyepatch
+m837|Cute Tiara
+m838|Green Veil
+m839|Ten-Gallon Hat: W
+m840|Red Santa Hat
+m841|Circlet: Orange
+m842|Eye Mask of Passion
+m843|Trainee Cook's Hat
+m844|Army Cap
+m845|Pink Headset
+m846|Wedding Tiara
+m847|Flight Hat: Blue
+m848|Blue Forehead Guard
+m849|Illya's Hat
+m850|Twisted Headband
+m851|Witch's Hat
+m852|Mayuri's Hat
+m853|Purple Flower Ornament
+m854|Bone Ornament
+m855|Remilia's Hat
+m856|Student Cap
+m857|Udon Helmet
+m858|Blue Veil
+m859|Red Veil
+m860|Cat Ears: Green
+m861|Cop Cap
+m862|Bunny Ears: Black
+m863|Kumako Hat
+m864|Stylish Glasses
+m865|Cool Glasses
+m866|White Police Cap
+m867|Pink Police Cap
+m868|Yellow Ribbon
+m869|Blue Ribbon
+m870|Nurse Cap: White
+m871|Nurse Cap: Blue
+m872|Maid Cap 1
+m873|Maid Cap 2
+m874|Droopy Bunny Ears: Black
+m875|Droopy Bunny Ears: Blue
+m876|Intermediate Goggles
+m877|Advanced Goggles
+m878|Pirate Hat 1
+m879|Pirate Hat 2
+m880|Eyepatch 1
+m881|Eyepatch 2
+m882|Pretty Tiara
+m883|Lovely Tiara
+m884|Ten-Gallon Hat: B
+m885|Ten-Gallon Hat: R
+m886|Blue Santa Hat
+m887|Yellow Santa Hat
+m888|Circlet: Purple
+m889|Circlet: Black
+m890|Eye Mask of the Gale
+m891|Eye Mask of the Champion
+m892|Top Chef's Hat
+m893|Legendary Chef's Hat
+m894|Red Army Cap
+m895|Blue Army Cap
+m896|Blue Headset
+m897|Yellow Headset
+m898|Flight Hat: Red
+m899|Flight Hat: Orange
+m900|Crimson Forehead Guard
+m901|Black Forehead Guard
+m902|Twisted Headband 1
+m903|Twisted Headband 2
+m904|Green Flower Ornament
+m905|Red Flower Ornament
+m906|Blue Bone Ornament
+m907|Purple Bone Ornament
+m908|Student Cap 1
+m909|Student Cap 2
+m910|Black Cop Cap
+m911|Purple Cop Cap
+m912|Bunny Ears: Red
+m913|Bunny Ears: Blue
+m914|Feather Ornament
+m915|Green Feather Ornament
+m916|Purple Feather Ornament
+m917|Sunglasses
+m918|Sunglasses: Brown
+m919|Sunglasses: Green
+m920|Go-Get-'Em Headband
+m921|Go-Go Headband
+m922|Groovy Headband
+m923|Oni Horns (Devil Style)
+m924|Oni Horns (Devil Style) 1
+m925|Oni Horns (Devil Style) 2
+m926|Purple Crown
+m927|Pink Crown
+m928|Red Crown
+m929|Cap
+m930|Cap 1
+m931|Cap 2
+m932|Ribbon Headband: Purple
+m933|Ribbon Headband: Blue
+m934|Ribbon Headband: Red
+m935|Monocle
+m936|Monocle 1
+m937|Monocle 2
+m938|Red Straw Hat
+m939|White Straw Hat
+m940|Blue Straw Hat
+m941|Novice Sushi Chef's Hat
+m942|Skilled Sushi Chef's Hat
+m943|Master Sushi Chef's Hat
+m944|Pink Headphones
+m945|Black Headphones
+m946|Blue Headphones
+m947|Guide's Hat
+m948|White Guide's Hat
+m949|Orange Guide's Hat
+m950|Angel's Halo
+m951|Angel's Halo 1
+m952|Angel's Halo 2
+m953|Shinobi Mask
+m954|Shinobi Mask 1
+m955|Shinobi Mask 2
+m956|A mask to seal the Mystic Eyes of Petrification. For Rider only.
+m957|An all-purpose item that goes with any outfit. Just putting them on makes you look smart!?
+m958|A policewoman's cap. Wearing it heightens your sense of justice.
+m959|A big ribbon that makes you even more adorable.
+m960|A nurse's cap, overflowing with compassion.
+m961|A maid's headband. Wear it, and the spirit of service will dwell in your heart.
+m962|An accessory modeled on rabbit ears. * {Downloadable Content}
+m963|It comes with the cosplay maid outfit. For Mikuru only.
+m964|A must for swimming that protects your eyes from the water.
+m965|Put them on and you'll want to end every sentence with "nyan." The ultimate moe equipment!
+m966|A tail accessory.
+m967|A pirate hat with a distinctive skull. Wearing it makes you want to go treasure hunting.
+m968|It protects an injured eye. Rumor has it that whoever wears one is hiding an evil power.
+m969|A gorgeous accessory decorated with jewels.
+m970|A veil that hides your mouth to give you an air of mystery.
+m971|A hat beloved by sheriffs. It's made to be hard to break.
+m972|A Santa hat with fluffy trim. Touch the fluff once and you'll be hooked.
+m973|A circlet that brings out your splendor.
+m974|An eye mask that can hide your true face.
+m975|A cook's hat, specially made to keep its shape at work.
+m976|A cap that only members of the army can own. Wearing it makes you stand up straight.
+m977|A headset with a mic and earphones in one. A must for idols who sing while they dance.
+m978|A wedding tiara that every girl wants to try on at least once. * {Downloadable Content}
+m979|A hat for flight attendants, who escort you on your journey through the skies.
+m980|Armor that protects your forehead. It's made of a hard material so that it will never break.
+m981|A fur hat for keeping warm, loved by Illya, who can't stand the cold. For Illya only.
+m982|A twisted headband that fires you up when you wear it. * {Downloadable Content}
+m983|A witch's hat with a stylish ribbon. For Marisa only.
+m984|A neat light-blue hat. Be careful that the wind doesn't blow it away. For Mayuri only.
+m985|A hair ornament decorated with pretty flowers.
+m986|A hair ornament made of sturdy bones. The power of the earth wells up in you when you wear it.
+m987|A hat with a striking vivid pink color. For Remilia only.
+m988|A cap once worn by a legendary gang boss. It's full of manly sweat and tears. * {Downloadable Content}
+m989|A hat with a distinctive mark in the middle. The long twintails are actually udon. For Gumako only.
+m990|A cosplay cop's cap.
+m991|An accessory modeled on rabbit ears.
+m992|Kumako's hat.
+m993|A maid's headband. Wear it, and the spirit of service will dwell in your heart.
+m994|A chef's hat, specially made to keep its shape at work.
+m995|A cap once worn by a legendary gang boss. It's full of manly sweat and tears. * {Downloadable Content}
+m996|An accessory made with feathers.
+m997|An accessory that hides your eyes and makes you look cooler.
+m998|An accessory you wear on your head to hold your hair in place.
+m999|Oni horns that make you look angry. An accessory for advanced users.
+m1000|A crown brimming with elegance. Feel like a king!?
+m1001|A hat that keeps the sun off, of course, but is good for fashion too.
+m1002|A headband with a ribbon.
+m1003|An accessory for connoisseurs, with a psycho vibe.
+m1004|This is the hat for when you want a fresh look. It goes well with a dress.
+m1005|A sushi chef's hat, filled with a craftsman's soul.
+m1006|An accessory for those who always want to be with their music.
+m1007|A hat that tells everyone at a glance that you're a bus guide.
+m1008|How does it work? A slightly mysterious accessory.
+m1009|A mask just for shinobi, which hides your true face in darkness.
+m1010|★RockCoat
+m1011|King of Knights' Armor
+m1012|DeadShirt
+m1013|Barrier Jacket
+m1014|Tube Top
+m1015|Magic Academy Uniform
+m1016|KingJacket
+m1017|Absolute Layer
+m1018|Misaki High Uniform
+m1019|Bikini Top
+m1020|Gym Clothes
+m1021|Sailor Uniform
+m1022|Police Uniform Top
+m1023|Red Cheer Top
+m1024|Pink Nurse Uniform
+m1025|Hardworking Maid Outfit
+m1026|Cosplay Bunny: Red
+m1027|Elementary Uniform
+m1028|Blazer Uniform
+m1029|----
+m1030|Fate's Casual Top
+m1031|Shrine Garb: Madder Red
+m1032|Udon Suit
+m1033|North High Uniform
+m1034|Cosplay Maid Outfit
+m1035|Homurahara Uniform
+m1036|Red Chinese Dress
+m1037|School Swimsuit: Black
+m1038|Office Suit: Blue
+m1039|Blue Cat Bikini Top
+m1040|Nun's Habit
+m1041|Red Pirate Top
+m1042|Ballerina: Cute
+m1043|Green Choli
+m1044|Cowgirl Shirt: W
+m1045|Red Santa Outfit
+m1046|Dancer Outfit: Orange
+m1047|Flight Uniform: Blue
+m1048|Matador: Passion
+m1049|Trainee Cook Top
+m1050|Army Uniform Top
+m1051|Idol Dress
+m1052|Shinobi Garb: Blue
+m1053|Wedding Dress
+m1054|Winter Coat
+m1055|Hakurei Shrine Garb
+m1056|Blue Happi Coat
+m1057|Town Kimono: Orange
+m1058|Witch's Blouse
+m1059|Down Jacket
+m1060|Frilly Dress
+m1061|Magical Girl Outfit
+m1062|Purple Mini Yukata
+m1063|Special Suit
+m1064|Green Crop Top
+m1065|Fur Outfit
+m1066|Pink Blouse
+m1067|Red Delinquent Coat
+m1068|Warrior's Armor
+m1069|Doomsday Outfit
+m1070|Princess Outfit
+m1071|Striped Pajamas: Blue
+m1072|Fur Cloak: Purple
+m1073|Black Coat: R
+m1074|Black Sexy Dress
+m1075|Green Amazon Top
+m1076|Blue Choli
+m1077|Red Choli
+m1078|Orange Crop Top
+m1079|Purple Crop Top
+m1080|Ocean Bikini Top
+m1081|Red Bikini Top
+m1082|Red Cat Bikini Top
+m1083|Green Cat Bikini Top
+m1084|Taisho Girl Top
+m1085|Cosplay Police Uniform
+m1086|Red Dress
+m1087|Orange Waitress Uniform
+m1088|Iron Armor
+m1089|New Uniform A Top
+m1090|Go-Get-'Em Cheer Top
+m1091|Black Bunny
+m1092|Lady's Blazer: Blue
+m1093|Enya Body
+m1094|Kumako Body
+m1095|Clown Body
+m1096|Red Gym Clothes
+m1097|Green Gym Clothes
+m1098|Red Sailor Uniform
+m1099|Green Sailor Uniform
+m1100|White Police Top
+m1101|Pink Police Top
+m1102|Yellow Cheer Top
+m1103|Blue Cheer Top
+m1104|White Nurse Uniform
+m1105|Blue Nurse Uniform
+m1106|Energetic Maid Outfit
+m1107|Graceful Maid Outfit
+m1108|Cosplay Bunny: Black
+m1109|Cosplay Bunny: Blue
+m1110|Blue Blazer Uniform
+m1111|Green Blazer Uniform
+m1112|Blue Tracksuit Top
+m1113|Green Tracksuit Top
+m1114|Shrine Garb: Lapis Blue
+m1115|Shrine Garb: Black
+m1116|Blue Chinese Dress
+m1117|Black Chinese Dress
+m1118|School Swimsuit: Blue
+m1119|School Swimsuit: Pink
+m1120|Office Suit: Pink
+m1121|Office Suit: Black
+m1122|Blue Nun's Habit
+m1123|Green Nun's Habit
+m1124|Blue Pirate Top
+m1125|Green Pirate Top
+m1126|Ballerina: Pretty
+m1127|Ballerina: Lovely
+m1128|Cowgirl Shirt: B
+m1129|Cowgirl Shirt: R
+m1130|Blue Santa Outfit
+m1131|Yellow Santa Outfit
+m1132|Dancer Outfit: Purple
+m1133|Dancer Outfit: Black
+m1134|Flight Uniform: Red
+m1135|Flight Uniform: Orange
+m1136|Matador: Gale
+m1137|Matador: Champion
+m1138|Top Chef Top
+m1139|Legendary Chef Top
+m1140|Red Army Top
+m1141|Blue Army Top
+m1142|Blue Idol Dress
+m1143|Yellow Idol Dress
+m1144|Shinobi Garb: Crimson
+m1145|Shinobi Garb: Black
+m1146|Pink Happi Coat
+m1147|Green Happi Coat
+m1148|Town Kimono: Blue
+m1149|Town Kimono: Purple
+m1150|Green Mini Yukata
+m1151|Red Mini Yukata
+m1152|Special Suit: Blue
+m1153|Special Suit: Red
+m1154|Fur Outfit: Blue
+m1155|Fur Outfit: Purple
+m1156|Blue Delinquent Coat
+m1157|Green Delinquent Coat
+m1158|Warrior's Armor: Red
+m1159|Warrior's Armor: Green
+m1160|Doomsday Outfit: Green
+m1161|Doomsday Outfit: Red
+m1162|Striped Pajamas: Pink
+m1163|Striped Pajamas: Black
+m1164|Fur Cloak: Pink
+m1165|Fur Cloak: Green
+m1166|Black Coat: Y
+m1167|Black Coat: B
+m1168|Red Sexy Dress
+m1169|Blue Sexy Dress
+m1170|Yellow Amazon Top
+m1171|Black Amazon Top
+m1172|Blue Taisho Girl Top
+m1173|Green Taisho Girl Top
+m1174|Cosplay Police: Black
+m1175|Cosplay Police: Purple
+m1176|White Dress
+m1177|Dress 2
+m1178|Pink Waitress Uniform
+m1179|Blue Waitress Uniform
+m1180|Gold Armor
+m1181|Black Armor
+m1182|New Uniform B Top
+m1183|New Uniform C Top
+m1184|Go-Go Cheer Top
+m1185|Groovy Cheer Top
+m1186|Red Bunny
+m1187|Blue Bunny
+m1188|Lady's Blazer: Red
+m1189|Lady's Blazer: Green
+m1190|Evening Dress: Red
+m1191|Evening Dress: Blue
+m1192|Evening Dress: Orange
+m1193|Red Work Top
+m1194|Blue Work Top
+m1195|Black Work Top
+m1196|Black Tuxedo Top
+m1197|Purple Tuxedo Top
+m1198|Blue Tuxedo Top
+m1199|White Martial Arts Top
+m1200|Blue Martial Arts Top
+m1201|Black Martial Arts Top
+m1202|Bus Guide Top
+m1203|White Bus Guide Top
+m1204|Orange Bus Guide Top
+m1205|Novice Sushi Chef Top
+m1206|Skilled Sushi Chef Top
+m1207|Master Sushi Chef Top
+m1208|Black Suit Top
+m1209|Pink Suit Top
+m1210|Blue Suit Top
+m1211|Purple Gothloli Yukata
+m1212|Blue Gothloli Yukata
+m1213|Red Gothloli Yukata
+m1214|Purple One-Piece Dress
+m1215|Red One-Piece Dress
+m1216|Blue One-Piece Dress
+m1217|Striped Swimsuit: Blue
+m1218|Striped Swimsuit: Green
+m1219|Striped Swimsuit: Pink
+m1220|Biker Suit
+m1221|Biker Suit: Blue
+m1222|Biker Suit: Red
+m1223|Army Tank Top
+m1224|Army Tank Top: Black
+m1225|Army Tank Top: Brown
+m1226|Breezy Dress
+m1227|Breezy Dress: Blue
+m1228|Breezy Dress: Yellow
+m1229|Kimono: Orange
+m1230|Kimono: Red
+m1231|Kimono: Blue
+m1232|School Uniform
+m1233|School Uniform 1
+m1234|School Uniform 2
+m1235|Lab Coat
+m1236|Lab Coat 1
+m1237|Lab Coat 2
+m1238|Black Shinobi Garb
+m1239|Black Shinobi Garb 1
+m1240|Black Shinobi Garb 2
+m1241|Skeleton Bodysuit
+m1242|Skeleton Bodysuit 1
+m1243|Skeleton Bodysuit 2
+m1244|Pajamas
+m1245|Pajamas 1
+m1246|Pajamas 2
+m1247|Ronin
+m1248|Ronin 1
+m1249|Ronin 2
+m1250|Riding Outfit
+m1251|Riding Outfit 1
+m1252|Riding Outfit 2
+m1253|Mummy Bandages
+m1254|Mummy Bandages 1
+m1255|Mummy Bandages 2
+m1256|Angel Outfit
+m1257|Angel Outfit 1
+m1258|Angel Outfit 2
+m1259|Gothloli Devil Outfit
+m1260|Gothloli Devil Outfit 1
+m1261|Gothloli Devil Outfit 2
+m1262|Folk Costume
+m1263|Green Folk Costume
+m1264|Purple Folk Costume
+m1265|Kokurei's Outfit
+m1266|Papkina's Outfit
+m1267|Isekotz's Outfit
+m1995|★RockPants
+m1996|DeadSkirt
+m1997|Tight Skirt
+m1998|Magic Academy Skirt
+m1999|KingPants
+m2000|Bikini Bottom
+m2001|Bloomers
+m2002|Sailor Skirt
+m2003|Police Uniform Bottom
+m2004|Red Cheer Bottom
+m2005|Elementary Skirt
+m2006|Checked Skirt
+m2007|Fate's Casual Bottom
+m2008|North High Skirt
+m2009|Maid Skirt
+m2010|Homurahara Skirt
+m2011|Blue Cat Bikini Bottom
+m2012|Red Pirate Bottom
+m2013|Green Harem Pants
+m2014|Cowgirl Pants: W
+m2015|Red Santa Skirt
+m2016|Trainee Cook Bottom
+m2017|Army Uniform Bottom
+m2018|Shinobi Garb: Blue
+m2019|Chic Skirt
+m2020|Overall Skirt
+m2021|Shorts
+m2022|Madoka Legs
+m2023|Green Miniskirt
+m2024|Pink Skirt
+m2025|Red Delinquent Pants
+m2026|Black Leggings: R
+m2027|Green Amazon Bottom
+m2028|Blue Harem Pants
+m2029|Red Harem Pants
+m2030|Orange Miniskirt
+m2031|Purple Miniskirt
+m2032|Ocean Bikini Bottom
+m2033|Red Bikini Bottom
+m2034|Red Cat Bikini Bottom
+m2035|Green Cat Bikini Bottom
+m2036|Taisho Girl Bottom
+m2037|Cosplay Police Mini
+m2038|Steel Tassets
+m2039|New Uniform A Bottom
+m2040|Go-Get-'Em Cheer Bottom
+m2041|Lady's Skirt: Blue
+m2042|Red Bloomers
+m2043|Green Bloomers
+m2044|Sailor Skirt: Red
+m2045|Sailor Skirt: Green
+m2046|White Police Bottom
+m2047|Pink Police Bottom
+m2048|Yellow Cheer Bottom
+m2049|Blue Cheer Bottom
+m2050|Checked Skirt: Blue
+m2051|Checked Skirt: Green
+m2052|Blue Tracksuit Bottom
+m2053|Green Tracksuit Bottom
+m2054|Blue Pirate Bottom
+m2055|Green Pirate Bottom
+m2056|Cowgirl Pants: B
+m2057|Cowgirl Pants: R
+m2058|Blue Santa Skirt
+m2059|Yellow Santa Skirt
+m2060|Top Chef Bottom
+m2061|Legendary Chef Bottom
+m2062|Red Army Bottom
+m2063|Blue Army Bottom
+m2064|Blue Delinquent Pants
+m2065|Green Delinquent Pants
+m2066|Black Leggings: Y
+m2067|Black Leggings: B
+m2068|Yellow Amazon Bottom
+m2069|Black Amazon Bottom
+m2070|Blue Taisho Girl Bottom
+m2071|Green Taisho Girl Bottom
+m2072|Cosplay Police Mini: Black
+m2073|Cosplay Police Mini: Purple
+m2074|Gold Tassets
+m2075|Black Tassets
+m2076|New Uniform B Bottom
+m2077|New Uniform C Bottom
+m2078|Go-Go Cheer Bottom
+m2079|Groovy Cheer Bottom
+m2080|Lady's Skirt: Red
+m2081|Lady's Skirt: Green
+m2082|Red Work Bottom
+m2083|Blue Work Bottom
+m2084|Black Work Bottom
+m2085|Black Tuxedo Bottom
+m2086|Purple Tuxedo Bottom
+m2087|Blue Tuxedo Bottom
+m2088|White Martial Arts Bottom
+m2089|Blue Martial Arts Bottom
+m2090|Black Martial Arts Bottom
+m2091|Bus Guide Bottom
+m2092|White Bus Guide Bottom
+m2093|Orange Bus Guide Bottom
+m2094|Novice Sushi Chef Bottom
+m2095|Skilled Sushi Chef Bottom
+m2096|Master Sushi Chef Bottom
+m2097|Black Suit Bottom
+m2098|Pink Suit Bottom
+m2099|Blue Suit Bottom
+m2100|Camo Pants
+m2101|Camo Pants: Black
+m2102|Camo Pants: Brown
+m2103|Army Uniform 2
+m2104|Army Uniform 2-1
+m2105|Army Uniform 2-2

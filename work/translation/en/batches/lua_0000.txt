@@ -1,0 +1,101 @@
+0|This is {Nendoro World}, a strange, fun and adorable world where Nendoroids live just as they please.
+1|But in that peaceful world, a small disturbance was brewing...
+2|^{Nendoro Academy ~ Flower Beds ~}
+3|G-Gu... Gu...!
+4|GUMAAAAAAAAAAAA!!!!!
+5|Wh-What's wrong!?\nDid something happen?
+6|Oh! <Black★Rock Shooter>!\nLook at this flower, guma!\nIsn't it cute, guma?
+7|Uh, yeah. It's cute, but... what about it? Does it have something to do with that scream just now?
+8|Gumako grew this one herself, guma! It bloomed so cute that looking at it made me so happy, I just had to shout, guma...
+9|Aah, it's so cute...!\nIt's so cute, gumaaaaaaaa!!!!!
+10|O-Oh, I see.\nWell, um, good for you.
+11|So I want the gods to see it too, and I'm taking it to the {Temple}, guma! One look at this flower and even the gods will have to smile, guma!
+12|The gods... Of course... Maybe we've been hearing those strange rumors lately because the power of smiles is fading...
+13|If we make the gods smile, we might be able to stop the strange events at the academy. That's what you were thinking, right? I'm impressed.
+14|Huh? I don't really get it, but Gumako is impressive, guma!\nI'm so happy, guma!
+15|Sorry for holding you up. You should hurry and offer that flower at the {Temple}. I'll follow your example and do my best for the academy too.
+16|Okay! I don't really get it, but I'll do my best, guma! Gumako is off to give it her all, guma! See you later, guma!
+17|Well, I said that, but...\nwhat should I do now?
+18|The "strange rumors" <Black★Rock Shooter> means are the ones about eerie happenings at {Nendoro Academy}.
+19|She has convinced herself that <Gumako> is taking a flower to the {Temple} in order to stop those eerie happenings.
+20|And so <Black★Rock Shooter> now wants to do something for the academy as well.
+21|First, I'll gather information on the eerie happenings at the academy. I can work out the rest after that.
+22|And so, the adventures of the Nendoroids begin!
+23|\n^{Nendoro Academy}
+24|Obtained {[STR TREASURE_NAME]}.
+25|Found {[STR TREASURE_NAME]}.\n...But you can't carry any more of this item.
+26|Leave this map?
+27|Yes
+28|No
+29|The battle will restart.
+30|It won't open...\nIt seems to be locked.
+31|Return to the entrance?
+32|Go deeper into the cavern?
+33|Hello!\nWelcome to {Nendoro Academy}!
+34|We sure have a lot of visitors today.
+35|I love your outfit!\nI wish I could wear clothes like that.
+36|I bombed this test...\nAnd I was so sure of myself, too.
+37|The kendo teacher said, "To land strong attacks, what you need above all is {Strength}!!!" I wonder if that's true.
+38|Graffiti and a suspicious figure. <Black★Rock Shooter> began her investigation to solve the mystery of {Nendoro Academy}.
+39|You completed your first mission.
+40|Somebody just went into the staff room...\nI wonder what they wanted in there.
+41|Who's there!?\nIs somebody there...?
+42|Ah! Hey, wait...!
+43|Well, that was blatantly suspicious. They might have something to do with this graffiti. I'll go after them.
+44|Maybe I'll doodle something♪\nWhat should I draw?♪
+45|Teacheeer!\nSomebody's scribbling on the blackboard!
+46|Huh? You're not the teacher.\nSorry about that.
+47|It's some mysterious graffiti.\nLooking at it is making you sad...
+48|*yawn*... And I was sleeping so well, too...\nWhat's all the noise about?
+49|This game is a work of fiction, guma. It has nothing to do with real people or groups, guma. Everyone in it is a Nendoroid, so it has nothing to do with the original stories either, guma!
+50|So keep that in mind, guma!
+51|What is this graffiti...?\nLooking at it makes me sad, but...\nwho would draw something like this...?
+52|Huh...?\nThis graffiti won't come off...\nWhat did they draw it with...?
+53|Um... Am I in the way...? I'm looking for someone suspicious. You haven't seen anyone, have you...?
+54|Someone suspicious? What's that supposed to mean? Are you talking about us?
+55|Huh? No... I didn't mean it like that at all...
+56|Liar! Trying to weasel out of it!? You make me so mad! You're not getting away with this!
+57|C-Calm down! It's a misunderstanding!\nYou're not the ones I'm looking for...!
+58|Oh, shut up!\nWe're going to beat you up!
+59|H-Hey, hold on!!!?
+60|I did it! I won!\n...Oh no, what have I done!?\nI fought back without thinking!\nSorry, are you okay?
+61|Ugh... Ow, ow, ow...\nHuh? What was I doing?
+62|What do you mean...? You attacked me out of nowhere. You don't remember?
+63|I did...? Now that you mention it, I feel like I was really worked up until just a moment ago... I wonder why.
+64|That's...\nWell, I don't know either.
+65|Y-Yeah, of course not... I'm sorry... I'm feeling a little sick, so I think I'll be going...
+66|What was that all about? I don't get it at all... Maybe I should call it a day and head home too...
+67|...Wait, no! I was chasing that suspicious figure! I almost forgot all about it... I should look around some more.
+68|Welcome home,\nLady <Black★Rock Shooter>.
+69|?
+70|Is something... the matter?
+71|Pardon? You don't know where you are...?
+72|Please, you mustn't joke like that.\nYou set out from this very place earlier...
+73|...I see. So that is how it is...
+74|...Understood. I am sure you will remember soon, but allow me to explain everything once more.
+75|This is {Nendoro Manor}, the house where the smiles of the Nendoroids gather.
+76|I am the maid of this manor, and I attend to the daily needs of "everyone" here.
+77|...? You ask who "everyone" is?
+78|All of the kindhearted people who are called to this manor and who will travel together.
+79|When the time comes, I believe the others will arrive at this manor as well. It is that kind of place, after all...
+80|Now then... I am usually over there at the {Counter}, so please call on me whenever you need anything.
+81|Cooking and laundry, of course, but I will also be glad to help with everyone's adventures (your {Missions}).
+82|About {"Missions"}
+83|Talk to the maid to choose a plan for a new adventure (a mission).
+84|Clearing missions can open up the next part of the story,
+85|and you may also receive {Level Ups} for your Nendoroids, items and other {Rewards}.
+86|If you want to quit the mission you have chosen partway through ({Retire}), talk to the maid as well.
+87|Next, you can leave a record of everyone's adventures ({Save}) in the {Book} over there.
+88|I recommend that you record your progress often.
+89|Next, allow me to explain that room.\nThis way, please.
+90|If you open this {Closet}, everyone can change freely into the outfits you collect on your adventures.
+91|About {"Equipment"}
+92|Examine the {Closet} to change the {Weapons} and {Outfits} you own.
+93|Some {Outfits} hold special powers.\nTry out all sorts of combinations.
+94|Lastly, please look over there.
+95|That {Elevator} cannot be used at the moment.
+96|I have already arranged for repairs, so it should be usable in the near future.
+97|Let me see... I expect the repairs will be finished by the time you have gathered a fair number of companions who use this manor.
+98|Please be patient for just a while longer.
+99|That concludes my brief explanation of this manor.
+100|I shall always be praying for everyone's safety from here.

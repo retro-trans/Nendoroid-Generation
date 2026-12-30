@@ -1,0 +1,240 @@
+2661|See you.
+2662|So you're the ones...! The ones who've been doing as you please in the name of our pirate crew!
+2663|...
+2664|What a creepy bunch...
+2665|...
+2666|There are a lot of them... It looks like we'll have to fight them one after another.
+2667|I'll take care of those ones over there! You handle this one!!
+2668|Let's go!!
+2669|It's thanks to you that I was able to defeat the fakes.
+2670|Thank you!!
+2671|Hey, you must be the one who accepted my request. Thanks for coming.
+2672|It seems that a twist in space-time called the {"Endless Corridor"} has appeared in this {cave}.
+2673|The entrances and exits are all tangled up. If this goes on, people will keep getting lost.
+2674|So I'd like to ask you to investigate.
+2675|Don't worry, it isn't that difficult. We know what caused the {"Endless Corridor"}.
+2676|There's a mannequin in a black martial arts uniform deep inside... That's what is causing the {"Endless Corridor"}.
+2677|If you defeat it, this twist in space-time should be undone too.
+2678|The problem is how to reach that mannequin... But we've got a good idea of that from our research, too.
+2679|Monsters stand in the way like gatekeepers at the entrances and exits of each area.
+2680|When you fight them, it seems that a certain monster shows up on the correct route.
+2681|In other words, if you follow that certain monster, you'll be able to reach the mannequin!
+2682|I don't know which monster is the right one...
+2683|But my hunch is that it's something like a minion of the mannequin in the black martial arts uniform!
+2684|Well, I'm counting on you to investigate!
+2685|Try fighting the enemies. If one that stands out a little shows up, that path is sure to be the right one! I'm counting on you!
+2686|Obtained [STR TREASURE_NAME].
+2687|Found [STR TREASURE_NAME].\n...But you can't carry any more of them.
+2688|Ooooohhhhhhhhh...!!
+2689|Hey, well done! The twist in space has been undone! Now we can rest easy.
+2690|Thank you!!
+2691|I am most deeply honored that you have accepted my challenge.
+2692|To fight at times with grace, at times with ferocity, and to captivate the audience. Such is my duty as a matador...
+2693|Then, here I come!
+2694|...Magnificent.
+2695|I have been made keenly aware that my abilities are still far from sufficient.
+2696|When next we meet, I promise to have grown stronger, and to show you a fight that will captivate many.
+2697|I have been waiting for you.
+2698|Thank you for accepting my challenge once again.
+2699|Then, let us fight with grace!
+2700|So my strength is still not enough...
+2701|However, I too have my pride as a matador.
+2702|Next time, I shall seize victory without fail!
+2703|...I have been waiting for you.
+2704|I shall say no more.
+2705|Now, let us fight with ferocity!
+2706|...Just as I would expect of you.
+2707|It is frustrating that I could not seize victory...
+2708|But it is because of these fights that I have been able to grow this much as a matador.
+2709|I shall continue to hone my skills even further.
+2710|And once I have grown into a matador I can be proud of, I shall challenge you again!!
+2711|I am Manneking...\nThe mannequin among mannequins.
+2712|Do not take me lightly just because I am a mannequin...
+2713|I am the king who rules over the mannequins of this world. I am in a different class from those common mannequins.
+2714|Heh heh heh heh heh...
+2715|Now, let us fight.
+2716|I can hardly wait to see the moment your faces turn to fear!!
+2717|Urghh...
+2718|I have been... defeated?\nIt cannot be...
+2719|But... remember this... Above me, the King...
+2720|...there is a Kaiser...
+2721|I am Mannekaiser!! I stand at the very top of all mannequins!!
+2722|You are the ones who defeated Manneking, are you not?
+2723|But do not get carried away just because you defeated the likes of him...
+2724|His strength does not even come up to my ankles!!
+2725|I am number one in the mannequin world!! The greatest of all mannequins, the emperor of the mannequin world!! My name is Mannekaiser!!
+2726|Now, come at me. And taste to the fullest the terror of mannequins!!
+2727|Wahahahahahaha!
+2728|I... am defeated...
+2729|But even though I have lost...
+2730|...the fact that I am number one in the mannequin world does not change...!!
+2731|...And there you have it. I admit defeat, but do not forget that!
+2732|Then, let us meet again.
+2733|Wahahahahahaha!!
+2734|I want you to find me a piece of {Ancient Earthenware}. It's very rare.
+2735|Obtained 1 {Ancient Earthenware}!
+2736|Thank you very much for accepting my request.
+2737|Actually, an ancient device, which we believe was made by the ancients, was somehow set in motion.
+2738|It has caused a twist in space-time called the {"Endless Corridor"}.
+2739|Because of the {"Endless Corridor"}, the entrances and exits are all mixed up...
+2740|The legends left by the ancients speak of fighting the monsters that stand at the entrances and exits of each area.
+2741|They say that if an enemy unlike the other monsters appears, that is the correct route.
+2742|And if you defeat the enemy who waits at the end of that route, the calamity will be brought to an end...
+2743|Please. Put an end to the cause of the {"Endless Corridor"} and return the {Temple} to normal!
+2744|To reach the enemy who is the source of the calamity, you must fight, and take the routes where the special enemy appears.
+2745|I am counting on you.
+2746|I won't forgive you...!\nThis {Temple} is mine!!\nDon't come in here without asking...!!
+2747|The one we just saw...
+2748|It seems she was a sister who protected this {Temple} long, long ago.
+2749|The twist in space-time must have given form to her thoughts, and her thoughts alone...
+2750|In any case, the strange events in the {Temple} have now come to an end.
+2751|Thank you very much.
+2752|Uheehee...\nHave you come to catch us...?
+2753|But we won't be caught that easily...
+2754|Kh... We're up next!
+2755|Ahaha...♪\nNow it's our turn!!
+2756|We lost... But we can't let ourselves be caught yet!!
+2757|Everyone!! Run for it!!
+2758|Won't you join our army?
+2759|You won't join...?
+2760|Then how about this? You fight me, and if you lose, you join.
+2761|I won't take no for an answer...!!\nLet's go!!!
+2762|You're not bad at all...
+2763|...But I'm not giving up yet.
+2764|You defeated the Major...
+2765|That strength would be an asset! Won't you join our army...?
+2766|I see... You can't...
+2767|Then you will have to fight!
+2768|You're s... strong...
+2769|I may have lost...\nBut remember this.
+2770|Our army has made your enlistment its top-priority mission!
+2771|You're the one who... defeated the Lieutenant Colonel... The soldier our army is talking about...
+2772|You know what I want to say, don't you?
+2773|Then you will have to fight!
+2774|Ughhhh...\nSo the mission is a failure...
+2775|I'll give up on your enlistment... But fighting someone strong is a good exercise.
+2776|Come again when you have some free time. I would like to spar with you once more.
+2777|I want you to collect {Rainbow Swallowtails}. They're known as the jewels of the forest. Please!
+2778|Obtained a {Rainbow Swallowtail}!
+2779|You must be the one who accepted my request. Thank you!
+2780|Actually, some {mannequins} ran off with the {Umami Mushrooms} I worked so hard to pick.
+2781|Please!\nGet them back for me!
+2782|There are 3 {Umami Mushrooms} in all that I want you to get back.
+2783|I'll be keeping watch so that the {mannequins} don't leave the forest! I'm counting on you.
+2784|Wow, you got them back for me!? Those mannequins are such a nuisance... Anyway, thank you!
+2785|The {mannequins} ran off with 3 {Umami Mushrooms} in all.
+2786|Good luck!
+2787|Oh, thank goodness.\nYou accepted my request!
+2788|This forest is big and full of unusual things, right? So I came here for a picnic with two friends, but we got separated...
+2789|The trees and grass are so big that I can't find either of them.
+2790|Please!\nWon't you go and look for them?
+2791|They're wearing the same blazer as me, so I think you'll spot them right away. I'm counting on you!
+2792|They're both back. I'm glad I asked you. Thank you!
+2793|Please find 2 girls who are wearing the same blazer as me. I'm counting on you!
+2794|You came to help me!? Thank goodness. I got lost...
+2795|The way back is over there! Thank you!
+2796|Waaaaaaaaaah!
+2797|I was so scaaaaaared!!
+2798|The way back is over here? Thank goodness... Thank you for coming to help me!
+2799|What's this? You...
+2800|Kehkehkeh. Perfect timing. We're an invincible army that's never been beaten, you know?
+2801|I was just in the mood to run wild. Boys! Get 'em!!!!
+2802|Kehkehkehkeh!
+2803|Here we go!
+2804|If you're gonna run, now's the time!
+2805|Bweeeeeeeh!!\nMy invincible army!!!!!
+2806|Oh, you came!
+2807|The forest up ahead is a little strange. I hear there's a twist in space-time called the {"Endless Corridor"}...
+2808|You think you're going deeper in, and before you know it, you're at the entrance of the forest.
+2809|Or you try to head for the entrance and come out somewhere completely different...
+2810|And I was so looking forward to a nice picnic. It's such a nuisance.
+2811|So, would you please return the forest to normal, so that I can have my picnic safely?
+2812|The people who live around here say that when you fight the monsters in the forest, there's one that's different from the rest.
+2813|If you follow the route where that enemy is, I'm sure you can reach whatever is causing this nuisance!
+2814|Well then, I'll be waiting here having some tea, so I leave it to you.
+2815|They say that you can't tell which route is correct unless you actually fight the enemies.
+2816|When you fight them, the route with an enemy that's different from the rest is the correct one! I leave it to you.
+2817|So it's you. You're the one who's been getting in the way of our army's exercises.
+2818|By creating a twist in space-time in the forest, we were able to train my men more efficiently...
+2819|If you mean to interfere any further, I'll take you on myself!!
+2820|Kh... So I've lost...
+2821|Very well. We'll call an end to this exercise and withdraw.
+2822|Oh, it's back to normal!
+2823|Heehee...\nNow I can enjoy my picnic.
+2824|Thank you very much.
+2825|You're the challenger?\nAre you really strong...?
+2826|Well, fine!\nNow, fight me!
+2827|Kh... I lost...
+2828|It looks like I still haven't trained enough. I'll get even stronger so that I don't lose next time!!
+2829|It's you... I lost last time, but this time is different.
+2830|I used that humiliation as a springboard to power myself up. This time, I'll give you a taste of humiliation!
+2831|Oh-hohohoho hoho ho!\nNow, come at me!!
+2832|I lost... again... Me...\nThis is... all wrong...
+2833|It's you... This time...\nI'll humiliate you...
+2834|I can't go on losing time after time! I'm a fighting queen...
+2835|Heh heh. This time, I won't go down like before... I absolutely can't lose!
+2836|Oh-hohohohohoooo!\nNow! Let's enjoy our fight!
+2837|Kyiiiiiiiii!\nI lost again...
+2838|It's frustrating, but I admit defeat... But, but I can't let it end like this...
+2839|I'll keep on training here.\nSo come and fight me again!!
+2840|So you're the Small Fry Hunter I've heard about!
+2841|What's a Small Fry Hunter? It's a title given to someone who has defeated lots of monsters.
+2842|But, you know, the world doesn't need more than one Small Fry Hunter...
+2843|Let's settle once and for all which of us is the real Small Fry Hunter! Now, fight me!
+2844|Uuu... I lost...
+2845|It can't be helped... The title of Small Fry Hunter is yours...
+2846|Huh? You don't want it...?\nReally...?
+2847|Then I'm the one and only Small Fry Hunter in the world, right?
+2848|Hooray! Thank you!!!
+2849|A {mannequin} stole the keys to the warehouse where I keep some important things.
+2850|Please. I want you to get them back.
+2851|What was stolen were 3 {Star Keys}. I'm counting on you.
+2852|Thank you! Now I can rest easy... You really do good work, you know. I'd love to recruit you for my company.
+2853|Well, see you around.
+2854|What I want you to get back are the 3 {Star Keys} that the {mannequins} have.
+2855|Just 1 more to go.
+2856|I'm counting on you!
+2857|Just 2 more to go.
+2858|Obtained 1 {Key Card}!
+2859|I've lost my {Key Card}. I'll be in real trouble without it... Won't you look for it?
+2860|Hmm. So that's what it's like here... This is very interesting...
+2861|Huh? You were looking for me?
+2862|I'm interested in buildings like this, so I was just looking around... Oh, well.
+2863|I'll head back first, then. Thanks for looking for me.
+2864|It seems a student in a sailor uniform has wandered into this dangerous place...
+2865|There are monsters roaming around, so we have to get her to safety, fast!
+2866|I'll search this area, so you take the back of the building!
+2867|She's safe with us now. She was just looking around...? What a strange girl...
+2868|Oops. Never mind about her. Thank you for your cooperation!
+2869|The one I want you to rescue is a student in a sailor uniform. We have to get her to safety as soon as possible...
+2870|I'm counting on you!
+2871|Do you want something...?
+2872|Huh? Get out of here? Heh heh, whatever are you talking about?
+2873|This is going to be my new home. And people who come barging into someone's home...
+2874|...need to be punished!\nBoys! Get them!!!!!
+2875|Not yet!!\nYou're next! Go!!!
+2876|Ughhh... You're not bad...\nFinally, you'll face me!!!
+2877|I lost... I'll give up for today. But one day I'll get myself a new home!!
+2878|I'll show you the difference between our civilizations.
+2879|Kh... I never thought you'd be this strong... Did I underestimate the people of this era?
+2880|You came... I'll show you the power of the latest science!
+2881|Our science lost...!?\nI won't accept it!
+2882|If you get in the way of our noble goal, we'll show you no mercy!
+2883|Waaaaah! I worked so hard so I could show everyone who made fun of me and said it was just cosplay!!!
+2884|{Power Stones}... Those stones are beautiful and hold a mystic power that strengthens my own...
+2885|The stars tell me that if I ask you, I'll get what I want... Now, go and find me 2 {Power Stones}!
+2886|Obtained 1 {Power Stone}!
+2887|Don't follow me!
+2888|Now she's run off toward {Negacry Castle}. Please, go after her.
+2889|Kh... You just don't give up...! I'm going to get away from you, no matter what...!
+2890|I can't believe you chased me all the way here... Do you have nothing better to do?
+2891|...
+2892|...But somehow, I feel refreshed. Maybe because I haven't run around at full speed in so long.
+2893|I'm going back to my crew. I can't set an example for them if I go on moping forever.
+2894|From now on, I'll spread the latest technology through the world with even more energy, and show everyone our power!
+2895|Sorry for the trouble.
+2896|Because she lost to you the other day, our boss is sulking and has shut herself away.
+2897|You people take responsibility and get the boss back on her feet.
+2898|The boss ran off toward the {Temple}. It's your fault, so hurry up and go after her! We'll follow later!
+2899|The boss is in the room at the very end, straight ahead. There's nothing more we can do. We're counting on you.
+2900|What did you say to the boss!?\nShe suddenly ran away.

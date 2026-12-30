@@ -1,0 +1,170 @@
+231|I'm going to get angry!!!
+232|<Black★Rock Shooter> learned {★RockShoot}!
+233|Keh heh heh!\nThen I'll make you cry!\nBy punching you as hard as I can!!!
+234|See? Justice always wins!\nThere's no way I'd ever lose!
+235|D-Damn it! What's with you people!? You're not supposed to hit your precious statue back!
+236|Don't give us that selfish garbage! If you don't want any more punishment, come along quietly!
+237|Shut up! It looked like such a precious statue that I saved it for last, and now this...!
+238|Scribbling on the school was just a jab! I was going to mess with this statue last, so you'd be so shocked you'd cry...!
+239|Then I was going to have a good laugh at the sight! Why'd you have to go and fight back!!!
+240|How selfish can you get... Anyway, get away from the <Statue of Smiles> right now!
+241|Don't get cocky! If that's how it is, I'll make you cry directly, with my own two hands!!!
+242|There you are!\nI'm definitely going to catch you!
+243|Hold on!\nEveryone, look at that...!
+244|What the heck is going on...!\nWhat's happening here...!
+245|Huh...? No way...! The <Statue of Smiles> has a crying face...!?
+246|Ugh...!\nPfft... Heh...!\nWAHYAHAHAHAHA!!!!!
+247|Stop laughing!!!\nIs this your doing too!?
+248|How should I know!? I don't know why, but the statue started crying!!!
+249|And just look how shocked you are to see it! How am I supposed to not laugh at that!!!
+250|You don't know...?\nHow can you not know...!?\nThen why did this happen...?
+251|GYAHAHAHAHAHA! Oh man, my sides hurt! Thanks for the great show!
+252|Nooow then, what should I play at next?\nKeh heh heh...!
+253|Ah! Get back here!!!
+254|How could this happen...?\nWhat are we supposed to do...?
+255|What we have to do is clear. Make the statue smile again. But not knowing how to do it is...
+256|There's nothing we don't know. That mystery creature is obviously the cause!
+257|But it said it didn't know anything about it...
+258|It was obviously making that up! I can't imagine any cause but that thing!
+259|Yeah... Either way, we can't just leave it alone. Let's go after it!
+260|Right...!\nLet's go after it, all of us together!
+261|They're blatantly not planning to let us through. I wonder if there's something up ahead?
+262|The roof is up ahead...\nAnd so is the <Statue of Smiles>.
+263|Don't tell me someone's scribbling on the <Statue of Smiles>, the symbol of the academy!?
+264|It's off limits beyond this point.\nWe're not letting anyone through.
+265|If we want to make sure the statue is safe, it looks like we'll have to force our way through...
+266|I guess we have no choice.\nLet's beat them up real quick!
+267|I don't really want to do this, but no hard feelings, okay?
+268|Huh...? What was I doing here? I feel like I saw some strange creature...
+269|So they saw it too! That mystery creature must be right through here!
+270|Which means the <Statue of Smiles> is in danger too. We can't waste any time!
+271|Can we go through here now?
+272|Huh?\nOh, yes. Go ahead.
+273|All right!\nWhatever you are, you weird creature, I'm definitely going to teach you a lesson!
+274|Save your story progress so far?
+275|I think I'm lost...\nWhich way was the exit again...?
+276|People tend to overlook {Luck}, don't they? But it affects your {Accuracy}, {Evasion} and {Critical Rate}. You can't afford to ignore it!!
+277|There used to be a bridge here, but it's being repaired now. I hope they finish soon.
+278|The bridge has been repaired! Now it's easy to get to the other side.
+279|The weather's so nice, it feels great!
+280|I'm on a hike with my friends. The scenery in this forest is so pretty, it's really soothing.
+281|^{Nendoro Forest}
+282|"All participants must register as a team," huh... Hmmm...
+283|I'm a little bit interested, but I'd feel kind of awkward asking someone to join me...
+284|What's everybody up to, guma?\nIs it a festival, guma?
+285|No, it's a game tournament. Teams of three are going to compete in all sorts of things.
+286|Here in {Nendoro World}, fun events are always being held somewhere, so that everyone can keep smiling!
+287|That sounds fun, guma!\nGumako wants to enter too, guma!
+288|Y-You do? I don't care either way, but if you absolutely insist, I wouldn't mind being on your team.
+289|Oh! But Gumako had to go to the {Temple}, guma! I almost forgot, guma!
+290|Oh, never mind, then... So stop dawdling and get going!
+291|I will, guma.\nBye-bye!
+292|What is with that girl...?\nShe got my hopes up a little...
+293|<Louise>.\nHave you found a team yet?
+294|<Nanoha>... No, not yet. Actually, I'm still deciding whether to enter at all.
+295|Oh, I see! If you'd like, won't you please enter together with us?
+296|Huh? Whaaat!?\nYou two didn't have a full team yet?
+297|Nope. That's why I'd be happy if you joined us, <Louise>. Right, <Millhi>?
+298|Yes!\nPlease join us, <Louise>!
+299|W-Well... If you insist that much, I guess I have no choice. All right. I'll be on your team!
+300|Thank you, <Louise>!
+301|Then let's go and register our team right away.
+302|It looks like they're taking sign-ups over there. Let's go!
+303|{Toughness} is really important, you know. It reduces the {Physical Damage} you take from enemies.
+304|The game starts here. The rules are simple. Just overcome all kinds of trials and reach the goal at the far end.
+305|The rules are simple, all right.\nThe rules are.
+306|Could it be that you're scared, <Louise>?
+307|O-Of course not!\nThere's no way I'm scared!
+308|You have us with you, so please don't worry!
+309|I'm telling you, I'm not scared!\nListen to what I'm saying!
+310|If the three of you combine your strength, you can overcome any trial. Now, go and have fun!
+311|Okaaay!\nLet's go, everyone!
+312|Yes!\nLet's go and do our best!
+313|Hey, wait for me!\nWe don't know what's out there, so I said go carefully!
+314|Hello.\nThis is {Nendoro Forest}.
+315|You're here to sign up for the game? Then write all three of your names here.
+316|Our names? Okaaay.
+317|By the way, <Illya>, what kind of game is it going to be this time?
+318|It's a simple game. The three of you just work together to get past the obstacles and reach the goal.
+319|Those "obstacles" worry me. What exactly are we going to have to do?
+320|It wouldn't be a game if I told you that, would it? So it's a secret.
+321|Well, that's... true.\nI guess it can't be helped.
+322|I don't think it's scary, so you'll be fine.\nWell, look forward to it.
+323|Yeah!\nWe're looking forward to it!
+324|The game is being held over there. You can try it any time, as soon as you're ready.
+325|Understood.\nLet's be on our way, then.
+326|What's the matter?\nDid something happen?
+327|Perhaps that is one of the trials.
+328|That is?\nThey're just standing there spacing out.
+329|You three sure look like good friends...
+330|Huh!?\nWhat are you doing!?
+331|Didn't you make them angry? By saying they were standing there spacing out.
+332|I-It's my fault!?
+333|Good friends must be beaten up!
+334|H-Hey, hold on!?\nWhat's your problem!?
+335|This is a trial!
+336|Oh, is it!?
+337|Uh... Waaaah!\nWe loooost!!!
+338|Ah! Hey, everybody, wait...!
+339|They're gone... They challenged us out of nowhere and called it a "trial," but were they serious?
+340|Doesn't it mean that we can't move forward unless the three of us combine our strength?
+341|I see.\nI'm sure that's it!
+342|You're awfully quick to accept that.
+343|But there's no other reason for us to fight, is there?
+344|And it's fun to fight together with everyone!
+345|Now that you put it that way... All right. Let's not worry about the little things and just keep going.
+346|Yeah!\nLet's all head for the goal together!
+347|It's quiz time!
+348|Oh, my! So next is a quiz!
+349|There is one cake. However, there are three of you. Now, what will you do?
+350|One cake for three people!?\nWell, obviously--
+351|We'd split it into three equal pieces and all eat it together, of course.
+352|That's right. Or rather, is there any other answer?
+353|Huh!? I-Is that the answer...?\nAnd here I was thinking...
+354|Three equal pieces...?\nWhat a boring answer...
+355|Why won't you try to hog it!?\nYou could just eat the whole thing yourself!
+356|Why?\nIt tastes better when everyone eats together!
+357|<Nanoha> is right. Besides, even if one person did get it all, how would we decide who that is?
+358|By rock-paper-scissors, I bet!
+359|You fight. You beat up the other two and keep it all for yourself... Like this!
+360|Hey, <Illyasviel>! Why are you suddenly talking about fighting... and she's gone!
+361|Ow, ow, ow...\nHuh? What was I doing again...?
+362|What do you mean? It was a quiz, remember?
+363|Though in the end, it stopped being a quiz.
+364|We won, so may we go on ahead?
+365|Huh?\nOh, yes. Go right ahead...
+366|They were acting kind of strange.\nI wonder if they're okay...
+367|I don't think those girls are the only ones acting strange around here.
+368|That may be a part of the game too.\nAnyway, let's head for the goal.
+369|Oh, are you a customer?
+370|Me? No, no, I'm not anyone suspicious~
+371|I'm from {Nendoro Department Store}, and I'll be in your care from today on~
+372|Someone from the manor came to us for advice, so I've been allowed to open a little branch shop in this space~
+373|I've got useful {Items}, {Outfits}, lovely {Accessories} and more in stock, so please come and shop with me~
+374|You there, stop right where you are.
+375|You there, hold it a moment.
+376|Again...?\nWhat is it this time?
+377|Now all three of you, split up.
+378|Is this all right?
+379|Huh!?\nWhat's this all about?
+380|Now, here is a question.
+381|Is it another quiz?
+382|Your two companions are in trouble right now.
+383|You're the ones who put them there!
+384|If you could save only one of the two, which would it be, <Nanoha> or <Millhiore>!?
+385|Wh-What are you talking about!?
+386|Come on, if you don't choose soon, they're both going to get hurt.
+387|Choose soon...!?
+388|Never mind about me!\nPlease, save <Nanoha>!
+389|No, <Louise>!\nI'll be fine!\nSave <Millhi>!
+390|Quiet, both of you!
+391|Now, which will it be?\n<Nanoha>?\n<Millhiore>?
+392|My answer...\nwas decided from the very start...!
+393|I'm going to save them both!
+394|<Louise>!
+395|Y-You can't!\nYou're not allowed to choose that answer!
+396|Shut up, shut up, shut up!\nThere's no way I could choose just one!
+397|If you don't want to get hurt yourself, let them both go right now!
+398|<Louise>...!
+399|I can't believe it. I never thought you'd choose such a stupid answer...
+400|What did you say!?\nWhat's stupid about it!?

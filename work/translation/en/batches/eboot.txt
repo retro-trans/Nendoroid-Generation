@@ -1,0 +1,148 @@
+e20d2d8|There is not enough free space on the storage media.\nYou need %dKB more to save.
+e20d350|No save data was found.\nPlease insert storage media\nthat contains save data.
+e20d3d4|The save data is corrupted.
+e20d424|The process was interrupted by sleep mode.
+e20d4b0|There is not enough free space on the storage media.\nYou need %dKB more to install.
+e20d530|Data Install\n\nFailed to load the install data.\nThe game will load from the UMD® only.\n\nUse of install data was set to OFF.
+e20d65c|No install data was found.\nThe game will load from the UMD® only.\n\nUse of install data was set to OFF.
+e20d768|The install data is corrupted.\nThe game will load from the UMD® only.\n\nUse of install data was set to OFF.
+e20d874|The battery is too low.\nThe battery must be at 50% or more\nto start the installation.
+e20d908|The downloadable content is corrupted.
+e20d94c|No storage media is inserted.\nPlease insert storage media.
+e20d9b8|The storage media was removed.\nPlease insert storage media.
+e20da18|The storage media is locked.\nPlease unlock the storage media\nand insert it again.
+e20daa4|The storage media could not be accessed. Please insert the storage media again.
+e20db18|The file was not found. Please insert the storage media again.
+e20db80|No UMD® is inserted.\nPlease insert the UMD®.
+e20dbdc|The UMD® was removed.\nPlease insert the UMD®.
+e20dc30|An internal error occurred.
+e20dc5c|An error occurred.
+e20dc88|Install Data
+e20dca8|Install data for\n"%s".
+e20ea74|Nendoroid Generation
+e21b7e0|About Data Install\n\nThe English patch does not support\nData Install: it would only install\nthe original Japanese version.\nPlease choose "No" on the next screens.
+e21b934|Saving the install data requires\nstorage media with at least\n%dMB of free space.
+e21b9b4|Data Install is not supported by the\nEnglish patch. Please choose "No".\n\nSave the install data anyway?\n(This takes about %d minutes.)
+e21ba90|The install data was saved.\n\nWhile install data is loading, the\nMemory Stick™ access lamp blinks.\nDo not remove the storage media or\nturn off the system during that time.\n\nUse of install data was set to ON.
+e21bc18|The install data is corrupted.\nDo you want to overwrite it?
+e21bc7c|Install data already exists.\nDo you want to overwrite it?
+e21bcf0|The data install was canceled.
+e21bd28|The data install was interrupted\nbecause the storage media was removed\nduring installation.
+e21bdb0|The data install was interrupted\nby sleep mode.
+e21be1c|The battery is too low.\nThe data install was interrupted.
+e21be8c|No UMD® is inserted.\nThe data install was interrupted.
+e21bee8|An error occurred.\nThe data install was interrupted.
+e21bf48|No storage media was found.\nThe data install will be canceled.
+e21bfac|The storage media is locked.
+e21bfe4|The storage media could not be accessed.\nThe data install will be canceled.
+e21c068|There is not enough free space on the storage media.\n\nThe data install requires at least\n%dMB of free space.\n\nDo you want to open the delete menu\nand delete data you don't need?
+e21c14c|Use of install data was set to ON.
+e21c378|System Data
+e21c3ec|Scenario Data
+e21c458|Replay Data
+e21c4d4|System data for\n"%s".
+e21c504|%s\nPlay Time %d:%02d\nMoney %dG\n%s LV %d
+e21c540|Ch. %d Ep. %d "%s"
+e21c55c|Song: "%s"\nStage: "%s"\n%s\nScore: %dP
+e21c598|Strange Rumors
+e21c5a8|Strange Events at the Academy
+e21c5c0|On the Academy Roof
+e21c5d8|The Game Tournament Begins!
+e21c5f0|The Best Friends Quiz?
+e21c604|Head for the Goal!
+e21c620|Treasure of Nendoro Cave
+e21c63c|The Battle for the Treasure!
+e21c650|What Is the Treasure?
+e21c664|Wishing for Smiles
+e21c678|Where's the Fruit!?
+e21c690|A Wish to the Sacred Tree
+e21c6ac|Trouble at Nendoro Academy
+e21c6c8|Suspicious Academy Figures
+e21c6e4|In Search of the Holy Stone
+e21c6f8|The Black & Gold Swordswoman
+e21c708|The Negacry Army!!
+e21c720|The Girl in Nendoro Forest
+e21c740|A Prayer at the Sacred Tree
+e21c754|The Mysterious Witch
+e21c76c|The Power of the Eraser Stone
+e21c788|The Light in the Cave
+e21c798|Rumors of the Temple
+e21c7a8|Showdown! The Negacry Army
+e21c7c8|Door to an Unknown World
+e21c7e8|A Forest of Giants!?
+e21c7f8|Beware of Fakes
+e21c810|Negacry Castle!
+e21c824|Battle at Negacry Castle
+e21c840|As Long as There Are Smiles
+e21c854|Labyrinth in Another World
+e21c870|With All Our Strength
+e21c888|A Vow of Smiles
+e21c89c|Scenario Clear Data
+e21c948|Black★Rock Shooter
+e21c970|Saber
+e21c980|Dead Master
+e21c998|Nanoha Takamachi
+e21c9a8|Fate Testarossa
+e21c9cc|Rider
+e21c9dc|Louise
+e21c9e8|Black Gold Saw
+e21ca08|Rin Tohsaka
+e21ca18|Gumako
+e21ca24|Haruhi Suzumiya
+e21ca34|Yuki Nagato
+e21ca44|Mikuru Asahina
+e21ca58|Arf
+e21ca64|Sakura Matou
+e21ca70|Illya
+e21ca7c|Reimu Hakurei
+e21ca8c|Marisa Kirisame
+e21ca9c|Kurisu Makise
+e21caac|Mayuri Shiina
+e21cabc|Remilia Scarlet
+e21cae0|Millhiore
+e21cb54|NEN-DO-ROIDO
+e21cb68|Lovely Generation
+e21cb90|Anemone
+e21cbb0|Colorful Synthesis
+e21cbcc|Chronicle
+e21cbdc|Harvest Waltz
+e21cbf4|Love-Colored Master Spark - Generation Edit.
+e21cc28|Maiden's Capriccio - Generation Edit.
+e21ccd4|Star Studio
+e21cce8|Tree Stump Stage
+e21cd00|House Stage
+e21cd14|Rainbow Studio
+e21cd28|Park Stage
+e21ce08|No system data was found.\n\nDo you want to create system data?
+e21ce6c|Failed to load the system data\nbecause it is corrupted.\n\nDo you want to create new system data?
+e21cf18|No storage media was found.\n\nDo you want to stop checking the storage media?
+e21cf88|Do you want to stop checking\nthe storage media?
+e21cfc8|An error occurred.\nFailed to load the system data.\n\nDo you want to stop checking the system data?
+e21d068|There is not enough free space on the storage media.\n\nCreating system data requires at least\n%dKB of free space.\n\nDo you want to open the delete menu\nand delete data you don't need?
+e21d150|Do you want to stop creating system data?
+e21d18c|No storage media was found.\n\nCreating system data requires\nstorage media with at least\n%dKB of free space.\n\nDo you want to stop creating system data?
+e21d274|The storage media is locked.\n\nTo create system data, please unlock the\nstorage media and insert it again.\n\nDo you want to stop creating system data?
+e21d36c|An error occurred.\nFailed to create the system data.\n\nDo you want to stop creating system data?
+e21d404|The storage media check was interrupted\nby sleep mode.\n\nDo you want to stop checking the storage media?
+e21d4b0|Creating system data was interrupted\nby sleep mode.\n\nDo you want to stop creating system data?
+e21d554|There is not enough free space on the storage media.\n\nSaving scenario data requires at least\n%dKB of free space.\n\nDo you want to open the delete menu\nand delete data you don't need?
+e21d640|Do you want to stop saving scenario data?
+e21d680|Saving scenario data was interrupted\nby sleep mode.\n\nDo you want to stop saving scenario data?
+e21d72c|Loading scenario data was interrupted\nby sleep mode.\n\nDo you want to stop loading scenario data?
+e21d7d8|No storage media was found.\n\nDo you want to stop checking the system data?
+e21d850|The system data has been updated.\n\nDo you want to save the updated system data?
+e21d8c8|Do you want to stop checking the system data?
+e21d90c|Do you want to stop updating system data?
+e21d948|There is not enough free space on the storage media.\n\nUpdating system data requires at least\n%dKB of free space.\n\nDo you want to open the delete menu\nand delete data you don't need?
+e21da34|No storage media was found.\n\nUpdating system data requires\nstorage media with at least\n%dKB of free space.\n\nDo you want to stop updating system data?
+e21db1c|The storage media is locked.\n\nTo update system data, please unlock the\nstorage media and insert it again.\n\nDo you want to stop updating system data?
+e21dc14|An error occurred.\nFailed to update the system data.\n\nDo you want to stop updating system data?
+e21dcac|The system data check was interrupted\nby sleep mode.\n\nDo you want to stop checking the system data?
+e21dd5c|Updating system data was interrupted\nby sleep mode.\n\nDo you want to stop updating system data?
+e21de00|There is not enough free space on the storage media.\n\nSaving replay data requires at least\n%dKB of free space.\n\nDo you want to open the delete menu\nand delete data you don't need?
+e21deec|Do you want to stop saving replay data?
+e21df2c|Saving replay data was interrupted\nby sleep mode.\n\nDo you want to stop saving replay data?
+e21dfd8|Loading replay data was interrupted\nby sleep mode.\n\nDo you want to stop loading replay data?
+e220348|Failed to load the\ndownloadable content.\n\nDo you want to try loading it again?
+e2203c8|Failed to load the\ndownloadable content.\n\nSome equipment can no longer be used.\n* Some equipped items were removed.
+e220488|Failed to load the\ndownloadable content.\n\nSome equipment can no longer be equipped.\n* It will be replaced with the default\nequipment.

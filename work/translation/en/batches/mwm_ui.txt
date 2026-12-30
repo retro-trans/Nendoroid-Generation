@@ -1,0 +1,550 @@
+m0|Intermission
+m1|Map A
+m2|Map B
+m3|Battle: Normal
+m4|Battle: Mid-Boss
+m5|Event: Serious
+m6|ME: Serious
+m7|NEN-DO-ROIDO
+m8|Dance Tune 60BPM
+m9|Dance Tune 90BPM
+m10|Dance Tune 120BPM
+m11|Dance Tune 150BPM
+m12|Dance Tune 180BPM
+m13|Lovely Generation
+m14|Anemone
+m15|Beautiful World
+m16|Colorful Synthesis
+m17|Chronicle
+m18|Harvest Waltz
+m19|Love-Colored Master Spark\n- Generation Edit.
+m20|Maiden's Capriccio\n- Generation Edit.
+m21|Pause Menu
+m22|Back to Game
+m23|Back to Replay
+m24|End Dance
+m25|End Replay
+m26|Yes
+m27|No
+m28|End the dance?
+m29|End the replay?
+m30|Back
+m31|OK
+m32|Dance Mode: Settings
+m33|Dance Mode: Choose BGM
+m34|Dance Mode: Choose Stage
+m35|Dance Mode: Results
+m36|Choose BGM
+m37|Choose Stage
+m38|Watch Replay
+m39|Start Dance
+m40|♪[STR BGM_NAME]
+m41|High Score
+m42|[NUM SCORE]P
+m43|Play Replay
+m44|Save Replay
+m45|Retry
+m46|Results
+m47|Obtained [COL SYS_NAM][STR ITEM_NAME][COL SYS_DEF].
+m48|Choose your settings, then start the dance.
+m49|Choose the BGM to dance to.
+m50|Choose the stage to dance on.
+m51|Watch a replay you have saved.
+m52|Start the dance.
+m53|Choose a BGM.
+m54|Choose a stage.
+m55|These are your results for this dance.
+m56|Play the replay of this dance.
+m57|Save the replay of this dance.
+m58|Start the dance over from the beginning.
+m59|End the dance.
+m60|[COL SYS_CHR][STR CHARA_NAME][COL SYS_DEF] learned the Special Skill\n[COL SYS_NAM]"[STR SKILL_NAME]"[COL SYS_DEF].
+m61|Learned the Union Skill\n[COL SYS_NAM]"[STR SKILL_NAME]"[COL SYS_DEF].
+m62|You tried hard to dance... probably!
+m63|You danced just a little bit well!
+m64|You danced fairly well!
+m65|You danced pretty well!
+m66|You danced well to the very end!
+m67|Your dancing skill in Dance Mode\nhas improved a little!
+m68|A new song has been added.
+m69|A new stage has been added.
+m70|Play the replay?
+m71|Retry?
+m72|Star Studio
+m73|Tree Stump Stage
+m74|House Stage
+m75|Rainbow Studio
+m76|Park Stage
+m238|Fight
+m239|Run
+m240|Union
+m241|Skills
+m242|Special
+m243|Focus
+m244|Items
+m245|Guard
+m246|Charge
+m247|[STR ITEM_NAME]
+m248|[STR CHARACTER]
+m249|learned "[STR SKILL_NAME]"!
+m250|"[STR SKILL_NAME]" is now Lv[NUM LEVEL]!
+m251|HP: [NUM HP_BEFORE]→[COL SYS_GRE][NUM HP_AFTER][COL SYS_DEF]
+m252|HP: [NUM HP_BEFORE]→[NUM HP_AFTER]
+m253|Str: [NUM STR_BEFORE]→[COL SYS_GRE][NUM STR_AFTER][COL SYS_DEF]
+m254|Str: [NUM STR_BEFORE]→[NUM STR_AFTER]
+m255|Cute: [NUM CUTE_BEFORE]→[COL SYS_GRE][NUM CUTE_AFTER][COL SYS_DEF]
+m256|Cute: [NUM CUTE_BEFORE]→[NUM CUTE_AFTER]
+m257|Tough: [NUM VIT_BEFORE]→[COL SYS_GRE][NUM VIT_AFTER][COL SYS_DEF]
+m258|Tough: [NUM VIT_BEFORE]→[NUM VIT_AFTER]
+m259|Agi: [NUM AGI_BEFORE]→[COL SYS_GRE][NUM AGI_AFTER][COL SYS_DEF]
+m260|Agi: [NUM AGI_BEFORE]→[NUM AGI_AFTER]
+m261|Heart: [NUM MIND_BEFORE]→[COL SYS_GRE][NUM MIND_AFTER][COL SYS_DEF]
+m262|Heart: [NUM MIND_BEFORE]→[NUM MIND_AFTER]
+m263|Luck: [NUM LUCK_BEFORE]→[COL SYS_GRE][NUM LUCK_AFTER][COL SYS_DEF]
+m264|Luck: [NUM LUCK_BEFORE]→[NUM LUCK_AFTER]
+m265|[STR CHARACTER] is now Lv[NUM LEVEL]!
+m266|You got away!
+m267|You couldn't get away!
+m268|[STR CHARA_NAME] is guarding!
+m269|[STR CHARA_NAME] is building up willpower!
+m270|[STR ITEM_NAME_0] obtained!
+m271|[STR ITEM_NAME_1], 
+m272|[STR ITEM_NAME_2], 
+m273|[STR CHARA_NAME] ran away!
+m274|Chapter [NUM chapter_no]
+m275|Chapter 1 title
+m276|Chapter 2 title
+m277|Chapter 3 title
+m278|Chapter 4 title
+m279|Chapter 5 title
+m280|Chapter 6 title
+m281|Chapter 7 title
+m282|Chapter 8 title
+m283|Chapter 9 title
+m284|Chapter 10 title
+m285|B★RS Face
+m286|Saber Face
+m287|Dead Master Face
+m288|Nanoha Face
+m289|Fate Face
+m290|Rider Face
+m291|Louise Face
+m292|BGS Face
+m293|Rin Face
+m294|Shana Face
+m295|NPC-01
+m296|Small Fry-01
+m297|Small Fry-02
+m298|Small Fry-03
+m299|Gumako Face
+m300|Haruhi Face
+m301|Yuki Face
+m302|Mikuru Face
+m303|Arf Face
+m304|Skeleton (White)
+m305|Skeleton (Black)
+m306|Skeleton (Red)
+m307|Sakura Face
+m308|Illya Face
+m309|Reimu Face
+m310|Marisa Face
+m311|Kurisu Face
+m312|Mayuri Face
+m313|Madoka Face
+m314|Remilia Face
+m315|Mannequin
+m316|Rabbit Monster
+m317|Ghost Monster
+m318|Millhiore Face
+m319|Rabbit Monster, Black
+m320|Rabbit Monster, White
+m321|Ghost Monster, Purple
+m322|Ghost Monster, White
+m323|Straw
+m324|Straw, Green
+m325|Straw, Red
+m326|One-Eyed Monster
+m327|One-Eyed Monster, Blue
+m328|One-Eyed Monster, Gold
+m329|Enya Face
+m330|Kumako Face
+m331|Clown Face
+m332|Final Boss, Form 1
+m333|Final Boss, Form 2
+m334|Communication
+m335|Dance
+m336|Enter Nendoro Manor
+m337|Go Out
+m338|Shopping
+m339|?????
+m340|!!Warning!!
+m341|You do not meet the requirements for this mission.
+m342|【Required】
+m343|【Not Allowed】
+m344|【Party Size】 Exactly [NUM ninzu1]
+m345|【Party Size】 Up to [NUM ninzu2]
+m346|【Party Size】 At least [NUM ninzu3]
+m347|[STR chara1]\n[STR chara2]\n[STR chara3]\n[STR chara4]
+m348|Nendoro Academy: 1F Hallway
+m349|Nendoro Academy: Staff Room
+m350|Nendoro Academy: Nurse's Office
+m351|Nendoro Academy: Janitor's Room
+m352|Nendoro Academy: 2F Hallway
+m353|Nendoro Academy: 2F Classroom A
+m354|Nendoro Academy: 2F Classroom B
+m355|Nendoro Academy: 2F Classroom C
+m356|Nendoro Academy: 2F Classroom D
+m357|Nendoro Academy: 3F Hallway
+m358|Nendoro Academy: 3F Classroom A
+m359|Nendoro Academy: 3F Classroom B
+m360|Nendoro Academy: 3F Classroom C
+m361|Nendoro Academy: Meeting Room
+m362|Nendoro Academy: Roof
+m363|Real Forest: Entrance
+m364|Real Forest: Area 1
+m365|Real Forest: Area 4
+m366|Real Forest: Area 5
+m367|Real Forest: Area 7
+m368|Real Forest: Area 2
+m369|Real Forest: Area 3
+m370|Real Forest: Area 6
+m371|Real Forest: Area 8
+m372|Real Forest: Area 9
+m373|Real Forest: Area 10
+m374|Real Forest: Great Tree Clearing
+m375|Nendoro Cave: Entrance
+m376|Nendoro Cave: B1F-C
+m377|Nendoro Cave: B1F-A
+m378|Nendoro Cave: B1F-B
+m379|Nendoro Cave: B2F-A
+m380|Nendoro Cave: B2F-B
+m381|Nendoro Cave: B2F-C
+m382|Nendoro Cave: B2F-D
+m383|Nendoro Cave: B3F-A
+m384|Nendoro Cave: B3F-B
+m385|Nendoro Cave: B3F-C
+m386|Nendoro Cave: B3F-D
+m387|Nendoro Cave: B4F
+m388|Nendoro Forest: Area 4
+m389|Nendoro Forest: Area 6
+m390|Nendoro Forest: Area 9
+m391|Nendoro Forest: Area 8
+m392|Nendoro Forest: Area 2
+m393|Nendoro Forest: Area 5
+m394|Nendoro Forest: Area 7
+m395|Nendoro Forest: Area 3
+m396|Nendoro Forest: Area 1
+m397|Nendoro Forest: Entrance
+m398|Nendoro Forest: Area 10
+m399|Nendoro Forest: Sacred Tree Clearing
+m400|Nendoro Manor: Entrance Hall
+m401|Nendoro Manor: 2F Hallway
+m402|Nendoro Manor: 3F Hallway
+m403|Nendoro Manor: 1F Japanese Room
+m404|Nendoro Manor: 2F Japanese Room
+m405|Nendoro Manor: 3F Japanese Room
+m406|Nendoro Manor: Costume Room
+m407|Nendoro Manor: 1F Western Room
+m408|Nendoro Manor: 2F Western Room
+m409|Nendoro Manor: 3F Western Room
+m410|Nendoro Temple: Altar of Smiles
+m411|Nendoro Temple: Passage 3
+m412|Nendoro Temple: Passage 2
+m413|Nendoro Temple: Passage 1
+m414|Nendoro Temple: Forgotten Altar
+m415|Nendoro Temple: Passage 4
+m416|Nendoro Temple: Passage 6
+m417|Nendoro Temple: Passage 5
+m418|Nendoro Temple: West Chamber
+m419|Nendoro Temple: Passage 7
+m420|Nendoro Temple: East Chamber
+m421|Nendoro Temple: Spiral Chamber
+m422|Nendo Plaza background area 00
+m423|Nendo Plaza background area 01
+m424|Nendo Arrival background area 00
+m425|Negacry Castle: L1 NW Passage
+m426|Negacry Castle: L1 Central Hall
+m427|Negacry Castle: L1 NE Passage
+m428|Negacry Castle: L1 SW Passage
+m429|Negacry Castle: Entrance Hall
+m430|Negacry Castle: L1 SE Passage
+m431|Negacry Castle: L2 NW Passage
+m432|Negacry Castle: L2 Central Hall
+m433|Negacry Castle: L2 NE Passage
+m434|Negacry Castle: L2 SW Passage
+m435|Negacry Castle: L2 Throne Antechamber
+m436|Negacry Castle: L2 SE Passage
+m437|Negacry Castle: Lost Throne
+m438|Negacry Labyrinth: Entrance
+m439|Negacry Labyrinth: Central Passage A
+m440|Negacry Labyrinth: Junction
+m441|Negacry Labyrinth: Central Passage B
+m442|Negacry Labyrinth: Central Passage C
+m443|Negacry Labyrinth: Terminus
+m444|Negacry Labyrinth: NW Passage A
+m445|Negacry Labyrinth: NW Passage B
+m446|Negacry Labyrinth: Power Spot C
+m447|Negacry Labyrinth: NE Passage A
+m448|Negacry Labyrinth: NE Passage B
+m449|Negacry Labyrinth: Power Spot D
+m450|Negacry Labyrinth: SW Passage A
+m451|Negacry Labyrinth: SW Passage B
+m452|Negacry Labyrinth: Power Spot A
+m453|Negacry Labyrinth: SE Passage A
+m454|Negacry Labyrinth: SE Passage B
+m455|Negacry Labyrinth: Power Spot B
+m456|Mysterious Cavern: Entrance
+m457|Mysterious Cavern: B10F
+m458|Mysterious Cavern: B20F
+m459|Mysterious Cavern: B30F
+m460|Mysterious Cavern: B40F
+m461|Mysterious Cavern: B50F
+m462|Mysterious Cavern: B60F
+m463|Mysterious Cavern: B70F
+m464|Mysterious Cavern: B80F
+m465|Mysterious Cavern: B90F
+m466|Mysterious Cavern: B100F
+m495|Mysterious Cavern: B[NUM FLOOR]F
+m1391|Nanoha Takamachi
+m1392|Black Gold Saw
+m1393|Rin Tohsaka
+m1394|Shana
+m1395|Haruhi Suzumiya
+m1396|Yuki Nagato
+m1397|Mikuru Asahina
+m1398|Sakura Matou
+m1399|Reimu Hakurei
+m1400|Marisa Kirisame
+m1401|Kurisu Makise
+m1402|Mayuri Shiina
+m1403|Madoka Kaname
+m1404|Remilia Scarlet
+m1405|Millhiore
+m1406|Downloadable Content
+m1407|A list of the downloadable content currently loaded.
+m1408|Failed to load\nthe downloadable content.\nTry loading it again?
+m1409|You obtained new equipment.\n"[STR PACK_NAME]"
+m1410|New missions have been added.\n"[STR PACK_NAME]"\n* Requires the [STR STAGE_NAME] map.
+m1411|Failed to load\nthe downloadable content.\nSome equipment can no longer be used.\n* Some equipped items were removed.
+m1412|Failed to load\nthe downloadable content.\nSome missions can no longer be played.\n* Some accepted missions were retired.
+m1413|Failed to load\nthe downloadable content.\nSome downloadable content\ncan no longer be used.
+m1414|Loaded additional equipment.\n"[STR PACK_NAME]"\ncan now be used.
+m1415|Loaded additional missions.\n"[STR PACK_NAME]"\ncan now be played.\n* Requires the [STR STAGE_NAME] map.
+m1416|Failed to load\nthe downloadable content.
+m2107|Nendoro Academy
+m2108|Real Forest
+m2109|Nendoro Cave
+m2110|Dummy
+m2111|Nendoro Temple
+m2112|Nendoro Forest
+m2113|Nendoro Manor
+m2114|Negacry Castle
+m2115|Negacry Labyrinth
+m2116|Mysterious Cavern
+m2519|Policewoman
+m2520|Maid Outfit
+m2521|Nanoha Uniform
+m2522|Staff
+m2523|Shop Clerk
+m2524|Work Clothes
+m2525|Tracksuit
+m2850|Select Character
+m2851|Characters
+m2852|Missions
+m2853|Options
+m2854|TIME [STR HOUR]:[STR MINUTE]
+m2855|[STR MONEY]G
+m2856|LV
+m2857|To Next LV
+m2858|HP
+m2859|Performer
+m2860|Attack
+m2861|Charm
+m2862|Defense
+m2863|Strength
+m2864|Cuteness
+m2865|Toughness
+m2866|Agility
+m2867|Heart
+m2868|Luck
+m2869|Character Skill: [COL SYS_GRE][STR TALENT_NAME][COL SYS_DEF]
+m2870|Parameters of the characters in your party.
+m2871|Parameters of all the characters who have joined you.
+m2872|Weapon
+m2873|Top
+m2874|Bottom
+m2875|Full Set
+m2876|Accessory 1
+m2877|Accessory 2
+m2878|Equipment Skills
+m2879|Equipment
+m2880|Basic Skills
+m2881|Select Item/Equipment List
+m2882|You have no items.
+m2883|Everyone
+m2884|Used the item.
+m2885|Change Equipment
+m2886|Change Members
+m2887|Rotate Model
+m2888|Sort
+m2889|Equipment List
+m2890|Skill List
+m2891|(Unequip)
+m2892|Choose a character to change equipment for.
+m2893|Choose the type of equipment to change.
+m2894|Choose what to equip.
+m2895|The equipment skills now in effect.
+m2896|Accessory
+m2897|Rearrange
+m2898|Status
+m2899|(Remove Character)
+m2900|Party Members
+m2901|Choose a character to swap out.
+m2902|Choose a character to add to your party.
+m2903|Choose a character to rearrange.
+m2904|Own [NUM ITEM_NUM]([NUM EQ_NUM])
+m2905|Sword
+m2906|Gun
+m2907|Fists
+m2908|Polearm
+m2909|Rod
+m2910|Choose who to use it on.
+m2911|HP went up by [NUM UP_NUM]!
+m2912|Strength went up by [NUM UP_NUM]!
+m2913|Cuteness went up by [NUM UP_NUM]!
+m2914|Toughness went up by [NUM UP_NUM]!
+m2915|Agility went up by [NUM UP_NUM]!
+m2916|Heart went up by [NUM UP_NUM]!
+m2917|Luck went up by [NUM UP_NUM]!
+m2918|Recovered [NUM REC_NUM] Crystal(s)!
+m2919|Mood improved!
+m2920|You won't run into enemies for a while!
+m2921|You'll run into enemies more often for a while!
+m2922|Returning to the dungeon entrance!
+m2923|Use
+m2924|[STR SKILL_NAME](Lv.[NUM LV])
+m2925|* Members: [STR CHARA_NAME_1], [STR CHARA_NAME_2]
+m2926|* Members: [STR CHARA_NAME_1], [STR CHARA_NAME_2], [STR CHARA_NAME_3]
+m2927|* Members: [STR CHARA_NAME_1], [STR CHARA_NAME_2], [STR CHARA_NAME_3], [STR CHARA_NAME_4]
+m2928|Equipment Skill List
+m2929|Details
+m2930|Client
+m2931|Reward: 
+m2932|Place:
+m2933|Terms:
+m2934|Target:
+m2935|[NUM REWARD_MONEY]G
+m2936|[STR CHARA_NAME] required
+m2937|[STR CHARA_NAME] not allowed
+m2938|Party of [NUM PARTY_MIN] or more
+m2939|Party of [NUM PARTY_MAX] or fewer
+m2940|Party of [NUM PARTY_MIN] to [NUM PARTY_MAX]
+m2941|Choose a mission to accept.
+m2942|Accept this mission?
+m2943|Retire from this mission?
+m2944|Unknown
+m2945|◆Reward◆
+m2946|◆EXP Bonus◆
+m2947|[STR ITEM_NAME] x[NUM ITEM_NUM]
+m2948|Money: [NUM MONEY]G
+m2949|+[NUM EXP] points
+m2950|Details of the mission you have accepted.
+m2951|[STR TARGET_NAME] [NUM NOW_NUM]/[NUM TARGET_NUM]
+m3244|Student Discount Set
+m3245|Katana
+m3246|Care Package from Mom
+m3247|Attachment
+m3248|Cosplay Outfits
+m3249|3-Ribbon Set
+m3250|Safe Travel Set
+m3251|Lucky Set
+m3252|Sweets Set
+m3253|Udon Set (Serves 3)
+m3254|Genius Set
+m3255|Nyan Nyan Nyan Set
+m3256|Idol Set
+m3257|Slow
+m3258|Normal
+m3259|Fast
+m3260|ON
+m3261|OFF
+m3262|Message Speed
+m3263|BGM Volume
+m3264|SE Volume
+m3265|Voice Volume
+m3266|Data Install
+m3267|Default
+m3268|Adjust how fast messages are displayed.
+m3269|Adjust the volume of the BGM.
+m3270|Adjust the volume of the SE.
+m3271|Adjust the volume of the voices.
+m3272|Choose whether to use the data install feature.
+m3273|Return the settings to their defaults.
+m3274|Return the settings\nto their defaults?
+m3275|Data
+m3276|Install
+m3277|Buy
+m3278|Sell
+m3279|Change Hairstyle
+m3280|Choose from the menu.
+m3281|Shop
+m3282|Skill Description
+m3283|Own
+m3284|Category
+m3285|Skill Name
+m3286|Change to this hairstyle? (○: OK)
+m3287|Hairstyle changed.
+m3288|Choose a character to change the hairstyle of.
+m3289|Buy this item? (○: OK)
+m3290|G
+m3291|x[STR ITEM_NUM]
+m3292|Total
+m3293|Buy this item?
+m3294|Sell this item?
+m3295|Amount
+m3296|×
+m3297|[STR GOODS]
+m3298|[NUM ITEM_NUM]([NUM EQ_NUM])
+m3299|Set
+m3300|There are no items you can buy.
+m3301|There are no items you can sell.
+m3302|Really buy it?
+m3303|Really sell it?
+m3304|Outfit
+m3305|Autoloading.
+m3306|Failed to load the data.
+m3307|1234567890123456789012345\n1234567890123456789012345\n1234567890123456789012345\n1234567890123456789012345\n1234567890123456789012345\n1234567890123456789012345
+m3308|Checking the storage media.
+m3309|Creating system data.\nPlease wait.
+m3310|Checking the system data.
+m3311|Updating the system data.
+m3312|Saving the system data.\nPlease wait.
+m3313|Cancel the data install?\n\n* If you cancel, the installed data\nwill not work.
+m467|Random dungeon background area 101
+m468|Random dungeon background area 102
+m469|Random dungeon background area 103
+m470|Random dungeon background area 104
+m471|Random dungeon background area 105
+m472|Random dungeon background area 106
+m473|Random dungeon background area 107
+m474|Random dungeon background area 108
+m475|Random dungeon background area 109
+m476|Random dungeon background area 110
+m477|Random dungeon background area 111
+m478|Random dungeon background area 112
+m479|Random dungeon background area 113
+m480|Random dungeon background area 114
+m481|Random dungeon background area 115
+m482|Random dungeon background area 116
+m483|Random dungeon background area 117
+m484|Random dungeon background area 118
+m485|Random dungeon background area 119
+m486|Random dungeon background area 120
+m487|Random dungeon background area 121
+m488|Random dungeon background area 122
+m489|Random dungeon background area 123
+m490|Random dungeon background area 124
+m491|Random dungeon background area 125
+m492|Random dungeon background area 126
+m493|Random dungeon background area 127
+m494|Random dungeon background area 128

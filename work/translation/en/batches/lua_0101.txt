@@ -1,0 +1,130 @@
+101|KYAAAAAAAAAAAAAH!!!!!
+102|Huh!?\nWhat was that scream?
+103|It's dangerous here!\nYou'd better run before you get attacked!
+104|Attacked? What happened?
+105|Somebody suddenly went berserk! They're attacking everyone in sight, and it's really scary!
+106|And it's not just people! There are creatures I've never seen before running wild, too!
+107|It'll be awful if you get caught up in it!\nCome on, let's run! Hurry!
+108|Someone who suddenly started attacking... That sounds just like those people from before...
+109|Maybe this has something to do with the eerie happenings at the academy, too...
+110|If they're like the ones from before, beating them should bring them back to their senses...
+111|All right... While I'm looking for that suspicious figure, I'll look into the people going berserk too!
+112|What's this graffiti...?\nI wonder who drew it.
+113|Huh? You're not the teacher.\nSorry about that.
+114|What should I do today? Studying is fine, but I feel like exercising too.
+115|I wish something interesting would happen.\nLike some suspicious incident...!
+116|When your spirits run high, it shows in your body! It's like... you feel power overflowing!!!
+117|Huh? You don't get what I mean?\nWhat I'm saying is, your feelings can make you stronger!
+118|Good kids shouldn't swing rulers around, okay? It looks like somebody here does, though... It's dangerous, you know!
+119|They say the higher your {Charm}, the stronger your {Performance Skills}. It's a really important stat for {Performers}!!
+120|Somebody with a scary vibe went into this classroom...
+121|They looked like they'd do something to me if our eyes met. I'm scared...
+122|What is with this!?\nAaargh, it's really getting on my nerves!!
+123|There's another student going berserk! I have to do something!
+124|<Haruhi> joined the party!
+125|My sixth sense is whispering that today's luck is the absolute worst...!
+126|She says she fell on the stairs just now. I'd say she's less unlucky than just clumsy...
+127|Huh...?\nWhat is that person doing?
+128|What do you mean, what!?\nCome on, look closer!
+129|Ah!!! She's doing graffiti!\nSo she's the culprit!?
+130|Huh...?\nIt won't come off...!
+131|Won't come off...? Maybe you're not putting enough strength into it? With enough willpower, you can rub out even permanent marker!
+132|I'm trying!\nBut it's no use.\nIt won't come off at all...!
+133|Even the one who drew it can't erase it... There may be some kind of trick to the graffiti itself...
+134|To the graffiti itself...? What is this graffiti in the first place?
+135|I don't know... I think I saw a creature I'd never seen before, and after I talked to it, I got this crazy urge to draw that picture...
+136|A creature you'd never seen before...?\nMaybe it's the same suspicious figure I saw...
+137|You mean... that creature is controlling people and making them scribble weird graffiti all over the place?
+138|Yes! I like it!\nNow this is getting interesting!
+139|There's nothing interesting about it! If that creature really made me do this graffiti, we can't let it run loose!
+140|You're right.\nWe have to catch it as soon as possible.
+141|You're saying you'll help me catch it? Thank you! I'm <Arf>. Nice to meet you.
+142|I'm <Black★Rock Shooter>.\nNice to meet you too.
+143|I was already looking into the eerie happenings at the academy, so don't worry about it.
+144|That's right! And I'm going to solve the mystery of this weird graffiti that won't come off, too!
+145|I like the sound of that!\nOkay, let's go!
+146|<Arf> joined the party!
+147|If you're planning to keep up this rampage, I've got ideas of my own!
+148|Huh!?\nSo you were the one being attacked! And here I thought...
+149|Hm? Who are you? ...If you're with them, I won't go easy on you.
+150|No!\nI'm, um...
+151|SHUT UUUUUP!\nWe'll beat you both up together!!!
+152|(So the ones going berserk were actually those students...!)
+153|Ow, ow, ow...!\nI feel like something horrible just happened to me...
+154|Haaah... What are you talking about? You were the ones doing horrible things to everybody.
+155|Now then, I'm sure you're going to give me a proper explanation of why you did that!
+156|A-An explanation?\nWE'RE SORRYYYYY!!!!!
+157|Ah! Hey, wait up! Argh!\nWe're going after them!\nAnd, uh, you are...
+158|I'm <Black★Rock Shooter>. And you're <Haruhi Suzumiya>, right?
+159|Huh? Did I tell you my name? Oh well. Anyway, let's get right after them!
+160|I don't think we need to. They don't seem to know what they were doing.
+161|Whoa, whoa! Aaargh, what!?\nWhat do you mean, they don't know?
+162|I mean exactly what I said. They don't seem to know why they went berserk.
+163|Hmmm... But there has to be some reason they went berserk...
+164|Probably... I've been searching the academy, hoping I could find out what it is...
+165|Yes! I like it, that sounds like fun! I'll get to the bottom of that mystery, no matter what!
+166|You mean... you're going to help me?
+167|Of course I am! If I don't stick my nose into something this fun, I'll be missing out!
+168|Come on, let's gooooo!
+169|Huh!?\nAh...\nO-Okay...
+170|You there, hold it!\nWhat do you think you're doing, scribbling weird graffiti like that!?
+171|What did you say...?\nNow that I can't let slide...
+172|What part of this picture is weird graffiti, huh!?
+173|What part? All of it.
+174|And you want me to stop drawing? Like I'd ever listen to that!
+175|Haaah...\nThere's no talking to this one.
+176|You guys really tick me off! If you're going to get in my way, I'll just take you down right here!
+177|Sounds fun!\nI accept your challenge!
+178|If that's how it is, we've got no choice!
+179|Aw, man! I can't believe I lost! You guys are pretty good.
+180|Hmm. You're surprisingly honest. Then could you hurry up and erase that weird graffiti too?
+181|Graffiti...?\nWhoa! What is this? Who'd do such awful graffiti!?
+182|You drew it yourself! We caught you red-handed, and you're going to play dumb!?
+183|I see...\nSo I'm the one who did this graffiti...
+184|Don't tell me you don't remember what you were doing?
+185|How can I put it... It's like there's a fog in my head... I don't even know why I'm here in the first place...
+186|Anyway, I've got to get rid of this awful graffiti, quick!
+187|What's this graffiti...?\nI wonder who drew it.
+188|Ah...! You're the one from before...! Oh, no♪\nIt's nothing at all♪
+189|That person from before... Huh? They give off a gentle vibe now.
+190|Oh! What do you think of this? Drawn pretty well, huh? Hey, stop, you're flattering me.
+191|Nobody's flattering you.
+192|More importantly, you can't scribble graffiti in a place like that!
+193|What!? You got a problem with my graffiti? Fine by me, I'll take you on!
+194|Oh, so you just meant I'm not allowed to draw graffiti? You weren't putting down my picture? You should've said so from the start.
+195|We did, though.
+196|All right, I'll clean this graffiti up.\nSorry about that!
+197|What was that all about...?
+198|My sixth sense is whispering that we mustn't look at that graffiti...!
+199|When people tell you not to look, it makes you want to look, doesn't it?
+200|Eating a {Heart Cookie} makes you feel so happy♪ It's what I always have when I'm feeling down.
+201|"Raising your {Heart} reduces the {Mind Damage} you take from {Performance Skills}..." It was on a paper I found in the classroom... What does it mean?
+202|Do you know about {Energy Capsules}? If you take one when you're tired, it restores your health.
+203|This school is famous for strange things happening all the time♪ There's something new every day, so it's fun.
+204|Sailor uniforms are cute too, but I like clothes that are easy to move in.
+205|When the weather's nice, I eat lunch on the roof. It feels really great.
+206|The {Statue of Smiles} is where the students get their energy!
+207|The higher your {Agility}, the sooner you can act in battle.
+208|I'll look at the <Statue of Smiles> and cheer up today too♪
+209|The <Statue of Smiles> is where the students get their energy!
+210|Hey there, <Statue of Smiles>!\nNice smile today, as always!
+211|It's the same <Statue of Smiles> as ever. It doesn't look like anyone's messed with it. That's a relief...
+212|It's too early to relax. We've got to catch that mystery creature, no matter what, before it gets this statue scribbled on...
+213|I knew it! Leaving this one for last was the perfect choice!
+214|Just as I thought, this infuriating statue is something really precious to you people!
+215|YESSSS!!!\nIt's finally here!\nThe mystery life-form!!!
+216|Watch out! That's the one I saw. There's no telling what it'll do!
+217|So it might have the power to control people...\nThis is going to be a tough opponent.
+218|This is no time to get timid. We finally found it, so we're going to catch it, no matter what!
+219|How about listening to me a little, too!? Are you just going to start the battle? Don't you have any questions!?
+220|We'll ask you plenty of questions once we've caught you, so relax and let yourself get caught.
+221|Keh heh heh... You idiots.\nAs if the likes of you could ever catch me.
+222|In fact, you won't even be able to lay a finger on me!
+223|What...!?\nWhat just happened...!
+224|It... It disappeared...?
+225|Wrong.\nI've possessed it!!!
+226|No way...!\nThe <Statue of Smiles>...!!!
+227|How's that? You can't touch your precious statue, can you?
+228|All you people can do is suffer, grieve, shriek in terror, and cry!!!
+229|Now, cry!\nCry for my entertainment!!!
+230|The <Statue of Smiles>... You're doing whatever you like with our precious statue, and you think I'd just sit here crying...!

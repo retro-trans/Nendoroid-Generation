@@ -1,0 +1,344 @@
+m2788|Restores HP to all ally Attackers, cures status ailments and revives them from KO.
+m2976|Raises the costume drop rate when you use a Focus Attack.
+m2978|More preemptive attacks, no surprise attacks, and sure escapes.
+m2987|Raises all allies' abilities in battle depending on Haruhi's Mood.
+m2991|Raises the critical rate of all allies after every turn in battle.
+m2995|Raises all allies' Luck in battle depending on Remilia's Mood.
+m2467|You were good to my subordinates. This time I, their boss, will fight you.
+m2885|Equipment
+# status screen columns (77 px with the number) and header hints (66-80 px)
+m2860|Atk
+m2861|Charm
+m2862|Def
+m2863|Str
+m2864|Cute
+m2865|Tough
+m2866|Agi
+m2850|Switch
+m2878|Skills
+m3262|Text Speed
+# mission sheet: the real room is 185 x 5 lines (description), 245 x 2 (goal), ~290 (title)
+m2207|Lots of suspicious figures have been seen in the Academy. Could you look into it to keep the school safe?
+m2214|Go meet the swordswoman hiding in Nendoro Cave!
+m2222|There's a suspicious army deep in Nendoro Forest... Please stop them before they do harm!
+m2224|While I searched for the Holy Stone in the cave, a witch-like person picked a fight with me...
+m2231|Find out about the amazing light in Nendoro Cave!
+m2233|It's j-just a rumor, but the Negacry Army may be based in the Temple. If you're interested, please go...
+m2301|I'm said to be the strongest in the Academy. I seek someone brave enough to fight me.
+m2312|Collect 3 Golden Pencils dropped at Nendoro Academy!
+m2317|I'm the most fashionable in all Nendoro World. Come and meet me in an outfit with the scent of youth.
+m2320|I'm the most fashionable in all Nendoro World. Come meet me in an outfit with the scent of the future.
+m2328|Please beat the ghosts making trouble in the forest. They'll settle down once about 3 are gone.
+m2368|Two students who went to the cave haven't come back. Could someone help me look for them?
+m2374|I'm the most fashionable in all Nendoro World. Come and meet me in an outfit with the scent of battle.
+m2378|Win consecutive battles against pirate Mannequins!
+m2388|I'm looking for someone strong. If you think you can beat my splendid skills, come to the Temple.
+m2398|That strong "Mannequin" has appeared again. They say it's even stronger than last time!
+m2413|We're recruiting people sound in body and mind. If you want to enlist, come and see me.
+m2419|To whoever beat our army's Lieutenant Colonel: I'd love for you to enlist. Come and see me.
+m2425|My Umami Mushrooms, the tastiest in the world, were stolen! Please get them back!
+m2431|I hear the monsters have formed an army! Teach them a lesson before they do something bad!
+m2434|There's said to be an Endless Corridor in the forest that you can never leave. Could you look into it?
+m2450|I lost my important key card... With my friends' cards, there are 3. Please, somebody find them...
+m2453|It seems a student from Nendoro Academy went into Negacry Castle. Could you please rescue her?
+m2456|Someone leading armored soldiers is up to no good in Negacry Castle. Teach them a lesson!
+m2475|The Mannequins are gathering and plotting something. Stop them before they do anything!
+m2476|Win consecutive battles against all kinds of Mannequins!
+m2495|Beat ghost after ghost at the Academy! Join forces with your partner! * {DLC}
+m2498|Get the 3 books of secrets from the kunoichi sisters! They soon run away, so be quick! * {DLC}
+m2504|A serious one-on-one battle! Drive back the assassins and win the crown! * {DLC}
+m2507|A challenge from the Cook King! Win the Gourmet Fight and taste a miracle dish! * {DLC}
+m2206|Suspicious Academy Figures
+m2212|The Black & Gold Swordswoman
+m2297|Monsters at the Academy
+m2303|Sailor Uniform's 2nd Challenge
+m2305|Sailor Uniform's 3rd Challenge
+m2330|Strange Forest Residents
+m2338|Shinobi Showdown: The Finale
+m2360|Captain's Challenge: 2nd Letter
+m2362|Captain's Challenge: 3rd Letter
+m2373|Fashion That Makes You Strong
+m2376|Captain's Challenge: Last Letter
+m2461|Warrior Who Leapt Through Time
+m2464|Warrior Who Leapt Through Time 2
+m2466|Warrior Who Leapt Through Time 3
+m2481|Magical Girl and Her Familiar
+m2488|Dance of Scythe and Sword
+m2497|After the 3 Kunoichi Sisters!
+m2500|Found! The Pirates' Treasure!
+m2207|Suspicious figures have been seen all over the Academy. Could you look into it, for safety's sake?
+m2233|It's j-just a rumor, but the Negacry Army may be based in the Temple. If you're curious, go see...
+m2312|Collect 3 Golden Pencils dropped at the Academy!
+m2317|I'm the most fashionable in Nendoro World. Come meet me in an outfit with the scent of youth.
+m2320|I'm the most fashionable in Nendoro World. Meet me in an outfit with the scent of the future.
+m2374|I'm the most fashionable in Nendoro World. Come meet me in an outfit with the scent of battle.
+m2388|I'm looking for someone strong. If you think you can beat my splendid skills, face me at the Temple.
+m2453|A student from Nendoro Academy seems to have gone into Negacry Castle. Could you rescue her?
+m2476|Win consecutive battles against various Mannequins!
+m3279|Hair
+m2886|Members
+m2317|I'm the most fashionable in Nendoro World. Meet me in an outfit with the scent of youth.
+m2320|I'm the most fashionable in Nendoro World. Meet me in an outfit that smells of the future.
+m2374|I'm the most fashionable in Nendoro World. Meet me in an outfit with the scent of battle.
+m2388|I'm looking for a strong opponent. If you're confident you can beat me, come to the Temple.
+# header hints
+m2887|Rotate
+m2928|Skills
+m2890|Skills
+m3288|Choose whose hairstyle to change.
+# outfit and weapon descriptions: one line of at most 610 units (the bottom bar)
+m1272|A magical outfit made for high-speed movement. For Fate only.
+m1274|The Magic Academy uniform, known for its cloak. For Louise only.
+m1282|One cheer and you'll feel 100 times better! A cute cheerleader outfit.
+m1283|If you got hurt, you'd want her care! Everyone's favorite nurse outfit.
+m1299|The Homurahara Academy uniform with a chest ribbon. For Sakura only.
+m1304|The outfit of a nun, who has taken vows and lives in abstinence.
+m1311|The outfit of a flight attendant, your escort through the skies.
+m1317|Every girl's dream! A dress with a splendid design. * {DLC}
+m1327|A near-future outfit made with cutting-edge technology and materials.
+m1330|Noble clothes that put cuteness first. An outfit for Remilia only.
+m1331|So intense it overwhelms all! The outfit for any gang boss. * {DLC}
+m1332|"Battle is the only life I know..." The outfit of a sword-wielding warrior.
+m1346|Said to be the favorite of women warriors who race into battle.
+m1360|Papkina's outfit. A magic pumpkin that's sturdier than it looks.
+m1365|A sexy dress with an eye-catching flower on the chest. * {DLC}
+m1384|They might give you sweet dreams!? Pajamas overflowing with cuteness.
+m1816|The simplest automatic pistol. Ease of use is a selling point.
+m1820|A modified hair dryer. From scorching heat to a warmth kind to hair.
+m1821|A shotgun that truly shines at point-blank range. Handle with care.
+m1822|A rapid-fire grenade launcher that can turn the area to scorched earth.
+m1823|A giant syringe-shaped gun. It brings both healing and destruction.
+m1825|A strange gun full of soy sauce. It can blast tofu to bits in an instant.
+m1827|A gun that fires at high speed and overwhelms with suppressive power.
+m2154|Gauntlets with iron claws. Don't scratch glass, it annoys the neighbors.
+m2155|Modeled on animal horns. It stabs with the full force of your punch.
+m2156|A slightly dangerous weapon that can smash rocks with one blow.
+m2157|A must for boxers. They protect your fists when you punch.
+m2158|They look soft at first, but these pom-poms were modified for combat.
+m2159|Modeled on cat paws. Getting hit by those squishy pads feels kinda nice?
+m2160|Big donuts for your hands. An all-purpose weapon: punch with it or eat it.
+m2161|Big donuts for your hands. Good for punching and for eating. (Cream)
+m2162|Big donuts for your hands. Good for punching and eating. (Chocolate)
+m2163|A giant clothespin weapon. It does a lot more than hurt if it pinches.
+m2164|Created by foreign soldiers, it combines a gauntlet and a dagger.
+m2165|Lucky-looking gloves. Pray for victory as you land your punch.
+m2562|Remilia's weapon. Point it at any army and victory is said to be certain.
+m2563|Spear and axe in one. The perfect pole weapon for every situation.
+m2564|This is what an oni is about! A little heavy, but its power is superb.
+m2565|A giant hammer marked "10t." Whether it weighs that is unknown.
+m2566|A big souvenir ear pick. The hard wood lets you swing it like a staff.
+m2567|It plays all sorts of sounds. Swing it around and liven up the fight!
+m2568|A warlord of old loved it. Master it and you'll be a match for a thousand.
+m2569|Isekotz's favorite hammer. It looks like gold, but it's easy to swing.
+m2570|A sign that was standing somewhere and somehow became a weapon...
+m2572|A plush polearm. If its looks fool you, you'll be in a world of hurt.
+m2575|A big toothbrush with hard bristles. For really scrubbing off stains.
+m2577|A Japanese polearm. Even the weak can deal a powerful blow with it.
+m2578|A miraculous naginata carried by the yamabushi, who train in the mountains.
+m2580|A stick of rounded wood. Martial arts masters handle it with ease.
+m2582|A staff made from a spirit tree. Said to grant its user sacred power.
+m2583|A three-pronged spear said to be a favorite of the god of the sea.
+m2620|Louise's own wand. She needs it to focus and heighten her magic.
+m2621|Reimu's own purification rod. It heightens spiritual energy.
+m2622|A stick with a big finger. What you're pointing at is obvious at a glance.
+m2623|A kitchen tool made into a weapon. Every traveling cook wants one.
+m2625|Giant three-color dango. Chewy, full of bean paste, and mouthwatering.
+m2626|A tactician of old loved this fan and is said to have ruled the wind with it.
+m2627|Said to have been used by the clergy of the God of Smiles.
+m2628|Bells from the shrine maidens' sacred dance. They purify and drive off evil.
+m2632|A beginner's rod. Handy for learning to control your magical power.
+m2633|A rod for advanced magic users. Its orb also holds strong magical power.
+m2636|A pencil-shaped rod. Note down what you learn in battle.
+m2637|A giant unidentified mushroom. Don't eat it, however hungry you are!
+m2639|A rod tipped with a creepy skull. Said to be used in weird rituals.
+m2825|Saber's holy sword. It turns magic into "light" for the ultimate slash.
+m2826|Black Gold Saw's own giant sword. It cuts steel in two with one swing.
+m2828|A bamboo practice sword. A craftsman's soul makes it fit for combat too.
+m2829|Made from a giant animal bone. It would do more than just hurt.
+m2830|Feel like... a legendary hero. Glows in seven colors. (2 batteries needed)
+m2833|A seven-bladed sword said to have been brought by the ancient gods.
+m2834|An improved saw. Good for both combat and weekend carpentry.
+m2835|A paper fan for combat. It also works on your comedy partner.
+m2836|A fan for passionate comebacks. It brings out your comedy partner's best.
+m2840|A famous blade said to cut any leaf that so much as drifts against it.
+m2841|Said to be forged from the dark of night. Uncannily sharp, with strange powers.
+m2844|A demon sword with a berserker's power. One swing spreads destruction.
+m2845|Forged with ancient techniques. Countless ages have not dimmed its power.
+m2846|A slender thrusting sword. Its refined design symbolizes chivalry.
+m2847|A curved, single-edged sword. Its weight and momentum make for a mean slash.
+m2849|A slender sword of ominous power. Said to pierce anything.
+m957|They go with any outfit. Just putting them on makes you look smart!?
+m961|A maid's headband. It fills your heart with the spirit of service.
+m965|They make you want to end sentences with "nyan." The ultimate moe gear!
+m967|A pirate hat with a striking skull. It makes you want to hunt for treasure.
+m968|It protects an injured eye. Rumor says the wearer is hiding an evil power.
+m976|A cap only members of the army can own. It makes you stand up straight.
+m977|A mic and earphones in one. A must for idols who sing and dance.
+m978|A wedding tiara every girl wants to try on once. * {DLC}
+m979|A hat for flight attendants, your escorts through the skies.
+m980|Armor that protects your forehead. Its hard material will never break.
+m981|A warm fur hat loved by Illya, who can't stand the cold. For Illya only.
+m982|A twisted headband that fires you up when you wear it. * {DLC}
+m984|A neat light-blue hat. Don't let the wind take it. For Mayuri only.
+m986|A hair ornament of sturdy bones. The power of the earth wells up in you.
+m988|A legendary gang boss's cap, full of manly sweat and tears. * {DLC}
+m989|A hat with a striking mark. The twintails are really udon. For Gumako only.
+m993|A maid's headband. It fills your heart with the spirit of service.
+m995|A legendary gang boss's cap, full of manly sweat and tears. * {DLC}
+m965|They make you want to end sentences with "nyan." Ultimate moe gear!
+m1294|A cosplay maid outfit that brings out your cuteness. For Mikuru only.
+m2578|A miraculous naginata carried by the yamabushi, mountain ascetics.
+m2628|Bells from the shrine maidens' sacred dance. They drive off evil.
+m2836|A fan for passionate comebacks. It brings out your partner's best.
+m2841|Said to be forged from the dark of night. Uncannily sharp and strange.
+m2845|Forged with ancient techniques. Countless ages haven't dulled it.
+m2847|A curved, single-edged sword. Its weight gives it a mean slash.
+m594|[CODE SYS_CC] 2006 N. Tanigawa, N. Ito/SOS Brigade
+m755|"Haruhi Suzumiya" Voice Recording Cooperation
+m818|[CODE SYS_CC] 2008 N. Yamaguchi, MEDIA FACTORY/Zero Committee
+m818|[CODE SYS_CC] 2008 N. Yamaguchi, MEDIA FACTORY/Zero Committee
+m820|           Produced by\n\nNAMCO BANDAI Games Inc.
+m3073|Were you feeling a bit off?\n[PAGE]
+m3227|Were you not feeling well?\n[PAGE]
+m2931|Prize:
+m62|You gave it your all...\nprobably!
+m63|You danced\na little bit well!
+m66|You danced well\nto the very end!
+m67|Your Dance Mode skill\nimproved a little!
+m3000|What now?
+m3003|Switch
+m3009|Which game?
+m3014|Which mode?
+m3020|Back to Game
+m3022|Really quit?
+m63|You danced well...\njust a little bit!
+m19|Love-Colored Master\nSpark - Gen. Edit.
+m60|[COL SYS_CHR][STR CHARA_NAME][COL SYS_DEF] learned\n[COL SYS_NAM]"[STR SKILL_NAME]"[COL SYS_DEF].
+# 0.1.1: place names that lost their first letter in the name strip (at most 265 wide)
+m350|Academy: Nurse's Office
+m351|Academy: Janitor's Room
+m349|Academy: Staff Room
+m353|Academy: 2F Classroom A
+m354|Academy: 2F Classroom B
+m355|Academy: 2F Classroom C
+m356|Academy: 2F Classroom D
+m358|Academy: 3F Classroom A
+m359|Academy: 3F Classroom B
+m360|Academy: 3F Classroom C
+m361|Academy: Meeting Room
+m399|Forest: Sacred Tree Clearing
+m403|Manor: 1F Japanese Room
+m404|Manor: 2F Japanese Room
+m405|Manor: 3F Japanese Room
+m406|Manor: Costume Room
+m407|Manor: 1F Western Room
+m408|Manor: 2F Western Room
+m409|Manor: 3F Western Room
+m414|Temple: Forgotten Altar
+m410|Temple: Altar of Smiles
+m435|Castle: L2 Throne Antechamber
+m437|Castle: Lost Throne
+m438|Labyrinth: Entrance
+m439|Labyrinth: Central Passage A
+m440|Labyrinth: Junction
+m441|Labyrinth: Central Passage B
+m442|Labyrinth: Central Passage C
+m443|Labyrinth: Terminus
+m444|Labyrinth: NW Passage A
+m445|Labyrinth: NW Passage B
+m446|Labyrinth: Power Spot C
+m447|Labyrinth: NE Passage A
+m448|Labyrinth: NE Passage B
+m449|Labyrinth: Power Spot D
+m450|Labyrinth: SW Passage A
+m451|Labyrinth: SW Passage B
+m452|Labyrinth: Power Spot A
+m453|Labyrinth: SE Passage A
+m454|Labyrinth: SE Passage B
+m455|Labyrinth: Power Spot B
+# 0.1.1: help texts, at most 605 wide on one line and 3 lines of 272
+m1678|Lowers mind attack damage and makes status ailments less likely.
+m1772|In battle, raises the wearer's Attack, Charm, Defense and Heart.
+m1944|A perfect bowl of noodles. Fully restores one ally's HP and restores 3 Crystals.
+m1946|A cake by a master pastry chef. Revives one ally from KO with full HP.
+m1952|A drop with many flavors. Cures all of one ally's status ailments.
+m1953|A cracker that gives you strength. Raises one ally's Attack in battle.
+m1954|A cracker that makes you pretty. Raises one ally's Charm in battle.
+m1955|A cracker that makes you sturdy. Raises one ally's Defense in battle.
+m1956|A cracker that makes you run faster. Raises one ally's Agility in battle.
+m1958|A cracker that brings good fortune. Raises one ally's Luck in battle.
+m1959|A cracker that helps you focus. Raises one ally's critical rate in battle.
+m1960|A cracker that sharpens your mind. Raises one ally's accuracy in battle.
+m1961|A cracker that shows the enemy's moves. Raises one ally's evasion in battle.
+m1970|A sweet with a smooth flavor. Improves one ally's Mood somewhat.
+m1971|A sweet that melts in your mouth. Improves one ally's Mood quite a bit.
+m1972|A sweet with a fresh flavor. Improves one ally's Mood a whole lot.
+m1974|A perfume that attracts evil. You'll meet enemies more often for a while.
+m1975|Takes you to the dungeon entrance in an instant. A must for any journey.
+m1976|A strange stone that lets you escape from battle. Some enemies resist it.
+m1978|A card anyone would wish for. Doubles the EXP you get after battle.
+m1988|A butterfly as precious as a jewel. Its color changes with the angle.
+m2786|Restores one Attacker's HP and Crystals and raises their Agility and Luck.
+m2788|Restores HP to all Attackers, cures ailments and revives them from KO.
+m2790|Deals HP damage to one enemy. May lower Attack, Defense and Agility.
+# 0.1.1: mission names that touched the scroll bar (at most 245 wide)
+m2170|Strange Academy Events
+m2176|Game Tournament Begins!
+m2212|Black & Gold Swordswoman
+m2226|Power of the Eraser Stone
+m2235|Showdown! Negacry Army
+m2303|Sailor Uniform's Rematch
+m2336|Shinobi Showdown Again!
+m2338|Shinobi Showdown: Finale
+m2360|Captain's Challenge 2
+m2362|Captain's Challenge 3
+m2376|Captain's Last Challenge
+m2373|Fashion Makes You Strong?
+m2384|Temple Prankster Rabbits
+m2446|Treasure of Negacry Castle
+m2461|The Time-Leaping Warrior
+m2464|Time-Leaping Warrior 2
+m2466|Time-Leaping Warrior 3
+m2503|Fighting Spirit! Champion!
+# 0.1.1: mission descriptions, at most 5 lines of 174
+m2177|There's a game tournament in Nendoro Forest! If you're interested, please come join in♪
+m2180|The tournament's main event, the Best Friends Quiz! Show us how strong your bonds are!
+m2183|Almost at the goal! All participants, head there together as good friends.
+m2195|We need something to show at the school festival. The theme is "things that make you smile"♪
+m2204|More and more students are running wild at the Academy... Please find out why!
+m2224|A witch-like person picked a fight with me while I sought the Holy Stone in the cave...
+m2227|There's more and more graffiti at the Academy...! Can't anyone do something about it?
+m2233|It's j-just a rumor, but the Negacry Army may be based in the Temple. Go see...
+m2248|A castle with an evil aura was found under Real Forest! Please look into it at once!!
+m2256|It's j-just a rumor, but a big labyrinth has appeared somewhere in this world!
+m2314|Someone, please find my friend who ran away from home. She's probably at the Academy.
+m2325|We want a team that can beat us. If you're sure of your skills, come and fight us.
+m2328|Please beat the ghosts causing trouble in the forest. Beating about 3 should calm them.
+m2371|They say an adventurer is trapped in the cave. Could someone go to the rescue?
+m2380|They say an Endless Corridor is in the cave. I want someone brave to explore it.
+m2398|That strong "Mannequin" is back. They say it's even stronger than last time!
+m2401|Please find me 4 pieces of Ancient Earthenware used by the people of old. Thank you.
+m2434|They say the forest has an Endless Corridor you can never leave. Could you look into it?
+m2450|I lost my important key card... With my friends' cards, that's 3. Please find them...
+m2453|An Academy student seems to have gone into Negacry Castle. Could you rescue her?
+m2501|Collect the treasure the pirates hide! There may be special items too...?! * {Downloadable Content}
+m1944|Perfect noodles. Fully restores one ally's HP and restores 3 Crystals.
+m1961|A cracker that shows you enemy moves. Raises one ally's evasion in battle.
+m1975|Takes you to the dungeon entrance in an instant. Don't leave without it.
+m1976|A strange stone that lets you flee from battle. Some enemies resist it.
+m2501|Collect the pirates' treasure! There may be special items too...?! * {Downloadable Content}
+m2786|Restores one Attacker's HP and Crystals. Raises their Agility and Luck.
+m1961|A cracker that shows enemy moves. Raises one ally's evasion in battle.
+m2501|Take the pirates' treasure! There may be special items too...?! * {Downloadable Content}
+m2881|Items / Equipment List
+m2501|Take the pirates' treasure! Special items too...?! * {Downloadable Content}
+m2318|Meet the Fashion Master at Nendoro Academy!
+m2496|Defeat 10 Skeletons, 10 Cyclopes and 10 Four Eyes!
+m2499|Beat the 3 kunoichi sisters and get the secret books!
+
+# The Data Install button is one line: row 23 holds the whole label, row 24 (the old second line) is a space
+m3275|Data Install
+m3276| 
+m3282|Skill Info
+m3291| [STR ITEM_NUM]
+m248|[STR CHARACTER] 

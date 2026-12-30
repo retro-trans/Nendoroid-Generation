@@ -1,0 +1,260 @@
+2401|Like I'd listen to that!
+2402|But I refuse.
+2403|Whaaat!? That's impossible...
+2404|Do you think I would?
+2405|I could never do such a thing...!
+2406|I don't want that!
+2407|We refuse to vanish!
+2408|No, thank you. I don't want to vanish!
+2409|All right, <Negacry>...!
+2410|I'll never let you do that!
+2411|We have no intention of vanishing.
+2412|We're never going to vanish!
+2413|I'd rather not vanish, thanks.
+2414|Gumako doesn't want to vanish, guma! She doesn't want anyone else to vanish either, guma!
+2415|I won't allow it!
+2416|...
+2417|I don't want to vanish!
+2418|We're not going to vanish!
+2419|I'm afraid we refuse.
+2420|No, thanks. I don't want that kind of ending.
+2421|Of course, I have no intention of vanishing.
+2422|Then this is one heck of a big battle!
+2423|I'm going to avoid that ending, no matter what.
+2424|Mayushii doesn't want to vanish...!
+2425|I have no intention of vanishing.
+2426|We have no intention of vanishing!
+2427|I won't let you do that!
+2428|We will not let you do that!
+2429|Are you still talking like that?
+2430|You mustn't do bad things anymore!
+2431|I won't allow that.
+2432|We will not let you do that!
+2433|We're not letting you do bad things anymore!
+2434|No, no. You can't do that.
+2435|We won't let you do that!
+2436|We won't let you do lots of bad things, guma!!!
+2437|I can't let that slide!
+2438|Sh-She powered up!?
+2439|She was hiding a trick like that...!
+2440|She doesn't know when to give up...
+2441|What's wrong, what's wrong? Depressed before the fight's even begun? Will you give up and vanish along with your world?
+2442|No...!
+2443|We'll never, ever give up! We'll beat you and protect everyone!
+2444|Good, good! You still won't face reality!?
+2445|Have you forgotten all the ways we've harassed this world's natives with those dolls that look just like you!?
+2446|Do you think the natives will still give you their smiles after all that!?
+2447|Th-That's...!
+2448|You're hilarious! Truly hilarious! Go on clinging to a hope that doesn't exist until the very end!
+2449|With this power, I will show you!\nTrue despair!!!
+2450|I'll show you that there's no longer anyone in this world who will give you the Power of Smiles!!!
+2451|Not bad! I can see how you beat <Kokurei>!
+2452|I didn't think you'd be this strong. I suppose I have no choice but to give up.
+2453|Is that so? Well, then--
+2454|Did you really think I'd say that?
+2455|Whaaat!?
+2456|You still want to fight...!
+2457|Hatred, resentment, rage, envy, sorrow, disgust...
+2458|Unlike your world, which was created by the Power of Smiles, this world is overflowing with pleasant negative emotions.
+2459|If I absorb that power into myself...
+2460|It is not over yet! Lady <Negacry>! We have not lost yet!!!
+2461|What's losing just one time!? Something like that doesn't even count as losing!!!!!
+2462|We've lost a bunch of times, and we don't let it bother us at all!
+2463|If you're not feelin' up to it, Lady <Negacry>, I'll be the leader for you! So come on, cheer up!
+2464|As long as you and the rest of us are here, Lady <Negacry>, the {Negacry Army} will live forever!!!
+2465|Let's go on doing lots and lots of bad things!!!!!
+2466|You guys...
+2467|All right! NOW it's the real final battle!!!
+2468|Okay! We'll take you on!
+2469|That's enough.
+2470|Huh...?\nWhat do you mean by...
+2471|I mean what I said. That's enough.
+2472|WHAAAAAAAAAAAAT!!!?
+2473|Hey, Lady <Negacry>!\nThat's going too far!
+2474|You are surprisingly gracious.\nWhat are you plotting?
+2475|This seal was made by softies like you. I have a feeling it'll be easy to break. Now, get it over with.
+2476|No...!\nI... lost...!?\nMe...!!!
+2477|Why...!!!!!
+2478|You said the Power of Smiles had returned, but it was only a tiny bit! How could you have power like that!?
+2479|You've got the wrong idea.
+2480|If even one person smiles at us, our power becomes infinite. We can do anything.
+2481|That can't be...
+2482|No, you're right...\nI did lose, after all...\nI guess that's how it is...
+2483|So in the end, you just wanted to be a part of everyone's circle?
+2484|Hweeeh!?\nIs that what it was!?
+2485|What a nuisance.
+2486|Is that what it was, Lady <Negacry>!?
+2487|D-Don't be stupid!\nOf course it wasn't!!!
+2488|From now on, don't try to get attention by playing tricks. Just tell us honestly, okay?
+2489|Kh...\nJust how happy-go-lucky can you people be...?
+2490|I only gave up because I think your world will vanish even if I leave it alone!
+2491|This world is overflowing with nothing but negative emotions.
+2492|The smiles that people give you will be gone before you know it.
+2493|You have no future. Go ahead and waste the time you have left being happy-go-lucky like that!
+2494|Oh, my.\nYou were worried about us.
+2495|I told you, that's not it...!
+2496|Hello... So this is the manor where they say top-class adventurers gather...
+2497|Did you know that a {legendary giant labyrinth}, a dungeon giving off a terrible evil aura, has appeared near here?
+2498|Skilled adventurers have taken up the challenge, but no one has been able to reach its deepest level...
+2499|The terrible evil aura from the depths of the labyrinth changes the shape of the {dungeon} and leads adventurers astray.
+2500|They say that an amazing treasure lies at the deepest level, but strong monsters are waiting there.
+2501|You might be able... to reach it. If you take up the challenge... I pray for your success.
+2502|You can now choose the {Mysterious Cavern} from the top menu.
+2503|It is far more difficult than any {dungeon} you have faced so far.
+2504|Put together the strongest party and try to conquer it all!
+2505|So you're the one everyone at the Academy is talking about... They say you're really strong.
+2506|But I'm the strongest one in this Academy... Let's fight and find out which of us is stronger!
+2507|I lost last time, but I'm a little different this time!
+2508|Prepare yourself!
+2509|You're s... strong...
+2510|It looks like I still haven't trained enough... I won't lose next time!
+2511|This time... This time I won't lose! The Academy only needs one strongest fighter!
+2512|Let's fight!!
+2513|I lost...
+2514|Heh heh.
+2515|But I gave it everything I had and lost, so I have no regrets. In fact, I feel great.
+2516|You're number one.\nI'm fine with being number two!
+2517|Fight me again sometime! I'll train hard so that I won't lose next time.
+2518|So you're the one who accepted my request. Thank you.
+2519|Monsters called {Wild Rabbits} stole my friends' {Student IDs} and mine. I want you to get them back.
+2520|There are 3 {Student IDs} in all.\nI'm counting on you.
+2521|I'll be here keeping watch, so the {Wild Rabbits} don't leave the {Academy}.
+2522|You got them all back! You're a lifesaver. Thank you!
+2523|There are 3 {Student IDs} in all that I want you to get back from the {Wild Rabbits}.
+2524|Just 1 more to go.
+2525|I'm counting on you!
+2526|Just 2 more to go.
+2527|I dropped my precious pencil...\nWill you look for it?
+2528|Obtained 1 {Golden Pencil}!
+2529|Obtained 1 Golden Pencil!
+2530|Thanks for taking this on. The one I want you to look for is a girl in a maid outfit.
+2531|Where in the world did that girl go?
+2532|Huh, somebody's looking for me? I think you've got the wrong person.
+2533|Hm, what is it? A runaway girl in a maid outfit...? I am a maid, but you must have the wrong person.
+2534|...Come to think of it, I did see someone like that heading for {Nendoro Forest}.
+2535|Whoa, what is it!?
+2536|Huh!? Ran away!?\nI didn't do anything like that!
+2537|I just went out to play for a bit, and that girl got the wrong idea again.
+2538|Thanks for coming to tell me. I'll go back like I should, so don't worry.
+2539|A runaway girl in a maid outfit...? I don't think that would be me...
+2540|Come to think of it, I saw someone in a maid outfit heading for the {cave} a little while ago.
+2541|You came!
+2542|Can you beat our teamwork?
+2543|We're up second!
+2544|Now for the last three of us!\nShouldn't you give up?
+2545|You got us...\nWe lose...
+2546|We're the mightiest uniform squad! We each have a different fighting style depending on our uniform!
+2547|Can you see through them?\nHere we come!
+2548|We're up next!!
+2549|You're tough...\nBut what about the next ones!!
+2550|Last, we take you on with a mixed team!!
+2551|Amazing... You're so strong...
+2552|We still have a long way to go. You've humbled us...
+2553|So you've found me... Kh!!\nThen I challenge you!!
+2554|I lost...
+2555|You found me, so I thought I'd win the battle and make it as if it never happened... But it was no use...
+2556|I was utterly defeated...\nMy pride is in tatters...
+2557|It won't go like this next time!!\nRemember that!
+2558|So you've found me yet again...\nOh, fine! I challenge you!
+2559|Ughhh... I lost again...
+2560|Not only was I found, I lost again... How can I face everyone back home...?
+2561|Next time, I won't be found! And I won't lose! Remember that!
+2562|Why do you find me!?\nWhy do you always find meeeee!!
+2563|I can't let you leave like this!!\nNow, fight me... fair and square!!
+2564|How... mortifying...
+2565|It seems I still need more training...\nYou've utterly defeated me.
+2566|I learn a lot from fighting you. If you have time, please look for me again.
+2567|Until then, farewell!!
+2568|Thanks for accepting my request☆
+2569|You see, the {Pendants} I sell were stolen.
+2570|And three of them, too!!\nIt's such a shock.
+2571|So, I want you to get them back! The ones who stole the {Pendants} are {Wild Rabbits}!
+2572|I'm counting on you☆
+2573|Wow, it's the {Pendants}!\nThank you so much☆
+2574|There are 3 {Pendants} in all that the {Wild Rabbits} stole☆
+2575|Just 1 more to go!
+2576|Please and thank you☆
+2577|Just 2 more to go!
+2578|Obtained 1 {Silver Apple Seed}!
+2579|I want 3 {Silver Apple Seeds}!\nI'm counting on you☆
+2580|Obtained [STR TREASURE_NAME]! (temp)
+2581|Obtained [STR TREASURE_NAME]!\nBut you can't carry any more of them!
+2582|This is the mission NPC. (temp)
+2583|New missions are available. (temp)
+2584|Go to the intermission screen? (temp)
+2585|○○!\nWow, thank you☆ (temp)
+2586|I want 1 ○○!\nI'm counting on you☆ (temp)
+2587|Would you please find me 1 {Star Emerald}? They are very valuable. I shall pay you a high price for it.
+2588|Obtained a {Star Emerald}!
+2589|Lost...?\nAhaha, come on. That's not me.
+2590|By the way, a little while ago I saw a girl with bunny ears going up ahead... Maybe that's her?
+2591|Uuu... Why can't I get to the exit...?
+2592|!
+2593|A-Are you... here to look for me...?
+2594|You're late!!
+2595|...\nGeez... I was lonely, you know.
+2596|The exit is that way...?
+2597|Ah! What!? If I know which way the exit is, I can get home all by myself!
+2598|Don't make fun of me!!\nI'm going home now!
+2599|...Um, if I get lost again, you'd better come and save me.
+2600|Huh? Somebody's lost...?
+2601|Oh, come to think of it, I saw a bunny girl deep in the forest.
+2602|Hm? The nurse?
+2603|I think the nurse said she was going to the roof.
+2604|Oh? What is it?
+2605|My, you came all this way to give me a message. Thank you.
+2606|I was almost out of herbs, so this is a big help.
+2607|The nurse...? Oh, I think she said she was going to {Nendoro Academy}.
+2608|I want you to find the nurse and tell her, "I'll deliver the herbs you need for the medicine tomorrow."
+2609|I don't know if she's still in the forest... but somebody might know where she went.
+2610|So you came. I suppose I can praise you for coming this far without losing your nerve.
+2611|But don't take a duel with a pirate lightly.
+2612|Let's go!
+2613|Kh... To think that I'd lose...
+2614|...D-Don't get cocky just because you got lucky this time! It won't go like this next time!
+2615|Good of you to come. I let my guard down last time, but not this time!
+2616|Prepare yourself!!
+2617|Kh, not again...! To be caught off guard by a bunch of fakes...
+2618|Next time, I'll win!!!
+2619|...So you came.
+2620|This time, I'm going to win!!
+2621|Damn it... Why...!!\nWhy do I keep falling behind a bunch of fakes...!?
+2622|How can I set an example for my crew like this...?
+2623|If it's come to this, I'll take you down with me...!!!
+2624|...What?
+2625|You're not... the ones who've been going around here lately, using our name and causing havoc...?
+2626|...I see. Sorry. It looks like I was mistaken.
+2627|Sorry for the trouble.
+2628|I need {Oni Horns} to make some medicine.
+2629|Some monsters around here called {Cyclops} have 'em, so go get me some!
+2630|I'd love to go get 'em myself, but, you know, I just can't stand damp places...
+2631|Anyway, I'm countin' on you!\n3 {Oni Horns} should be enough!
+2632|Oh, you got 'em for me! You're a lifesaver. Thanks!
+2633|What I want you to get me is 3 {Oni Horns}!
+2634|You can get 'em by beating a {Cyclops}!
+2635|Just 1 more to go!\nYou're pretty good!
+2636|I'm countin' on you!
+2637|Just 2 more to go, huh?
+2638|Oh, honestly. How far did those two go!?
+2639|Oh, are you the one who accepted my request? I'd like you to search for my two friends.
+2640|They said they were going to the cave, so I think they're further inside...
+2641|If I go looking for them, we might miss each other, so I was looking for someone to help.
+2642|They're both wearing sailor uniforms, so I think you'll spot them right away. I'm counting on you!
+2643|They're both back. Thank you!
+2644|My two friends are further inside this cave.
+2645|She's calling for me...? Oh, I didn't realize it had gotten so late.
+2646|I'll go back now. Thank you.
+2647|Oh, my. I've been found.
+2648|I wanted to enjoy the dampness of the cave a little longer, but I suppose it can't be helped.
+2649|I shall go back now. Thank you for coming all this way to call me.
+2650|Ah...! Thank goodness! You're the one who accepted my request, right?
+2651|Actually, a group of adventurers who were surveying this cave were suddenly attacked by monsters...
+2652|The leader and most of the members managed to escape safely, but they say just one of them was left behind inside.
+2653|Please!\nPlease go and rescue them!
+2654|The adventurer came back just a moment ago.
+2655|I'm so relieved...\nIt's all thanks to you.\nThank you very much.
+2656|One adventurer has been left behind further inside.
+2657|Huh... What are you doing in a place like this?
+2658|Oh, you came to look for me.
+2659|I'm okay, not a scratch on me. I ran without thinking, so I don't know which way the exit is.
+2660|So the exit is that way... Thank you. Now I know the way because of you.

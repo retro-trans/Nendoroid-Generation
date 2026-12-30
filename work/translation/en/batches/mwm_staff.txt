@@ -1,0 +1,326 @@
+m496|Cast
+m497|<Magical Girl Lyrical Nanoha The MOVIE 1st>
+m498|Nanoha Takamachi
+m499|Yukari Tamura
+m500|Fate Testarossa
+m501|Nana Mizuki
+m502|Arf
+m503|Natsuko Kuwatani
+m504|<Black★Rock Shooter>
+m505|Black★Rock Shooter
+m506|Kana Hanazawa
+m507|Dead Master
+m508|Miyuki Sawashiro
+m509|<DOG DAYS>
+m510|Millhiore F. Biscotti
+m511|Yui Horie
+m512|<Fate/stay night>
+m513|Saber
+m514|Ayako Kawasumi
+m515|Rin Tohsaka
+m516|Kana Ueda
+m517|Sakura Matou
+m518|Noriko Shitaya
+m519|Rider
+m520|Yu Asakawa
+m521|Illya
+m522|Mai Kadowaki
+m523|<The Melancholy of Haruhi Suzumiya>
+m524|Haruhi Suzumiya
+m525|Aya Hirano
+m526|Yuki Nagato
+m527|Minori Chihara
+m528|Mikuru Asahina
+m529|Yuko Goto
+m530|<The Familiar of Zero: Rondo of Princesses>
+m531|Louise
+m532|Rie Kugimiya
+m533|<Steins;Gate>
+m534|Kurisu Makise
+m535|Asami Imai
+m536|Mayuri Shiina
+m537|<Good Smile Udon>
+m538|Gumako
+m539|Mariya Ise
+m540|Enemy Nendoroid (Energetic)
+m541|Yukiyo Fujii
+m542|Enemy Nendoroid (Serious)
+m543|Akiko Amano
+m544|Enemy Nendoroid (Cute)
+m545|Haruka Terui
+m546|Skeleton/Wild Rabbit
+m547|Scarecrow/Cyclops
+m548|Yuki Okazawa
+m549|Four Eyes/Mannequin
+m550|Masakazu Kamishima
+m551|Barizogarn
+m552|Bisteri
+m553|Isekotz
+m554|Papkina
+m555|Kokurei
+m556|Negacry
+m557|First Form: Haruka Terui
+m558|Second Form: Akiko Amano
+m559|General Supervision
+m560|Character Supervision
+m561|"Good Smile Udon"
+m562|― Gumako ―
+m563|[CODE SYS_CC] Good Smile Company
+m564|Jun Nagai
+m565|"Touhou Project"
+m566|― Reimu Hakurei ―
+m567|― Marisa Kirisame ―
+m568|― Remilia Scarlet ―
+m569|[CODE SYS_CC] Team Shanghai Alice
+m570|"Magical Girl Lyrical Nanoha The MOVIE 1st"
+m571|― Nanoha Takamachi ―
+m572|― Fate ―
+m573|― Arf ―
+m574|[CODE SYS_CC] NANOHA The MOVIE 1st PROJECT
+m575|"Black★Rock Shooter"
+m576|― Black★Rock Shooter ―
+m577|― Dead Master ―
+m578|― Black Gold Saw ―
+m579|[CODE SYS_CC] huke / B★RS Project
+m580|"DOG DAYS"
+m581|― Millhiore F. Biscotti ―
+m582|[CODE SYS_CC] PROJECT DD
+m583|"Fate/stay night"
+m584|― Saber ―
+m585|― Rin Tohsaka ―
+m586|― Sakura Matou ―
+m587|― Rider ―
+m588|― Illya ―
+m589|[CODE SYS_CC] 2002-2006 TYPE-MOON
+m590|"The Melancholy of Haruhi Suzumiya"
+m591|― Haruhi Suzumiya ―
+m592|― Yuki Nagato ―
+m593|― Mikuru Asahina ―
+m594|[CODE SYS_CC] 2006 Nagaru Tanigawa, Noizi Ito/SOS Brigade
+m595|"The Familiar of Zero: Rondo of Princesses"
+m596|― Louise ―
+m597|The Familiar of Zero Production Committee
+m598|"Steins;Gate"
+m599|― Kurisu Makise ―
+m600|― Mayuri Shiina ―
+m601|MAGES. Inc.
+m602|Nitroplus Co., Ltd.
+m603|Animation Staff
+m604|SHIROGUMI INC.
+m605|Producer
+m606|Yuichiro Iwaki
+m607|Animation Director
+m608|Hiroyuki Yoshida
+m609|Art Director
+m610|Noriko Katsumata
+m611|CG Director
+m612|Daisuke Shiotani
+m613|Tsuyoshi Yano
+m614|CG Designers
+m615|Kotaro Okuyama
+m616|Hiroto Kogamo
+m617|Yui Suzuki
+m618|Asami Kira
+m619|Asako Goto
+m620|Tsukasa Sakamoto
+m621|Rumiko Sugiura
+m622|Hiroo Yamamoto
+m623|Yuichi Kubota
+m624|Atsushi Sato
+m625|CG Compositors
+m626|Tomoyuki Sato
+m627|Tomotaka Yokoo
+m628|Shingo Kobayashi
+m629|Illustrator
+m630|Makiko Kato
+m631|Opening Song
+m632|"Anatani FIT"
+m633|ClariS
+m634|Lyrics
+m635|Hiroo Ooyagi
+m636|Music
+m637|Arrangement
+m638|[CODE SYS_CP]2011 SME Records Inc.
+m639|Licensed by SME Records Inc.
+m640|Dance Mode Songs
+m641|"Lovely Generation"
+m642|"Anemone"
+m643|"Beautiful World"
+m644|"Colorful Synthesis"
+m645|"Chronicle"
+m646|"Harvest Waltz"
+m647|Jun.A(sound sepher)
+m648|From Touhou Project
+m649|"Love-Colored Master Spark - Generation Edit."
+m650|"Maiden's Capriccio - Generation Edit."
+m651|"NEN-DO-ROIDO"
+m652|TSUKASA
+m653|Music & Arrangement
+m654|Music
+m655|[CODE SYS_CP]2012 SME Records Inc.
+m656|Scenario
+m657|Makina Yamaji
+m658|Sound
+m659|Recording Studio
+m660|studio Don Juan
+m661|Sound Director
+m662|Akira Yamada
+m663|Recording
+m664|Haruka Matsushita
+m665|Development Staff
+m666|Direction
+m667|Chief Director
+m668|Masashi Takagi
+m669|Directors
+m670|Mutsumi Hayashizaki
+m671|Planning
+m672|Yu Shiokawa
+m673|Shiori Saito
+m674|Atsushi Yokota
+m675|Main Programming
+m676|Chief Programmer
+m677|Haruyuki Yamaguchi
+m678|Program Leader
+m679|Masashi Murakami
+m680|Programming
+m681|Masakazu Wakasugi
+m682|Susumu Fukudome
+m683|Masahiro Matsushita
+m684|Sadaharu Ichimura
+m685|Shohei Koike
+m686|Takahiro Shirako
+m687|Mai Tanaka
+m688|Minoru Takasu
+m689|Design
+m690|Chief Designer
+m691|Hachiro Taniguchi
+m692|Design Director
+m693|Chiyoko Tateyama
+m694|Storyboards
+m695|Isamu Kamei
+m696|Original Character Art
+m697|Seiko Naemura
+m698|Jiro Ikeda
+m699|Naoya Kosugi
+m700|Rui Yuki
+m701|Character Models
+m702|Satoshi Tominaga
+m703|Yujiro Kaku
+m704|Yoshio Yamada
+m705|Background & Map Design
+m706|Mai Inoue
+m707|Mitsuru Shioga
+m708|Battle Event Motion
+m709|Yoichi Shigemura
+m710|Seijiro Nagai
+m711|Hiroshi Waki
+m712|Toshiko Kashino
+m713|Battle Event Effects
+m714|Fumihiko Katayama
+m715|Map Event Effects
+m716|UI Design
+m717|Chief Composer
+m718|Kenji Ogino
+m719|BGM
+m720|Wataru Yumura
+m721|Ryokei Takagi
+m722|Eri Yasuda
+m723|Akira Shibata
+m724|SE & Voice Editing
+m725|SE
+m726|Takeshi Hara
+m727|Debug Staff
+m728|Chiaki Tsujii
+m729|Supervisor
+m730|Shigeru Abe
+m731|Cooperation
+m732|Fontworks Inc.
+m733|Title Logo Design
+m734|ART PRESTO
+m735|Takao Oshima
+m736|Yui Haraguchi
+m737|Atsushi Taira
+m738|Eiji Saito
+m739|Logo Design
+m740|Special Thanks
+m741|Yoshifumi Matsuda
+m742|Makoto Negishi
+m743|MEDIASCAPE CO., LTD.
+m744|Fumio Oyamada
+m745|QUARAS INC.
+m746|Daisuke Kobayashi
+m747|Sho Takahashi
+m748|Arti Color
+m749|Hisayoshi Goto
+m750|Hideto Otsuka
+m751|ACT Design
+m752|Naoki Okamoto
+m753|K Crew Design Works Ltd.
+m754|Ryohei Nakamura
+m755|"The Melancholy of Haruhi Suzumiya" Voice Recording Cooperation
+m756|Rakuonsha Ltd.
+m757|Production
+m758|Rie Takamiyagi
+m759|Sound Direction
+m760|Satoshi Yano
+m761|Gongu Ltd.
+m762|Shizuka Nagano
+m763|Casting Coordination
+m764|Aoni Production Co., Ltd.
+m765|Akiko Kitazawa
+m766|Point Pictures Inc.
+m767|Tatsuya Ohara
+m768|NAMCO BANDAI Games Quality Assurance
+m769|Yasuhiro Fukaya
+m770|Masaya Nakata
+m771|Takashi Sasaki
+m772|Tomomi Takahashi
+m773|Tomomi Sugawara
+m774|NAMCO BANDAI Games Media Department
+m775|Kuninori Yoshizaki
+m776|Yasushi Ono
+m777|Ayako Higuchi
+m778|Maki Atsumi
+m779|Shoichi Yoshiba
+m780|Shika Ochiai
+m781|NAMCO BANDAI Games Public Relations
+m782|Kazunori Goga
+m783|Chikae Kimura
+m784|Tomoko Takehara
+m785|Shota Tsujimoto
+m786|Hodaka Sudo
+m787|NAMCO BANDAI Games Sales
+m788|Kazuhiro Takabayashi
+m789|Satoru Nishibata
+m790|Hideo Aimoto
+m791|Maki Hoshiai
+m792|Hideyuki Yamazaki
+m793|Kenichi Toida
+m794|Keisuke Sakata
+m795|Tatsuaki Fujii
+m796|Masahiro Shirasaki
+m797|Aya Morioka
+m798|NAMCO BANDAI Games Staff
+m799|Yoshihisa Kanesaka
+m800|Hiroshi Kosuge
+m801|Takashi Watabe
+m802|Hiroaki Ochi
+m803|Kensuke Tsukanaka
+m804|Satoshi Otsuka
+m805|Yosuke Futami
+m806|Kazuya Minamata
+m807|Shohei Ito
+m808|Momoko Suzuki
+m809|Yohei Kikuchi
+m810|Miori Ikoma
+m811|Susumu Wada
+m812|Tomokazu Fukazawa
+m813|Chief Producer
+m814|Kazutoshi Yanagida
+m815|Executive Producer
+m816|Shin Unozawa
+m817|[CODE SYS_CC] NBGI
+m818|[CODE SYS_CC] 2008 Noboru Yamaguchi, MEDIA FACTORY/The Familiar of Zero Production Committee
+m819|[CODE SYS_CC] 2009-2012 5pb./Nitroplus
+m820|Produced by\n\nNAMCO BANDAI Games Inc.
+m821|Test

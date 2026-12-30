@@ -1,0 +1,365 @@
+1541|Hey, what's with this weird statue!?\nWho made it?
+1542|It wasn't here last time, guma.\nIt's kind of scary, guma...
+1543|Hey, stop!\nDon't do anything rash!!!
+1544|Tutturu♪\nThis is the place where <Negacry> came back to life.
+1545|This is it...!
+1546|...Wait, there's a weird statue here too? I guess we'll smash that first, and then look for clues about <Negacry>.
+1547|"Smash that first"!? As if I'd let you smash my precious statue that casually!
+1548|What could this be? It looks like something important was inside...
+1549|Something important, huh...?\n<Negacry> was sealed inside that.
+1550|When Mayushii peeled off the stickers, she came out... I'm sorry...
+1551|It's not your fault, <Mayuri>, guma!\nYou don't have to say sorry, guma!
+1552|That's right. In fact, it looks like you've given us an important clue.
+1553|An important clue?
+1554|These stickers.\nLet's go back to the Academy for now.
+1555|Whoa! Are you people serious!?\nWhat are you smashing it for, you idiots!!!
+1556|Shut up! I'm not going to let you line up these creepy statues wherever you like!
+1557|But, you know... Mayushii thinks that maybe smashing them is a little mean...
+1558|Now you're talking!\nThat's right! No smashing!
+1559|If we leave them alone, this whole area will be full of creepy statues, you know? We have to clear them away!
+1560|This whole area...? That would be terrible! We do have to clear them away!
+1561|Hey, that was a quick change of heart!?
+1562|<Mayuri>, is that you?\nWhat are you doing in a place like this?
+1563|Oh, <Kurisu> and <Gumako>!\nTutturu♪
+1564|Mayushii and <Rin> are smashing these weird statues!
+1565|And I'm telling you not to smash them after all the trouble we went to putting them here!!!
+1566|I see. So you're the ones who put these weird statues here. Then we'll help smash them, too!
+1567|Got it, guma!
+1568|You'll give us a hand? That's a big help. Thank you. Now, let's clear away this oversized trash!
+1569|I'm telling you, don't smash them! Hey, listen to me!!!
+1570|We won't forgive you for this! If you don't want to get hurt, you'd better hurry home!
+1571|Who's going home!? You're the one who'd better watch out! I'm going to smash every last one of these ugly statues!
+1572|You're so cool, <Rin>!
+1573|Gumako can't let herself be outdone, guma! She'll do her best, guma!
+1574|By the way, didn't you two come here for some other reason? Is that all right?
+1575|We came to uncover the {Negacry Army}'s secrets. This is all part of it, so don't worry.
+1576|<Negacry>... That's the one Mayushii brought back to life... I did something terrible...
+1577|You brought <Negacry> back to life...!? Wh-What do you mean, <Mayuri>!?
+1578|<Mayuri> was tricked!\nShe didn't do anything wrong.\nShe has nothing to feel bad about.
+1579|What happened, guma?\nGumako wants to hear all about it, guma.
+1580|All right...
+1581|So the {Negacry Army} took over <Dead Master>'s body, and she's the one who brought <Negacry> back, guma!
+1582|I'm curious about the thing <Negacry> was sealed in... If we examine it, we might learn something.
+1583|Could you take us to the place where <Negacry> came back to life?
+1584|It would be my pleasure. As long as you don't mind smashing some shoddy statues along the way.
+1585|Someone who looks just like the statues came out, guma!?
+1586|Yes! Those are statues of ME! One of the {Negacry Army's Big Four}! Statues of the great <Bisteri>!
+1587|I take my eyes off you for one second, and you go on a rampage! Statues aren't for smashing, they're for WORSHIPPING!!!
+1588|You've got to be kidding me! Who would worship something this creepy!?
+1589|Being creepy is what makes them good! When you look at them and feel yucky, Lady <Negacry> will be pleased!
+1590|Gumako thinks that statues made to make everyone feel bad are no good at all, guma!
+1591|I'm not asking for your opinion!\nJust shut up and do as I say!
+1592|Not a chance, of course!
+1593|Well, do you understand now? We're not going to do what you tell us.
+1594|Then, for a start...\nShall we smash that statue?
+1595|Kyiiii!!!\nLike hell I'll let you do that!!!
+1596|She still wants to fight, guma!\nWhat do we do, guma!?
+1597|<Mayuri>, try pushing that pillar there.
+1598|The pillar?\nLike this?
+1599|Everybody, get back!
+1600|What is it, all of a sudden!?
+1601|What's this!? Got cold feet? It's too late for me to forgive you now!
+1602|Huh!?\nWhat?\nWhat's going on?
+1603|Uwaaah!!?\nMy statueeee!!!\nWait for meeeeeeee!!!!!
+1604|She went rolling away...\nMayushii is so surprised.
+1605|It was a question of balance. Though that cleared things up more neatly than I expected.
+1606|Bravo.\nThat was beautifully done.
+1607|Thanks. All right, next let's look for clues about <Negacry>.
+1608|Got it, guma!
+1609|It's certainly worth looking into.\nI'll help too.
+1610|Maybe we can help too.\nRight, <Fate>?
+1611|Yeah.\nLet's look into it together.
+1612|Let me see, too. The patterns on the stickers seem to mean something.
+1613|They look like spells. Maybe the stickers are all linked together...
+1614|<Yuki>, you help them look into it, too.
+1615|Acknowledged.
+1616|Now then, let's leave the boring work to them. Shall we go and meet <Negacry>?
+1617|Go and meet her? Did you find out where she is, guma?
+1618|It seems the {Negacry Army} has taken over the {Temple} and made it their base. So she's probably there...
+1619|So that's where the enemy's boss is, too.
+1620|So we're going to go get a look at the boss's face for now... is that it? Sounds like fun.
+1621|Hweeeh... I'm scared...
+1622|I wonder if <Dead Master> is at the {Temple} too...
+1623|It seems that someone close to <Negacry> has taken over her body, so most likely...
+1624|We can't leave her like that... I have to hurry and rescue her...!
+1625|Wait, <Black★Rock Shooter>!\nIt's dangerous to go alone, guma!
+1626|Let us go after her!
+1627|Now, give back <Dead Master>'s body, like you promised!
+1628|Very well. I was just about getting tired of this body anyway.
+1629|What do you think you're doing!?
+1630|Everyone...!
+1631|Storming the enemy's stronghold while we were still analyzing the stickers... How reckless can you be!?
+1632|Well, that's...\nUm, I'm sorry...
+1633|But now that we're here, you have nothing to worry about!
+1634|We figured out the secret of those stickers. We know how to fight the {Negacry Army}!
+1635|Really!? That's amazing!
+1636|How to fight us...?\nHeh, heh heh... How amusing...
+1637|Don't get cocky, you little brats! I'm gonna teach you a lesson, right now!
+1638|Even if you all come at me at once, you can't beat MEEE!
+1639|H-Her personality completely changed!
+1640|We'll never lose to someone who enjoys giving other people trouble!
+1641|That's enough.
+1642|I love the mysterious atmosphere in this {Temple}...
+1643|Don't you think so too?
+1644|Do you know about {Warding Cologne}? If you use it, monsters won't come near you.
+1645|Where... could the exit be...?\nI kept on warping, and now I'm all confused...
+1646|Excuse me!\nIs <Dead Master> here? If you're here, please come out!
+1647|Wow!\nMayushii will call her too!\n<Dead Master>!
+1648|Who the heck are you!?\nYou're too loud!
+1649|We came to have you free our friends, the ones you've been possessing and controlling.
+1650|Oh, that's a good one! Did you think we'd free your friends if you just came marching in through the front door?
+1651|You people enjoy doing things others hate, so you won't free them no matter how we ask, right?
+1652|So I just thought the best thing would be to come and see you openly.
+1653|I see.\nThere is some logic to that.
+1654|All right, then!\nWe'll beat you up and take control of your minds.
+1655|That should make your friends even angrier! Uheeheeheehee!
+1656|If you won't tell me where <Dead Master> is, then I'll just have to find her myself!
+1657|To think you were able to get this far in... Are you that strong, or are our defenses that weak? Either way, it's a problem.
+1658|<Dead Master>...!
+1659|It's been a while, <Mayuri>.\nI'm glad you look well.
+1660|...
+1661|It would be a problem if you kept on rampaging and upset Lady <Negacry>, so I will take you on.
+1662|So you won't free <Dead Master>'s body unless we fight...?
+1663|That's not right. To be exact, if you fight me and manage to win, I'll free this body.
+1664|Now, come at me.\nBefore I change my mind!
+1665|Then...\nhere I come!!!
+1666|That's the person who tricked Mayushii...
+1667|Ugh...\nUuugh...
+1668|Are you okay, <Dead Master>?
+1669|Huh...?\nI'm fine, thank you...\nBut, how can I put it... I feel like I was having a bad dream...
+1670|I didn't need that body anymore, so I thought it'd be more fun to have it fight you and return it all battered... Didn't you like that?
+1671|You used <Dead Master>'s body to fight us, just for something like that...!?
+1672|There, now you're making a funny face. Heh heh heh heh heh...
+1673|I'll never forgive you...!\nApologize to <Dead Master>!
+1674|I haven't had enough fun yet, either. Now I'm going to make you cry for real...!
+1675|Ah! That's...!
+1676|So that's <Negacry>...!
+1677|M-My deepest apologies, Lady <Negacry>. I will dispose of this lot at once...!
+1678|Ugh!?
+1679|Didn't you hear me? I'm telling you to keep your hands off them, <Kokurei>.
+1680|My... deepest... apologies...
+1681|Attacking your own comrade...!\nYou call yourself a leader...?
+1682|We finally have some lively ones here. It would be a waste to crush them now. Let me have a little more fun.
+1683|As you wish...
+1684|W-Wait...!\nThere are things I want to ask you. Like where you came from, and what you want to do...
+1685|And why you do things that give everyone trouble...
+1686|Because I hate it.\nIt pisses me off when anyone other than me is smiling.
+1687|So I want to wipe the smiles off every living thing in every world. That's all there is to it.
+1688|Every smile...!?\nJust because you don't like them...!?
+1689|I can feel it, the waves of anger...! Good, that's the way. Get angrier! Hate me more! Resent me more!
+1690|If you don't like what I am, then reject me with everything you've got! We'll continue after that.
+1691|I'll be waiting deeper inside.\nKeep me entertained.\nI'm expecting a lot from you.
+1692|Steal every smile...? What does she think will happen to this world if she does that!?
+1693|You're right. This world is supported by the Power of Smiles, after all... There's no telling what terrible things could happen.
+1694|She was so calm... Maybe <Negacry> is planning something really outrageous...
+1695|It's no problem. We have a trump card too. The {special item} we made by analyzing those stickers.
+1696|Then we have nothing to hesitate about.
+1697|All riiight, let's go!\nTo <Negacry>!
+1698|It seems this is no time for me to be resting. I have to do what I can, too...!
+1699|To protect this world, we have to make <Negacry> be a good kid, guma!
+1700|What's this? Only [NUM SYS_PTY] of you made it this far?
+1701|That's it, that's it.\nThat's how it should be...!
+1702|All of us are against your way of thinking. And yet you seem awfully calm about it.
+1703|If you're bluffing, you'd better stop. We've got something special up our sleeve.
+1704|You have a chance to win. You have hope. And every one of you came here believing in that. Good. Very good.
+1705|This is the perfect situation!
+1706|Can you still say that after you see this?
+1707|Th-That's...!
+1708|We made it by analyzing the stickers that sealed <Negacry>. It's an item for fighting the {Negacry Army}.
+1709|Kh...\nWhat a troublesome thing...
+1710|Come on, now.\nThis isn't the time to get down.
+1711|Get angry! Hate me!\nAnd then throw it all at me!
+1712|That's how you plan to steal the smiles from us, right? Isn't that a bit too corny?
+1713|If we fight you, it'll be to protect everyone's smiles, which support this world.
+1714|It won't be because of anger or hatred!
+1715|True enough... If you had given in to anger here, I was going to fight you and break your spirits.
+1716|But if you're still babbling about protecting smiles at this point, you're trash that can't be allowed to exist.
+1717|And that makes you perfect for being wiped out, along with this whole detestable world!
+1718|Along with this whole world...!?\nAre you serious?
+1719|Did you know? This world isn't just supported by the {Power of Smiles}. It was CREATED by the {Power of Smiles}!
+1720|Created?\nWhat do you mean by that!?
+1721|Exactly what I said. The {Power of Smiles} flows into this {Temple} from the outside.
+1722|And that power gives form to everything in this world!
+1723|From the outside, into this {Temple}...? If this place is connected to somewhere, that must be...!
+1724|It has to be the world where the {God of Smiles} lives, guma...!
+1725|We will not let you go there!\n<Illyasviel>! The sealing item!
+1726|I won't let you!
+1727|Then we're setting out.\nTo steal every smile there is.
+1728|All for Lady <Negacry>'s smile!
+1729|That's right... I'm the only one in the world who needs to be smiling...
+1730|They're gone...\nThey're gone, guma...
+1731|No...\nWhat should we...
+1732|What should we dooo, gumaaaaaaaa!!?
+1733|Keh keh keh!\nI won't let you go any further!
+1734|Ah!\nIt's him...!
+1735|One of the {Negacry Army}'s Big Four, <Barizogarn>, is here!
+1736|Ah! Now I remember!\nYou're the one who possessed the <Statue of Smiles>!
+1737|Long time no see, guma!
+1738|That's a face I'd hoped I'd never have to see again.
+1739|Do you plan to get in our way again?
+1740|Just as you were hoping, I'm gonna get in your way with everything I've got!
+1741|Like I'd let you get to Lady <Negacry> that easily!
+1742|Now I'm gonna make up for all my past failureeeees!!!
+1743|Probably impossible.
+1744|Damn iiit!\nI lost agaaain!!!\nTime to make a run for it again!!!
+1745|His escapes are as splendid as ever.
+1746|Don't you ever come back!
+1747|You can come back as many times as you like! There's no way that I would ever lose!
+1748|Now that nobody's in our way, let's hurry on ahead!
+1749|If we could avoid fighting, I'd rather do that.
+1750|We have not fought because we enjoy it.
+1751|Do you intend to fight, too?
+1752|I came all this way because I wanted to talk with Negacry...
+1753|If we can avoid fighting you, I'd like to do that.
+1754|We did not come here in order to fight.
+1755|I'm not here to fight.\nI just came to stop you.
+1756|You're raring to fight, aren't you?\nSo we do have to settle this?
+1757|It's not like I came all this way just to fight you.
+1758|So you do want to fight, guma? Won't you stop doing such mean things, guma?
+1759|None
+1760|If we can get by without fighting, that'd be the best thing.
+1761|If someone won't listen to reason, force is the only way.
+1762|I see, so you like to use brute force too.
+1763|You're raring to go yourself. How insufferably hot-blooded.
+1764|I could never do that...!
+1765|That is impossible.
+1766|I'm afraid that's out of the question.
+1767|I can't do that.
+1768|Impossible. I won't.
+1769|That is not possible.
+1770|Agree to that!?
+1771|No can do.
+1772|That's asking the impossible.
+1773|Gumako can't do that, guma...
+1774|Agree!? In your dreams!
+1775|That is not possible for me.
+1776|I-I could never...!
+1777|Sorry, no can do.
+1778|Of course I can't do that!
+1779|Well, that's impossible.
+1780|Like I'd listen to that!
+1781|There's no way I could do that.
+1782|Agree to that...?
+1783|Do you think I would?
+1784|I could never do such a thing...!
+1785|Next up is MEEE!
+1786|Ah! You're...!
+1787|Yes! One of the {Negacry Army}'s Big Four, Bisteri!
+1788|You're the one who was possessing <Illya>...!
+1789|Tutturu♪\nMayushii remembers you.\nYou're the weird statue person.
+1790|You just never learn, do you?
+1791|You're as consistently creepy as ever.
+1792|Now that I'm here, I won't let you get past so easily.
+1793|I'll get in your way so much that you'll regret wrecking my precious statues from the bottom of your hearts!
+1794|I have no idea what you mean, but you possessed <Illya>, and I will never forgive you for that!
+1795|I've been dying to see you... I'm going to pay you back in full for doing as you pleased with my body!
+1796|Kyiiii!!!\nI lost agaaain!!!\nWhat is going oooon!!?
+1797|It's about time you admitted that you're weak.
+1798|If you don't understand, shall we beat you up one more time?
+1799|Kh...!\nI'll let you off with this much for today! So there!
+1800|Talk about a lazy excuse.
+1801|Ah!\nHey, don't you go giving everyone any more trouble!
+1802|What was THAT? She took over my body, and that's all she had? I'm deeply disappointed.
+1803|Let's pull ourselves together and keep going!
+1804|You people are late!\nI got tired of waitin'!
+1805|Ah! I've seen that person before!
+1806|One of the {Negacry Army}'s Big Four, the great <Isekotz>, is back from the depths of hell to get in your way!!!
+1807|You're the one who was possessing <Black Gold Saw>!
+1808|You really didn't have to come back.
+1809|I was once called the boss! I'll send you lot back to the entrance in the blink of an eye!!!
+1810|Did he want to be the boss because he was only Big Four class?
+1811|You look well. I'm so happy you came back. Now you're going to be properly punished for toying with my body.
+1812|If you're not possessing anyone, then I can fight you with everything I've got, too!
+1813|How's that?\nWe win!
+1814|There's no way I could lose!\nNo way in hell!!!
+1815|He says it as if he had never lost before.
+1816|Maybe he's forgotten that he lost to us.
+1817|Damn it!\nI refuse to believe that I lost!
+1818|Ah...!\nHe ran away.
+1819|You can come back any time.\nWhen you do, I'll take you down again.
+1820|Tutturu♪\nMayushii and friends will keep on going!
+1821|Okay, everyone!\nEyes on meee!
+1822|Hweeeh!?\nWh-Wh-What is it?
+1823|One of the {Negacry Army}'s Big Four, <Papkina>, has come to get in your way!
+1824|You didn't have to come!
+1825|You are the scoundrel who tried to cut down the {Sacred Tree}!
+1826|<Fate> beat you so badly, and you still haven't learned your lesson.
+1827|I'm not gonna lose that easily this time! I'm gonna beat you to a pulp!
+1828|Shut up, shut up, shut up!\nWe'll just turn the tables on you again!
+1829|This time, I won't let you do as you please!
+1830|We did it!\nWe win again!
+1831|No waaay! I can't believe I lost again! I'm so shocked!
+1832|She was all talk.
+1833|You can't stop us.
+1834|Aw... I'm not in the mood anymore... I'm going home...
+1835|You don't have to come back!
+1836|Then let us move on!
+1837|A seal, huh? It's true, I did slip up in the last space-time.
+1838|The last space-time...! I knew it! You're life-forms from another world!
+1839|Another world? We are energy life-forms, {Egoisters}. To us, almost all worlds are seen as being connected.
+1840|And so far, to me, every one of them is equally worthless.
+1841|I don't really understand, but I'm scared...
+1842|Come to think of it, how did you people get outside, <Kokurei>?
+1843|When we crash-landed in this world, the {exile pod} was wrecked. But you, Lady <Negacry>, were sealed separately and remained trapped...
+1844|{Exile pod}. Criminals banished from their world.
+1845|That seal was something we could not touch, so we used the natives to set you free.
+1846|By natives, does she mean Mayushii...?
+1847|She means me, actually...\nI'm sorry, {Mayuri}...
+1848|How could I forgive a world like that? A world created by the {Power of Smiles}!? You think I could ever accept it!!?
+1849|Its very existence is an eyesore!!! So I've decided to stop the flow of the {Power of Smiles} and wipe this world out!
+1850|You could never do that...!
+1851|That's it... Yes...! Keep clinging to hope like that until the very end...!
+1852|I won't allow trash like you to give in to despair here. Struggle! Until the very end! Entertain me!!!
+1853|Damn it...!\nWhat kind of a monster is she...!?
+1854|Then first, I'll shatter your first hope. By leaving this world.
+1855|Steal every smile...!
+1856|Correct! Then the supply of the {Power of Smiles} will be cut off, and this garbage world will vanish!
+1857|Even if the flow of power stops, the worlds will still be connected, so I'll come back to see it. To see this world vanish.
+1858|And to see all of you in despair!
+1859|That's strange...\nWhere did it go...?
+1860|The {Negacry Army} crossed space and time in order to wipe out this world.
+1861|Will the Nendoroids be able to save the world?
+1862|It's a crisis, a crisis, a crisis for the world, guma!!! But Gumako has nooo idea what to do, gumaaaaa!!!
+1863|Let me tell you one thing.
+1864|The {Temple} is not a playground. Running wild and screaming are strictly forbidden.
+1865|If you understand, could you be quiet? I can't even drink my tea in peace.
+1866|The question is where we should pray.
+1867|We are going to open a path to another world, so we must find the place where the Power of Smiles is strongest.
+1868|Then, wouldn't that be this {Temple}?
+1869|<Negacry> did say that the Power of Smiles flows into this {Temple}.
+1870|...Then it's gotta be the {Altar}!\nLet's go take a look!
+1871|<Marisa Kirisame>, <Remilia Scarlet> and <Reimu Hakurei> joined the party!
+1872|Oh, that's right, guma! Gumako is sorry for being so loud, guma.
+1873|No, you're not! We were fighting bad guys who are trying to wipe out this world! We weren't playing around!
+1874|And who are YOU people!?
+1875|Calmly drinking tea in a {Temple} that's been taken over by the enemy... I'm so amazed I'm at a loss for words!
+1876|What a philosophical question.\nIf you mean my name, it's <Reimu Hakurei>.
+1877|I'm <Marisa Kirisame>!\nAnd we were eatin' snacks, too!\nGot a problem with that!?
+1878|It's not a problem, but having tea while surrounded by monsters is kind of amazing...
+1879|I don't think this is the time for us to be chatting away so calmly either.
+1880|Oh, that's right, guma!\nAt this rate, this world is going to vanish, guma!!!!!!
+1881|I keep hearing alarming words like "enemy" and "the end of the world." Are you some kind of girls-who-cried-wolf brigade?
+1882|If you mean like the boy who cried wolf, then no. The world really is in danger.
+1883|So you did have a reason to make a fuss. Let's hear the details.
+1884|Come on! You were hidin' from us that you were fightin' guys like that!?
+1885|We weren't really hiding it...
+1886|So we have to stop this {Negacry Army}, but you don't know how to go after them.
+1887|That's right. If this goes on, not just this world, but the world that's been sending us the Power of Smiles will be in trouble too...
+1888|I'm sorry...\nIt's all because Mayushii opened that box...
+1889|No...\nIf my body hadn't been taken over...
+1890|If you put it that way, it all started because those guys came to this world in the first place. You two don't need to feel bad.
+1891|What we need to think about now is beating them! The penalty for negative thinking is {10 laps around the Temple}!
+1892|Why don't you just pray?
+1893|About the negative thinking?
+1894|Pray? That's it!\nI almost overlooked it!
+1895|From the look of you, you've come up with something good.
+1896|I just remembered something. The {Holy Stone}. The {Sacred Tree}. The power of this world that granted our wishes!
+1897|I get it...! If this world was created by the Power of Smiles, like <Negacry> said, it might grant our wishes the way they did!
+1898|To convey our feelings to the world...
+1899|The worlds are connected by the Power of Smiles. I think it could even open a path for us.
+1900|I don't really understand, but I'm glad it looks like things will work out.
+1901|Thank goodness♪
+1902|Let's all pray that we can go after the {Negacry Army}, guma!
+1903|It's ME doing the praying, so my wish had better be granted, no matter what!
+1904|Where do you get all that confidence? I wish you'd share some of it with me...
+1905|It'll be okay. If we all join forces, it's sure to work!

@@ -1,0 +1,241 @@
+1300|In that case, I'm all for it!\nSo, what kind of cake was it?
+1301|It was a cake with lots and lots of whipped cream, and on top was a special fruit... the {Sacred Fruit}!
+1302|The {Sacred Fruit}...?\nI can see why you'd want a taste.
+1303|I know, right!?
+1304|When I heard about it from <Illya>, I couldn't hold myself back. Do you understand how I felt!?
+1305|You must not actually eat it.
+1306|Ugh...! I'm sorry...\nA-Anyway, I'm going to go to the {Sacred Tree} now!
+1307|I'll go with you.
+1308|I know her body had been taken over, but I was horrible to <Illya>, so I want to apologize too...
+1309|In that case, I'll come as well.
+1310|I want you all to get things ready for making the cake. That way, the cake will be done sooner, right?
+1311|<Louise>...\nI see. Understood!
+1312|What a racket. To be shouting so loudly, some historic event must have taken place. What was it?
+1313|You're... What are you doing in a place like this...?
+1314|I'm the one asking the questions.\nNot you.
+1315|Besides, it's none of your concern what sort of games I, <Remilia Scarlet>, choose to play here.
+1316|<Sakura Matou> joined the party!
+1317|<Sakura> went in there!?\nBy herself!?
+1318|That's right.\nWe have to catch up and nab her, fast!
+1319|You are right. I do not like the word "nab," but let us hurry.
+1320|Um...! With that {Negacry Army} wandering around, we should probably be a little more careful...
+1321|If you know about us, then that makes things quick!
+1322|Whoa, there they are!
+1323|I don't know what you came here for, but we'll do everything we can to get in your way!
+1324|And we will do everything we can to remove you!
+1325|Ah! That's...!
+1326|I've found you, <Sakura Matou>!\nYou're under arrest!
+1327|No, she is not!\nWhat's the matter, <Sakura>? Why did you run away?
+1328|<Rider>... I never thought that even you would turn against me. To be honest, I'm a little shocked...
+1329|What do you mean? What on earth are you talking about?
+1330|Can we save the details for later and go back to the Academy for now? It's dangerous around here...
+1331|So that's your plan! You're going to force me to apologize to <Illya>! I won't fall for such an obvious trick!
+1332|Anyway! I won't take orders from you! If I'm going to apologize, I'll do it when I'm ready, so please leave me alone!
+1333|What's wrong, <Sakura>...!?\nPlease calm down...!
+1334|I've got it! You're being controlled by one of those monsters!
+1335|No...!\n<Sakura>'s body has been taken over...!?
+1336|I-Is that... really it...?
+1337|Ummm...? I have no idea what YOU'RE talking about...
+1338|Those people are trying to do something horrible to me!
+1339|Don't tell me this is a fight. How unbelievable. Would you please do it somewhere else?
+1340|I've got it! You're being controlled by one of those monsters too!
+1341|Wh-What are you talking about?\nI don't follow you at all.
+1342|Haaah... Oh, well. If that's how it is, I guess we have no choice but to fight.
+1343|Understood!\nTo rescue <Sakura>!
+1344|I don't quite understand, but it seems I have been challenged to a fight. Very well. I'll take you on.
+1345|How did it come to this...!? But now that it has, there's no turning back!
+1346|Now, come out of <Sakura>'s body!\nYou cowardly {Negacry Army}!
+1347|Come out...?\nSeriously, what are you talking about?
+1348|Huh...? Wait, don't tell me nothing's changed with <Remilia> either.
+1349|What must come out to satisfy you? The screws you have lost from your heads, perhaps?
+1350|Did we get the wrong idea!?
+1351|Then, <Sakura>, why did you go and run away?
+1352|You really didn't chase after me because <Illya> asked you to...?
+1353|No, <Illya> did not ask us to... Wait, <Sakura>. Did you do something to <Illya>?
+1354|Huh!?\nWell, um...
+1355|Don't tell me <Illya> didn't collapse from hunger, but because <Sakura> attacked her, or something...!
+1356|N-No!!!\nI just sneaked a bite of her food!
+1357|Sneaked a bite!?
+1358|Huh!? Well...
+1359|I happened to find a cake that <Illya> had hidden, so I had one little taste, and it was so delicious that before I knew it...
+1360|I'd eaten the whole thing.
+1361|That's not sneaking a bite anymore!
+1362|And you thought she'd found out and you were being chased. What a huge misunderstanding...
+1363|But you said she'd collapsed from hunger, so I thought it was my fault...
+1364|So I was dragged into something as ridiculous as that... It was so unexpected that I'm actually surprised.
+1365|I-I'm sorry...!
+1366|I have no wish to hear any more about sneaking bites, so if you feel bad about it, please hurry up and go somewhere else.
+1367|Y-Yes, of course!
+1368|And that's what happened.\nI'm sorry for causing such a fuss.
+1369|<Illya> had a meal and went back to sleep, so she's all right now.
+1370|Then when <Illya> wakes up, you just have to say sorry and make up, guma.
+1371|Hang on a sec. <Illya> still hasn't noticed, right? That her cake got eaten. In that case--
+1372|I get it... We just have to have the same cake ready before <Illya> wakes up!
+1373|Isn't that kind of cheating?
+1374|You're right. It certainly is cheating. But I'm going to make it!
+1375|I'll make the same cake, and then I'll apologize to <Illya> properly!
+1376|Good for you, <Sakura>.
+1377|Then <Gumako>, <Haruhi>, <Yuki>, and also <Black★Rock Shooter>, please help me.
+1378|Leave it to me! I'll use all my skills to make something incredible!
+1379|Acknowledged.
+1380|I'm a little worried about this... I'd better keep an eye on them...
+1381|Hm? What?\nIs something wrong?
+1382|All right, let's get going!
+1383|Thank you, <Louise>.
+1384|With the help of the Nendoroids who had stayed at the Academy, the special cake was completed and presented to <Illya>.
+1385|I sneaked a bite of your cake, and...\nUm...
+1386|...\nI'm sorry.
+1387|Do you think you can be forgiven just by apologizing!? I was saving that cake! Nothing can take its place!
+1388|<Illya>...
+1389|...is what I'd like to say. But after everyone's done all this for me, I can't not forgive you, can I?
+1390|And so, after eating the cake and taking a break, they all set out for the {Holy Stone} once more, to remove the graffiti at the Academy.
+1391|It seems I caused you a lot of trouble, so I'll go get the {Holy Stone}.
+1392|I'll go too. I caused trouble for you at the {Sacred Tree}.
+1393|Please allow me to accompany you as well. I would like to repay you for the delicious cake.
+1394|Well, now that you've said that, I have no choice but to go too...
+1395|Then let's go, all four of us!
+1396|<Kurisu Makise>, <Illyasviel>, <Fate>, <Saber> and <Mikuru Asahina> joined the party!
+1397|The {Sacred Tree} is just ahead. Um, where are <Saber> and <Makise>...?
+1398|Please stop this, <Fate>!
+1399|<Fate>...?\nDid she just say <Fate>...!?
+1400|...
+1401|And so they all prayed to the {Sacred Tree} together, and succeeded in getting the delicious fruit that <Sakura> wanted.
+1402|All right, let's get to the {Sacred Tree} quickly and get that fruit!
+1403|Yes.\nI'm counting on you, <Louise>.
+1404|The {Negacry Army} is probably around here too, so let's be careful.
+1405|Hweeeeh!\nPlease, somebody help meee!
+1406|...And no sooner do you say it than there's trouble!
+1407|Hweh...\nThank you so much.
+1408|What were you doing here?
+1409|Hweh? Me? I came to protect the {Sacred Tree} from the {Negacry Army}, but one thing led to another and I ended up in a pinch...
+1410|They're after the {Sacred Tree}!?\nThat's terrible! We have to hurry!
+1411|But isn't the {Sacred Tree} just like the {Holy Stone}? Bad people shouldn't even be able to touch it, right?
+1412|Well, the {Negacry Army} brought along a really strong helper...!
+1413|A helper?\nWhat do you mean?
+1414|Maybe someone's body is being controlled again...
+1415|A-Anyway, <Saber> and the others are in a pinch...! Please, can you help them?
+1416|Don't worry. We have business with the {Sacred Tree} too. Come on, let's hurry!
+1417|Aah! The {Sacred Tree}!
+1418|Please! Stop this, <Fate>!
+1419|Hweeeeh! Are you all right? <Saber>! <Makise>!
+1420|I am sorry...! To think that I would let my guard down... At this rate, the {Sacred Tree} will...!
+1421|That girl... She's possessed by the {Negacry Army}... I can't forgive this...!
+1422|<Fate>...! I'll turn you back to normal right away, so hang on just a little longer!
+1423|You went and brought your comrades along? Then I guess I have to take you on...
+1424|You're wrong! We're not comrades! We're friends! Give <Fate> back to us!
+1425|We won't let you do as you please any longer, {Negacry Army}!
+1426|I lost agaaain...! I finally got my place in the {Big Four} back, and now Lady <Negacry>'s gonna scold me!
+1427|S-Something came out! Was that girl possessing her!?
+1428|She's the one who tried to cut down the {Sacred Tree} before!
+1429|Once was not enough, so you came back a second time...! How persistent can you be!?
+1430|It's all for Lady <Negacry>! <Papkina> is such a hard worker, you know!
+1431|Are you okay, <Fate>!?
+1432|Yeah... Thank you... I'm a little dazed... but I'm okay...
+1433|Oh, come ooon! Why do you always get in my way!? You're so annoying!
+1434|You're not the only one who's angry...!
+1435|Heeey! That was dangerous!
+1436|I'm not in the mood anymore.\nI'm going home!
+1437|<Fate>!\nHang in there!
+1438|I'm sorry...\nLet me rest a little...
+1439|<Fate> is really something, isn't she? Let's carry her back to the Academy.
+1440|Oh! Before that, we have to get the {Sacred Fruit}. We're supposed to pray for it, right?
+1441|So you came to gather the {Sacred Fruit}. Then allow us to help you.
+1442|Good idea. Let's all pray together. And then let's all go home together.
+1443|Thank you, everyone.\nThis cake looks delicious.\nLet's eat it together.
+1444|Yay!\nIt's a making-up cake, guma!
+1445|Truly!?\nThen I shall help myself!
+1446|That was fast!
+1447|If we're not careful, she'll eat the whole thing.
+1448|Come to think of it, she's been waiting an awfully long time for cake.
+1449|I helped make this cake, so I guarantee it tastes great! <Mikuru>, tea, please.
+1450|Ah, okaaay!
+1451|...
+1452|I'm glad you were forgiven, <Sakura>.
+1453|Thank you.\nIt's all because of everyone's help.
+1454|I'm so glad <Illya> is feeling better too, aren't you, <Louise>?
+1455|I-It's not like I did my best for her or anything...
+1456|Let's eat together, <Fate>. It's really sweet, and it'll cheer you up.
+1457|You're right.\nI'll have some.
+1458|I'll bring you a piece.
+1459|Oh, you live in this manor, right?
+1460|We're finally done fixin' the whole {Elevator}!
+1461|Now you should be able to go up to the {3rd Floor}, so go take a look.
+1462|...Say, there sure are a lot more people in this manor now. Yep! It's nice and lively!
+1463|Well, if anything else breaks, just give us a call!
+1464|The {Elevator} has been repaired. You can now go to the {3rd Floor}!
+1465|Hey, you lot over there!
+1466|Wh-What is it?\nHah! Could it be that you are...
+1467|Possessed by the {Negacry Army}?
+1468|I get it. Say no more. You lot are like that too, right? You've gone all funny.
+1469|Hey!?\nNo, we haven't. You're mistaken!
+1470|All right.\nI'll bring you back to your senses!
+1471|She doesn't listen to people.
+1472|Come on! You lot weren't actin' funny after all!? You've gotta tell me that kind of thing first!
+1473|We did tell you! You're the one who didn't listen!
+1474|She has left...
+1475|What was with that girl...?
+1476|Let's hurry on.
+1477|So this is the {Holy Stone}. Should we break it and take it home?
+1478|Wait. This is a crystallization of the Power of Smiles that supports this world.
+1479|There's no need to physically break it.
+1480|That's right. First, you accept the Power of Smiles. Then you tell it your wish...
+1481|It is the same as praying to the {Sacred Tree}. So if we wish to remove the graffiti that will not come off...
+1482|The {Holy Stone} should answer us... by changing its own form...
+1483|It's true!\nIts shape changed!
+1484|A holy rubber... No, I suppose it'd be an {Eraser Stone}.
+1485|With this holy {Eraser Stone}, we should be able to erase any graffiti.
+1486|Then let us hurry back to the Academy!
+1487|It seems that the {Negacry Army} is still lurking around here.
+1488|That's good to hear. It looks like I'll get to blow off some steam for having my body taken over.
+1489|That's a slightly scary way to put it.
+1490|Enough chatting. Let's hurry and get the {Holy Stone}.
+1491|You are right. Let us go!
+1492|It won't open...\nIt seems to be locked.
+1493|Hello!\nWelcome to {Nendoro Academy}!
+1494|Your outfit is lovely!\nI wish I could wear something like that.
+1495|Hello!
+1496|So we finally have the {Holy E}! Let's try erasing that graffiti over there!
+1497|We went to all the trouble of getting it, so don't give it a weird nickname.
+1498|Then let us try erasing it.\nRub, rub...
+1499|Wow! It came right off!\nIt's a huge success!
+1500|Then let's all go and erase the graffiti!
+1501|I wish something interesting would happen. Like a mysterious incident...!
+1502|When you get worked up, it shows in your body! It's like, you know... you're overflowing with power!!!
+1503|Huh? You don't get what I'm saying? What I mean is, your feelings can make you stronger!
+1504|Good kids shouldn't swing their rulers around, okay? But... there are people who do it... It's dangerous, you know!
+1505|Hello! It's another lovely day today! How are you? I'm fine!
+1506|My sixth sense is whispering to me that today's fortune is the worst...!
+1507|She says she just tripped on the stairs. I think she's more clumsy than unlucky...
+1508|I'm hungry... When I'm this hungry... I can't concentrate on studying...
+1509|Do you know about the {Energy Capsule}? If you use it when you're tired, it restores your HP.
+1510|W-We did it! It's back! It's smiling again!
+1511|Victory is ours!
+1512|So the case is finally closed.\nIt sure took a while to get here.
+1513|How is it closed!? It's not closed at all! I can't let the scoundrel who possessed my body run free.
+1514|I agree. I want to pay them back in full.
+1515|Hweeeh...\nY-You're scaring me...
+1516|Now all the graffiti is gone, guma! Good work, everybody, guma!
+1517|Now it's just a matter of whether the {Statue of Smiles} is back to normal...
+1518|If it isn't back to normal after all this, somebody's going to pay!
+1519|We all worked so hard. I'm sure it'll be all right.
+1520|Seeing is believing.\nShall we go and check?
+1521|Has the {Statue of Smiles} really returned to normal...?
+1522|Announcing the results.
+1523|We can't just leave the {Negacry Army} alone when they do such horrible things to everyone... is that it?
+1524|That's right. If this goes on, the number of victims will only keep growing.
+1525|In other words, we beat up everyone in the {Negacry Army}!
+1526|I think "everyone" might be going a little too far...
+1527|It seems that the army is led by someone called {Negacry}, so above all, I would like to speak with that person.
+1528|Then why don't we all split up and look for this {Negacry}?
+1529|Got it, guma!\nLet's look for {Negacry}, guma!
+1530|The {Negacry Army}, huh...? We still don't really know what they are. Just who could they be...?
+1531|Come to think of it, Gumako heard that someone saw an {amazing light} in the {cave}, guma.
+1532|Maybe that had something to do with the {Negacry Army} too, guma...
+1533|Hmmm. That's interesting.\nWant to go take a look, <Gumako>?
+1534|Of course Gumako will go, guma!
+1535|So it seems the {Negacry Army} came to this world riding in this box-like thing.
+1536|Came here from where?\nFrom another world!?
+1537|We don't know that yet. What's important now are the stickers that were all over the box.
+1538|They're the stickers that sealed <Negacry> away.
+1539|If we analyze them closely, we might learn a way to make <Negacry>'s army behave.
+1540|Ummm... The place where Gumako heard about the light was around here, guma...

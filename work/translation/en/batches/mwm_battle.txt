@@ -1,0 +1,207 @@
+m77|(...Attack.)
+m78|(Attack start...)
+m79|(Activate...)
+m80|(Execute...)
+m81|(...Finish this.)
+m82|(Release...)
+m83|Here I come!
+m84|I am sorry, but this ends here!
+m85|I will not hold back!
+m86|I see through you!
+m87|Are you prepared!?
+m88|Let's end this.
+m89|(Here I come...)
+m90|(My turn...)
+m91|(Heh heh heh...)
+m92|(I'll take good care of you...)
+m93|(Wait right there...)
+m94|(I'll put you out of your misery...)
+m95|Here I go!
+m96|I'm sorry!
+m97|Nanoha Takamachi, here I go!
+m98|Ready, set, go!
+m99|Please, Raising Heart!
+m100|Try taking this!
+m101|Can you keep up?
+m102|I'm attacking!
+m103|Dodge this if you can!
+m104|As fast as I can!
+m105|Let's go, Bardiche!
+m106|I won't go easy on you...!
+m107|Can you keep up with me?
+m108|Begone.
+m109|Allow me to remove you.
+m110|Let us see what you can do.
+m111|Playtime is over.
+m112|I shall give you despair.
+m113|Here I come!
+m114|Was this how it goes?
+m115|You need some discipline.
+m116|Try taking this!
+m117|I'll show you the power of the Void.
+m118|It's too late to be sorry!
+m119|Hm...
+m120|Yeah...
+m121|Phewww...
+m122|Here I come!
+m123|Take this!
+m124|Can you dodge this?
+m127|How about this?
+m128|Gumako attacks, guma!
+m129|With all my might, guma!
+m130|Time for a spanking, guma!
+m131|Guma guuuma!
+m132|Behold the power of udon, guma!
+m133|Leave it to Gumako, guma!
+m134|You're in my way! In my way!
+m135|What should I do this time?
+m136|Leave it to me!
+m137|Now, the star is here!
+m138|Let's do this with a bang!
+m139|Commencing action.
+m140|...Permission requested.
+m141|Executing.
+m142|Leave it to me.
+m143|Deploying program...
+m144|Command change confirmed...
+m145|H-Here I go!
+m146|Please be nice to me...
+m147|I-I'll do it!
+m148|I hope this is okay...
+m149|P-Please leave it to me!
+m150|I-I'll try to manage somehow.
+m151|Take this!
+m152|Try and take it!
+m153|Here I come!
+m154|Don't mess with me!
+m155|I'll do my best for Fate!
+m156|Don't blame me for what happens!
+m157|I'll give it a try!
+m158|What I can do is...
+m159|Even I can...
+m160|For everyone's sake, too!
+m161|Please leave it to me!
+m162|I'm ready!
+m163|All right!
+m164|What should I do?
+m165|I just had a good idea!
+m166|I'm going for it!
+m167|This one's special!
+m168|I'll get just a little serious.
+m169|You're in my way!
+m170|I'll keep them coming!
+m171|How's this?
+m172|It'll hurt if it hits you.
+m173|Prepare yourself!
+m174|Here I come!
+m175|Don't mess with me!
+m176|You've just gotta attack!
+m177|Shatter where no one can see!
+m178|Here comes a big one!
+m179|Here I go!
+m180|Watch this!
+m181|I'm going to do my best, too.
+m182|LET'S GOOO, lol! ...I mean, here I go!
+m183|Now, will this go well?
+m184|Let's use this!
+m185|I'll do my best.
+m186|I hope I can help.
+m187|Ready, set...!
+m188|Leave it to Mayushii.
+m189|It's Mayushii's turn.
+m190|Can you dodge this?
+m191|Keep me entertained.
+m192|Here I come.
+m193|Now, fear me.
+m194|What will you do?
+m195|I have to do what I can!
+m196|Here I gooo!
+m197|It's my turn!
+m198|Thanks for waiting, everyone♪
+m199|Let's win and have a fun tomorrow!
+m200|Let's go!
+m201|I'll do my best!
+m202|Kikii!
+m203|Moo!
+m204|Oooohhhhh...
+m205|What will you do?
+m206|(I'll take good care of you...)
+m207|...
+m208|...Well, then.
+m209|Silence.
+m210|Let's clean this up.
+m211|Show me your crying face...
+m212|Here I go♪
+m213|Okay, okaaay♪
+m214|I'm gonna punch you♪
+m215|It's my turn♪
+m216|Show me♪ Your crying face♪
+m217|Raaah, here I come!
+m218|So it's my turn!
+m219|My turn!
+m220|I'm gonna make you cry!
+m221|Show me! Your crying face!
+m222|Now, here I come.
+m223|Oh, well...
+m224|I'll play with you.
+m225|This should do for a warm-up.
+m226|Show me your crying face...!
+m227|Now... here I come...!
+m228|I'll destroy you...!
+m229|Oooohhh...!
+m230|You still defy me...!
+m231|Show it to me... your crying face!!
+m232|Keh keh keh keh!
+m233|This one's gonna hurt!
+m234|Ohohoho, here I come!
+m235|Prepare yourself!
+m236|Here I go!
+m237|Here I gooo!
+m125|Es ist gros, Es ist klein
+m126|Anfang
+m2952|Fencer
+m2953|Chain Master
+m2954|Crispy Snack
+m2955|Speedster
+m2956|Farsight
+m2957|All-Out Full Power
+m2958|Emergency Evasion
+m2959|Iron Fist
+m2960|Gunner
+m2961|Hard Hitter
+m2962|Raid
+m2963|Top Form!
+m2964|Chief's Charisma
+m2965|EXP Manipulation
+m2966|Healing Aura
+m2967|Udon Power
+m2968|Assistant's Analysis
+m2969|Tutturu♪
+m2970|Offering Collector
+m2971|Magic User
+m2972|Fate Manipulation
+m2973|Songstress
+m2974|Item Boost
+m2975|Raises the critical rate of Sword skills.
+m2976|Raises the chance of getting a costume when you use a Focus Attack.
+m2977|Restores a little HP to all allies at the end of each turn in battle.
+m2978|More preemptive attacks, no surprise attacks, and running away always works.
+m2979|Raises the accuracy of all allies with every turn that passes in battle.
+m2980|Raises the damage you deal when your HP is low in battle.
+m2981|Raises your Agility when your HP is low in battle.
+m2982|Raises the critical rate of Fist skills.
+m2983|Raises the critical rate of Gun skills.
+m2984|Raises the critical rate of Polearm skills.
+m2985|Raises your Agility while you are in the Full Power! state.
+m2986|Raises the damage you deal while you are in the Full Power! state.
+m2987|Raises all allies' abilities in battle. The amount depends on Haruhi's Mood.
+m2988|Raises the EXP you get after battle.
+m2989|Raises the Crystal recovery of all allies in battle.
+m2990|You take less damage from enemies when your HP is low in battle.
+m2991|Raises the critical rate of all allies with every turn that passes in battle.
+m2992|Raises the chance of getting items after battle.
+m2993|Raises the money you get after battle.
+m2994|Raises the critical rate of Rod skills.
+m2995|Raises all allies' Luck in battle. The amount depends on Remilia's Mood.
+m2996|The Tension gauge fills up faster.
+m2997|Recovery items restore more when used in battle.

@@ -1,0 +1,768 @@
+m1417|Student
+m1418|Policewoman
+m1419|Bunny Girl
+m1420|Nurse
+m1421|Maid
+m1422|Swimsuit
+m1423|Cheerleader
+m1424|Skeleton
+m1425|Black Skull
+m1426|Red Bone
+m1427|Short skirt test
+m1428|Long skirt test
+m1429|Heaviest combination
+m1430|Enemy BRS
+m1431|Enemy Saber
+m1432|Enemy Dead Master
+m1433|Enemy Rider
+m1434|Wild Rabbit
+m1435|Tricky Bunny
+m1436|Mad Killer
+m1437|Four Eyes
+m1438|Wonder Malice
+m1439|White Mage
+m1440|Scarecrow
+m1441|Cursed Doll
+m1442|Guardian
+m1443|Cyclops
+m1444|Balor
+m1445|White Ogre
+m1446|Statue of Smiles
+m1447|Hunter
+m1448|Kunoichi
+m1449|Pirate
+m1450|Matador
+m1451|Major
+m1452|Lt. Colonel
+m1453|Colonel
+m1454|Queen
+m1455|Future Soldier
+m1456|Swim Team Member
+m1457|Amazon
+m1458|Cowgirl
+m1459|Taisho Girl
+m1460|Yukata Girl
+m1461|Caveman
+m1462|???
+m1463|Dancing Girl
+m1464|Carpenter
+m1465|Fake Fate Testarossa
+m1466|Fake Arf
+m1467|Fake Rider
+m1468|Fake Sakura Matou
+m1469|Fake Illya
+m1470|Fake Black Gold Saw
+m1471|Fake Dead Master
+m1472|Fake Marisa Kirisame
+m1473|Fake Remilia Scarlet
+m1474|Doomsday Warrior
+m1475|Guard
+m1476|Pajama Girl
+m1477|Swimsuit Girl
+m1478|Shrine Maiden
+m1479|Nun
+m1480|China Girl
+m1481|Cat-Ear Swimsuit Girl
+m1482|Cook
+m1483|Sushi Chef
+m1484|Santa Girl
+m1485|Samurai
+m1486|Tuxedo Lady
+m1487|Sexy Lady
+m1488|Waitress
+m1489|Agent
+m1490|Racer
+m1491|Racing Lady
+m1492|Sexy Bunny
+m1493|Gothic Girl
+m1494|Cosplay Cop
+m1495|Flight Attendant
+m1496|Young Lady
+m1497|Mask the Maid
+m1498|Fashion Master
+m1499|Fighting King
+m1500|Fighting King's Pupil
+m1501|Cook King
+m1502|Omatsu
+m1503|Otake
+m1504|Oume
+m1505|Manneking
+m1506|Mannekaiser
+m1507|Soldier
+m1508|Hunter
+m1551|Max HP +5%
+m1552|Raises max HP.
+m1553|Max HP +10%
+m1554|Max HP +20%
+m1555|Max HP +30%
+m1556|Max HP +40%
+m1557|Max HP +50%
+m1600|Max HP -5%
+m1601|Lowers max HP.
+m1602|Max HP -10%
+m1603|Max HP -20%
+m1604|Max HP -30%
+m1605|Max HP -40%
+m1606|Max HP -50%
+m1649|All Ailments Halved
+m1650|Halves the chance of getting status ailments.
+m1651|All Ailments Immune
+m1652|Makes you immune to status ailments.
+m1653|All Ailments Doubled
+m1654|Doubles the chance of getting status ailments.
+m1655|Razor Sharp
+m1656|Raises the damage of Sword skills.
+m1657|Dull Blade
+m1658|Lowers the damage of Sword skills.
+m1659|Concentrated Fire
+m1660|Raises the damage of Gun skills.
+m1661|Peashooter
+m1662|Lowers the damage of Gun skills.
+m1663|Mighty Blow
+m1664|Raises the damage of Fist skills.
+m1665|Wimpy Punch
+m1666|Lowers the damage of Fist skills.
+m1667|Witch's Protection
+m1668|Raises the damage of Rod skills.
+m1669|Clumsy Magician
+m1670|Lowers the damage of Rod skills.
+m1671|Godspeed Swing
+m1672|Raises the damage of Polearm skills.
+m1673|Wobbly Swing
+m1674|Lowers the damage of Polearm skills.
+m1675|Sensation
+m1676|Raises mind attack damage and makes it easier to cause status ailments.
+m1677|Daydreamer
+m1678|Lowers mind attack damage and makes it harder to cause status ailments.
+m1680|Raises the critical rate of physical attacks.
+m1684|Lowers the critical rate of physical attacks.
+m1688|Raises the accuracy of physical and mind attacks.
+m1692|Lowers the accuracy of physical and mind attacks.
+m1696|Raises evasion.
+m1700|Lowers evasion.
+m1743|Sage's Memory
+m1744|Raises the EXP you get after battle.
+m1745|All Greek to Me
+m1746|Lowers the EXP you get after battle.
+m1747|Money Luck Up
+m1748|Raises the money you get after battle.
+m1749|Money Luck Down
+m1750|Lowers the money you get after battle.
+m1751|Treasure Hunt
+m1752|Raises the chance of getting items after battle.
+m1753|Wages of Greed
+m1754|Lowers the chance of getting items after battle.
+m1755|MAX Tension
+m1756|The Tension gauge fills up faster.
+m1757|Mood Killer
+m1758|The Tension gauge fills up more slowly.
+m1759|Secret of First Aid
+m1760|Performance Skills restore more HP.
+m1761|Secret of Healing
+m1762|Performance Skills restore more Crystals.
+m1763|Self-Regeneration
+m1764|The character equipped with this recovers a little HP every turn.
+m1765|Hustle!
+m1766|The character equipped with this recovers more Crystals.
+m1767|Strike First
+m1768|Raises the chance of a preemptive attack.
+m1769|High Alert
+m1770|Lowers the chance of a surprise attack.
+m1771|Union Power
+m1772|In battle, raises the Attack, Charm, Defense and Heart of the character equipped with this.
+m1773|Smash Hit
+m1774|In battle, raises accuracy and critical rate, but lowers Attack.
+m1775|Acrobatics
+m1776|In battle, raises evasion, but you take more damage from enemies.
+m1777|Solid Guard
+m1778|In battle, you take less damage when guarding, but your Agility drops.
+m1779|Star of the Show
+m1780|In battle, raises Charm and Heart, but your Agility becomes 1.
+m1781|Description message: to be written by the coordinator.
+m1782|★RockCannon
+m1783|Homura's Gun
+m1784|Maxim Gun
+m1785|Handgun
+m1786|Revolver
+m1787|Laser Gun
+m1788|Toy Gun
+m1789|Dryer Cannon
+m1790|Shotgun
+m1791|Revolver Cannon
+m1792|Revolver Cannon Mk2
+m1793|Revolver Cannon Taboo
+m1794|Inject Gun
+m1795|Inject Gun α
+m1796|Inject Gun Ω
+m1797|Water Pistol
+m1798|Pink Water Pistol
+m1799|Blue Water Pistol
+m1800|Soy Sauce Gun
+m1801|Soy Sauce Gun: Aged
+m1802|Soy Sauce Gun: Supreme
+m1803|Elephant Can: Green
+m1804|Elephant Can: Red
+m1805|Elephant Can: Blue
+m1806|Submachine Gun
+m1807|Submachine Gun G
+m1808|Submachine Gun A
+m1809|Portable Grenade
+m1810|Portable Grenade O
+m1811|Portable Grenade B
+m1812|Buster Grenade
+m1813|Black★Rock Shooter's own cannon. It fires 20 rocks a second.
+m1814|A large-caliber handgun that can rapid-fire magnum rounds.
+m1815|A machine gun developed for fighting large numbers of enemies.
+m1816|The simplest kind of automatic pistol. Ease of use is one of its selling points.
+m1817|A large-caliber handgun with outstanding power.
+m1818|A gun that fires lasers. The technology behind it is a trade secret...
+m1819|It looks like a toy, but it's a real gun that can even fire beams.
+m1820|A modified hair dryer. Its heat goes from scorching to a gentle warmth that's kind to hair.
+m1821|A shotgun that shows its true worth at point-blank range. Handle with care.
+m1822|A rapid-fire grenade launcher, powerful enough to turn the area into scorched earth.
+m1823|A giant syringe-shaped gun. It brings healing and destruction at the same time.
+m1824|A water pistol improved for use as a weapon. Never use it for water play.
+m1825|A strange gun full of soy sauce. An annoying weapon that can blast tofu to bits in an instant.
+m1826|A gun shaped like a watering can. It can also water flowers.
+m1827|A gun that fires at high speed. It overwhelms opponents with its suppressive power.
+m1828|An improved submachine gun that allows for more stable attacks.
+m1829|The latest submachine gun, made from new materials.
+m1830|A portable cannon whose shells explode on impact.
+m1831|A practically illegal grenade launcher that can rapid-fire powerful bombs.
+m1832|Original Style
+m1833|Long and Straight
+m1834|Short Hair
+m1835|Straight Hair
+m1836|Ponytail
+m1837|Double Buns
+m1838|Veil Curls
+m1839|Pigtails
+m1840|Surfer Medium
+m1841|Braids
+m1842|None
+m1843|Twintails
+m1844|Single Bun
+m1845|Enya Hair
+m1846|Kumako Hair
+m1847|Clown Hair
+m1848|Final Boss 1 Hair
+m1849|Final Boss 2 Hair
+m1850|Side Tail
+m1851|Curly Twintails
+m1852|Volume
+m1853|Rings
+m1854|Woven Braid
+m1855|Flipped Ends
+m1856|Go back to the original hairstyle.
+m1857|A hairstyle that gives a pure impression.
+m1858|A hairstyle that gives a lively impression.
+m1859|A hairstyle that gives a mature impression.
+m1860|A hairstyle that suggests a cheerful personality.
+m1861|A hairstyle that suggests a kung fu master.
+m1862|Long hair styled in soft curls.
+m1863|A hairstyle that gives a serious impression.
+m1864|A hairstyle that suggests a gentle personality.
+m1865|A hairstyle that suggests a dependable personality.
+m1866|Madoka's hairstyle
+m1867|A single bun
+m1868|Enya's hairstyle
+m1869|Kumako's hairstyle
+m1870|The clown's hairstyle
+m1871|Final Boss 1's hairstyle
+m1872|Final Boss 2's hairstyle
+m1873|A hairstyle that brings out your cuteness.
+m1874|A hairstyle that gives a graceful impression.
+m1875|A hairstyle that expresses softness.
+m1876|A hairstyle that gives a mysterious impression.
+m1877|A hairstyle that gives a calm impression.
+m1878|A hairstyle that gives an active impression.
+m1879|Energy Capsule
+m1880|Energy Capsule X
+m1881|Energy Capsule SP
+m1882|Energy Bottle
+m1883|Energy Bottle EX
+m1884|Heart Cookie
+m1885|Heart Cookie SP
+m1886|Miracle Udon
+m1887|Revival Chocolate
+m1888|Super Revival Choc.
+m1889|Orange Drop
+m1890|Strawberry Drop
+m1891|Lemon Drop
+m1892|Pineapple Drop
+m1893|Mint Drop
+m1894|Miracle Drop
+m1895|Mighty Arm Cracker
+m1896|Beauty Cracker
+m1897|Iron Wall Cracker
+m1898|Swift Wind Cracker
+m1899|Spirit Cracker
+m1900|Fortune Cracker
+m1901|Critical Cracker
+m1902|Mind's Eye Cracker
+m1903|Dodge Cracker
+m1904|Body Pill
+m1905|Strength Pill
+m1906|Beauty Pill
+m1907|Guard Pill
+m1908|Speed Pill
+m1909|Heart Pill
+m1910|Luck Pill
+m1911|Mood Pudding
+m1912|Mood Mousse
+m1913|Mood Bavarois
+m1914|Mood Jelly
+m1915|Warding Cologne
+m1916|Luring Cologne
+m1917|Migratory Charm
+m1918|Haze Stone
+m1919|Lucky Card
+m1920|Knowledge Card
+m1921|Student ID
+m1922|Pendant
+m1923|Oni Horn
+m1924|Umami Mushroom
+m1925|Star Key
+m1926|Golden Pencil
+m1927|Silver Apple Seed
+m1928|Star Emerald
+m1929|Ancient Earthenware
+m1930|Rainbow Swallowtail
+m1931|Key Card
+m1932|Power Stone
+m1933|Mysterious Treasure
+m1934|Book of Matsu
+m1935|Book of Take
+m1936|Book of Ume
+m1937|A capsule that perks you up a little.\nRestores a little HP to one ally.
+m1938|A capsule that perks you up.\nRestores some HP to one ally.
+m1939|A capsule that really perks you up.\nRestores a lot of HP to one ally.
+m1940|A drink that perks you up.\nRestores some HP to all allies.
+m1941|A drink that really perks you up.\nFully restores the HP of all allies.
+m1942|A cookie that fills you with energy.\nRestores 1 Crystal to one ally.
+m1943|A cookie that really fills you with energy. Restores 3 Crystals to one ally.
+m1944|Noodles, broth, toppings: it's all perfect. Fully restores the HP of one ally and restores 3 Crystals.
+m1945|A cake by the best pastry chef in town.\nRevives one ally from KO.
+m1946|A cake by the best pastry chef in the world. Revives one ally from KO and fully restores their HP.
+m1947|An orange-flavored drop that cures one ally's Anger.
+m1948|A strawberry-flavored drop that cures one ally's Crying.
+m1949|A lemon-flavored drop that cures one ally's Sleep.
+m1950|A pineapple-flavored drop that cures one ally's Ear Ringing.
+m1951|A mint-flavored drop that cures one ally's Shock.
+m1952|A drop with all sorts of flavors that cures all of one ally's status ailments.
+m1953|A cracker that fills you with strength.\nRaises one ally's Attack during battle.
+m1954|A cracker that makes you pretty.\nRaises one ally's Charm during battle.
+m1955|A cracker that makes you sturdy.\nRaises one ally's Defense during battle.
+m1956|A cracker that makes you run faster.\nRaises one ally's Agility during battle.
+m1957|A cracker that calms your heart.\nRaises one ally's Heart during battle.
+m1958|A cracker that improves your fortune.\nRaises one ally's Luck during battle.
+m1959|A cracker that helps you concentrate. Raises one ally's critical rate during battle.
+m1960|A cracker that sharpens your mind.\nRaises one ally's accuracy during battle.
+m1961|A cracker that lets you see the enemy's moves. Raises one ally's evasion during battle.
+m1962|A medicine that builds stamina.\nRaises one ally's max HP.
+m1963|A medicine that builds strength.\nRaises one ally's Strength.
+m1964|A medicine that makes you cuter.\nRaises one ally's Cuteness.
+m1965|A medicine that makes you sturdy.\nRaises one ally's Toughness.
+m1966|A medicine that makes you feel lighter.\nRaises one ally's Agility.
+m1967|A medicine that calms your heart.\nRaises one ally's Heart.
+m1968|A medicine that improves your fortune.\nRaises one ally's Luck.
+m1969|A sweet with an appealing mild flavor.\nImproves one ally's Mood a little.
+m1970|A sweet with an appealing smooth flavor.\nImproves one ally's Mood somewhat.
+m1971|A sweet that melts in your mouth.\nImproves one ally's Mood quite a bit.
+m1972|A sweet with an appealing fresh flavor.\nImproves one ally's Mood a whole lot.
+m1973|A perfume that wards off evil.\nYou won't run into enemies for a while.
+m1974|A perfume that attracts evil. You'll run into enemies more often for a while.
+m1975|Takes you to the dungeon entrance in an instant. Always carry at least one on a journey.
+m1976|A strange stone that lets you escape safely from battle. Beware, though: it doesn't work on some enemies.
+m1977|A very welcome card that doubles the money you get after battle.
+m1978|A card that's everything you could wish for. Doubles the EXP you get after battle.
+m1979|A Nendoro Academy student ID.
+m1980|An accessory with an eye-catching red jewel.
+m1981|They say that drinking it as an infusion cures illness.
+m1982|A legendary mushroom with 100 times the umami of ordinary mushrooms.
+m1983|A key marked with a star.
+m1984|A pencil made of pure gold. It's for display and can't actually be used.
+m1985|A seed of the legendary fruit, the Silver Apple.
+m1986|A star-shaped emerald. A jewel born from the life force of the forest.
+m1987|Earthenware said to have been used by an ancient civilization.
+m1988|A butterfly as valuable as a jewel. Its color changes depending on the angle you look from.
+m1989|A key card needed to enter the room where the hideout is.
+m1990|A legendary jewel said to exist in some other dimension.
+m1991|A jewel the pirates have that gives off a suspicious light.
+m1992|A book of secrets held by Omatsu, the sexy kunoichi.
+m1993|A book of secrets held by Otake, the tomboy kunoichi.
+m1994|A book of secrets held by Oume, the cool kunoichi.
+m2117|Bare Hands
+m2118|Nail
+m2119|Double Dragon
+m2120|Drill Gloves
+m2121|Big Fist
+m2122|Puppet Hand
+m2123|Iron Claw
+m2124|Horn Fist
+m2125|Spiky Gloves
+m2126|Red Gloves
+m2127|Blue Gloves
+m2128|Black Gloves
+m2129|Pom-Poms
+m2130|Red Pom-Poms
+m2131|Blue Pom-Poms
+m2132|White Cat Paws
+m2133|Red Cat Paws
+m2134|Green Cat Paws
+m2135|Donut Gloves
+m2136|Donut Gloves: Yellow
+m2137|Donut Gloves: Black
+m2138|Clothespin
+m2139|Clothespin: Pink
+m2140|Clothespin: Green
+m2141|Adarga
+m2142|Golden Adarga
+m2143|Jet-Black Adarga
+m2144|Daruma Gloves: Hope
+m2145|Daruma Gloves: Pray
+m2146|Daruma Gloves: Wish
+m2147|Pumpkin Gloves
+m2148|Fists with nothing equipped.
+m2149|Rider's own weapon, designed above all for stabbing.
+m2150|Gauntlets modeled on twin dragons, used by a kung fu master.
+m2151|Drill-shaped gloves that combine piercing power with romance.
+m2152|Fist-shaped gloves. You can throw punches as if you were a giant.
+m2153|Doll-shaped gauntlets. They'll keep you company when you're lonely.
+m2154|Gauntlets with sharp iron claws. Don't scratch glass with them, it annoys the neighbors.
+m2155|A fighting weapon modeled on animal horns. It stabs with the full force of your punch.
+m2156|A slightly dangerous fighting weapon that can smash rocks to bits with one blow.
+m2157|A must for boxers. They protect your fists from the impact of your punches.
+m2158|They look soft at first glance, but these pom-poms were modified for combat.
+m2159|A fighting weapon modeled on cat paws. Getting hit by those squishy pads feels kind of nice?
+m2160|Big donuts to wear on your hands. An all-purpose weapon, good for punching and for eating.
+m2161|Big donuts to wear on your hands. An all-purpose weapon, good for punching and for eating. (Cream)
+m2162|Big donuts to wear on your hands. An all-purpose weapon, good for punching and for eating. (Chocolate)
+m2163|A giant clothespin weapon. It does a lot more than hurt if you get pinched.
+m2164|A weapon created by foreign soldiers. It combines the features of a gauntlet and a dagger.
+m2165|Gloves that look like they bring good luck. Pray for victory as you land your punch.
+m2166|Pumpkin-shaped gloves that hide their power behind their cuteness.
+m2526|DeadScythe
+m2527|Bardiche
+m2528|Spear the Gungnir
+m2529|Halberd
+m2530|Oni's Iron Club
+m2531|10t Hammer
+m2532|Ear Pick
+m2533|Electric Guitar
+m2534|Green Dragon Glaive
+m2535|Glittering Hammer
+m2536|Road Sign
+m2537|Squeaky Hammer
+m2538|Squeaky Hammer: Blue
+m2539|Plush Snake
+m2540|Plush Red Snake
+m2541|Plush Black Snake
+m2542|Toothbrush: Soft
+m2543|Toothbrush: Medium
+m2544|Toothbrush: Hard
+m2545|Pink Deck Brush
+m2546|Green Deck Brush
+m2547|Red Deck Brush
+m2548|Club (Statue)
+m2549|Naginata
+m2550|Yamabushi Naginata
+m2551|Yaksha Naginata
+m2552|Staff
+m2553|Hardwood Staff
+m2554|Spirit Tree Staff
+m2555|Trident
+m2556|Trident: Silver
+m2557|Trident: Purple
+m2558|Doppel DeadScythe
+m2559|Doppel Bardiche
+m2560|Dead Master's own scythe, able to mow down several enemies at once.
+m2561|Fate's own Intelligent Device. It specializes in close combat.
+m2562|Remilia's weapon. They say that victory is certain over any army this spear is pointed at.
+m2563|A spear and an axe in one. The perfect pole weapon, with a use for every situation.
+m2564|This is what an oni is all about! It's a little heavy, but its power is outstanding.
+m2565|A giant hammer marked "10t." Whether it really weighs 10 tons is unknown.
+m2566|A big souvenir ear pick. It's made of hard wood, so you can also swing it like a staff.
+m2567|An instrument that plays all sorts of sounds. Swing it around and liven up the fight!
+m2568|A weapon loved by a warlord of old. Master it, and being a match for a thousand is no dream.
+m2569|Isekotz's favorite hammer. It looks like gold, but it's easy to swing around.
+m2570|A sign that was standing somewhere and, for some reason, became a weapon just as it was...
+m2571|A hammer that looks like a toy. But it has plenty of power.
+m2572|A plush polearm. Get fooled by its looks and you'll be in for a world of hurt.
+m2573|A big toothbrush with soft bristles. For those with weak gums.
+m2574|A big toothbrush with medium bristles. If in doubt, use this one.
+m2575|A big toothbrush with hard bristles. For those who want to really scrub off stains.
+m2576|A very clean weapon. You can fight while scrubbing the floor.
+m2577|A Japanese polearm. Even those without much strength can deal a powerful blow.
+m2578|A miraculous naginata carried by the yamabushi, who undergo harsh training in the mountains.
+m2579|A naginata once owned by a fierce god who laid waste to many lands.
+m2580|A stick weapon made from rounded wood. Martial arts masters handle it with ease.
+m2581|A staff made of hardwood, which makes it stronger and more powerful.
+m2582|A staff made from a spirit tree. They say that it grants its user sacred power.
+m2583|A three-pronged spear said to have been a favorite of the god of the sea.
+m2584|Doppel Dead Master's DeadScythe.
+m2585|Doppel Fate's Bardiche.
+m2586|Raising Heart
+m2587|Magical Baton
+m2588|Purification Rod
+m2589|Pointing Stick
+m2590|Ladle
+m2591|Magical Girl Wand
+m2592|Three-Color Dango
+m2593|Tactician's Feather Fan
+m2594|Smiley Mace
+m2595|Shrine Bells
+m2596|Strawberry Candy
+m2597|Soda Candy
+m2598|Melon Candy
+m2599|Magic Rod: Beginner
+m2600|Magic Rod: Master
+m2601|Magic Rod: Veteran
+m2602|Pink Mic
+m2603|Blue Mic
+m2604|Yellow Mic
+m2605|Pencil Rod
+m2606|Pencil Rod: Blue
+m2607|Pencil Rod: Black
+m2608|Red Mushroom
+m2609|Blue Mushroom
+m2610|Green Mushroom
+m2611|Star Rod
+m2612|Blue Star Rod
+m2613|Black Star Rod
+m2614|Skull Wand
+m2615|Skull Wand: Purple
+m2616|Skull Wand: Red
+m2617|Magic Broom
+m2618|Doppel Magic Broom
+m2619|Nanoha's own Intelligent Device. It specializes in bombardment magic.
+m2620|Louise's own wand. She needs it to heighten her magic and concentration.
+m2621|Reimu's own purification rod. It has the power to heighten spiritual energy.
+m2622|A stick with a big finger on it. With this, it's obvious at a glance what you're pointing at.
+m2623|A kitchen tool made into a weapon. One of the things every traveling cook wants to have.
+m2624|A magical girl's classic weapon. The power of love amplifies its magic.
+m2625|Giant three-color dango. Chewy outside and packed with bean paste, they make your mouth water.
+m2626|A fan favored by a tactician of old, who is said to have controlled the wind with it at will.
+m2627|A weapon said to have been used by clergy who worshipped the God of Smiles.
+m2628|Bells that shrine maidens use when dancing for the gods. They drive off evil and purify.
+m2629|A candy-shaped rod. It tastes like strawberry when you lick it!?
+m2630|A candy-shaped rod. It tastes like soda when you lick it!?
+m2631|A candy-shaped rod. It tastes like melon when you lick it!?
+m2632|A rod for beginners at magic. Handy for learning to control your magical power.
+m2633|A rod for advanced magic users. Strong magical power also dwells in its orb.
+m2634|A favorite rod of sages who have mastered magic.
+m2635|The mic that idols swear by. Leave the victory song to me!
+m2636|A pencil-shaped rod. Write down what you learn in battle so you don't forget it.
+m2637|A giant mushroom of unknown origin. We don't know what's in it, so don't eat it, however hungry!
+m2638|A rod tipped with a shooting star. Its romantic power amplifies magic.
+m2639|A rod tipped with a creepy skull. They say it's always used in weird rituals.
+m2640|Marisa's own broom. The perfect item for any witch!
+m2641|Doppel Marisa's magic broom.
+m2642|Triple Burst
+m2644|Point-Blank Shot
+m2645|Wild Shots
+m2647|Beehive Shot
+m2648|Rush Out
+m2649|Dash Kick Combo
+m2650|Grand Slam
+m2652|All or Nothing
+m2653|Insult
+m2655|Blow a Raspberry
+m2657|Blow a Kiss
+m2659|Seductive Pose
+m2660|Cheer
+m2662|Pray
+m2664|Shoulder Rub
+m2666|Bodywork
+m2667|Quick Stir-Fry
+m2669|Slow-Cooked Stew
+m2671|Pop Song
+m2673|Idol Song
+m2675|Up-Tempo Dance
+m2677|Wriggling Dance
+m2679|Twirling Dance
+m2681|Heartwarming Dance
+m2683|Rousing Dance
+m2684|Footwork Dance
+m2686|Icy Stare
+m2688|Tactical Coaching
+m2690|Clean-Up
+m2692|Present
+m2694|Present (Dark)
+m2696|Leadership
+m2698|Lion Combo
+m2699|Gale Dance
+m2700|Dragon Rising
+m2701|Calamity Storm
+m2702|Swing Hit
+m2704|Magic Rod
+m2706|Tornado Spin
+m2708|Holy Cross
+m2710|★RockShoot
+m2711|Blade★Cannon
+m2712|Excalibur
+m2713|Avalon
+m2714|DeadPain
+m2716|Axel Shooter
+m2717|Starlight Breaker
+m2718|Plasma Lancer
+m2719|Thunder Fall
+m2720|Dark Dance
+m2721|Explosion
+m2722|Zero's Awakening
+m2724|ChainSaw
+m2726|Gandr
+m2727|Jeweled Sword Zelretch
+m2728|Twin Crimson Wings
+m2729|Condemnation
+m2730|Barrier Break
+m2731|Energy Udon
+m2733|Gumako Typhoon
+m2735|Magical Shoot
+m2736|Evil-Banishing Flash
+m2737|Time Control
+m2738|Spirit Sign "Fantasy Seal"
+m2739|"Fantasy Nature"
+m2740|Love Sign "Master Spark"
+m2741|Divine Spear "Spear the Gungnir"
+m2743|Mass Bombardment
+m2744|Kokurei Missile
+m2746|Megaton★Halloween
+m2748|Magical Circus
+m2750|Fire Sword Flamberge
+m2752|Flame Circle Prometheus
+m2754|Scorching Gaze
+m2755|Phantom of Destruction
+m2757|Home Cooking
+m2758|Mystic Eyes
+m2760|Brigade Chief's Orders
+m2762|Going My Way
+m2764|Data Manipulation
+m2766|Mikuru Beam
+m2767|Future Gadget #3
+m2769|Future Gadget #4
+m2771|Sewing
+m2773|Princess Live
+m2775|Sword Slash
+m2776|Thrust Charge
+m2777|Sonic Boom Cross
+m2778|Sword Spirit Flash
+m2780|Force Strike
+m2781|Absolute Cannon
+m2782|Combo Sign "Yin-Yang Starmine"
+m2783|Fraulein Attack
+m2785|Super Cheer
+m2787|Heartwarming Cooking
+m2789|Full Magic Release
+m2643|Deals HP damage to one enemy.
+m2646|Deals HP damage to one enemy. May lower its critical rate.
+m2651|Deals HP damage to one enemy. May lower its Heart.
+m2654|Deals mind damage to one enemy. May cause Ear Ringing.
+m2656|Deals mind damage to one enemy.
+m2658|Deals mind damage to one enemy. May make it Lovestruck.
+m2661|Makes one ally Attacker Motivated.
+m2663|Revives one ally Attacker from KO.
+m2665|Restores one ally's Crystals.
+m2668|Restores one ally Attacker's HP.
+m2670|Restores one ally Attacker's Crystals.
+m2672|Restores the HP of all ally Attackers.
+m2674|Deals mind damage to one enemy. May cause Sleep.
+m2676|Deals mind damage to one enemy. May lower its Attack (or Charm).
+m2678|Raises one ally Attacker's Agility.
+m2680|Raises one ally Attacker's evasion.
+m2682|Raises one ally Attacker's Defense.
+m2685|Raises one ally's Attack (or Charm).
+m2687|Deals mind damage to one enemy. May make it Timid.
+m2689|Raises one ally Attacker's accuracy and critical rate.
+m2691|Restores one ally Attacker's Crystals and cures status ailments.
+m2693|Restores one ally Attacker's Crystals and makes them Motivated.
+m2695|Deals mind damage to one enemy. May cause Shock.
+m2697|Raises one ally Attacker's Attack and Agility.
+m2703|Deals HP damage to one enemy. May lower its evasion.
+m2705|Deals HP damage to one enemy. May lower its Attack.
+m2707|Deals HP damage to one enemy. May lower its Agility.
+m2709|Deals HP damage to one enemy. May lower its Defense.
+m2715|Deals HP damage to one enemy. May cause Ear Ringing.
+m2723|Deals HP damage to one enemy. May lower its accuracy.
+m2725|Deals HP damage to one enemy. May cause Crying.
+m2732|Restores one ally's HP.
+m2734|Deals HP damage to all enemies.
+m2742|Deals HP damage to one enemy. May cause Sleep.
+m2745|Deals HP damage to all enemies. May cause Ear Ringing.
+m2747|Deals HP damage to all enemies. May cause Shock.
+m2749|Deals HP damage to one enemy. May cause Anger.
+m2751|Deals HP damage to one enemy and cancels its parameter boosts.
+m2753|Deals HP damage to all enemies. May make them Timid.
+m2756|Deals HP damage to all enemies. May cause Crying.
+m2759|Deals mind damage to one enemy. May cause Crying.
+m2761|Raises one ally's Heart and Luck.
+m2763|Raises the Attack and Defense of all ally Attackers.
+m2765|Raises one ally's Attack (or Charm), Agility and Heart.
+m2768|Deals mind damage to one enemy and cancels its parameter boosts.
+m2770|Deals mind damage to all enemies. May lower their accuracy and evasion.
+m2772|Raises one ally Attacker's Defense, Agility and evasion.
+m2774|Restores the Crystals of all ally Attackers and makes them Motivated.
+m2779|Deals HP damage to one enemy. May cause Shock.
+m2784|Deals HP damage to all enemies. May lower their Heart and Luck.
+m2786|Restores one ally Attacker's HP and Crystals, and raises their Agility and Luck.
+m2788|Restores the HP of all ally Attackers, cures their status ailments and revives them from KO.
+m2790|Deals HP damage to one enemy. May lower its Attack, Defense and Agility.
+m2791|BlackBlade
+m2792|Excalibur
+m2793|KingSaw
+m2794|Zelretch
+m2795|Bamboo Sword
+m2796|Bone Blade
+m2797|Sword of Light
+m2798|Heavy Axe
+m2799|Set Square
+m2800|Seven-Branched Sword
+m2801|Saw Sword
+m2802|Paper Fan
+m2803|Hot-Blooded Paper Fan
+m2804|Glittering Paper Fan
+m2805|Festival Fan: Red
+m2806|Festival Fan: Blue
+m2807|Festival Fan: Yellow
+m2808|Parasol Sword: Green
+m2809|Parasol Sword: Orange
+m2810|Parasol Sword: Purple
+m2811|Fine Blade: Leaf Cutter
+m2812|Cursed Blade: Twilight
+m2813|Spirit Blade: Dawn
+m2814|Claymore
+m2815|Demon Sword Berserk
+m2816|Ancient Blade
+m2817|Rapier
+m2818|Green Rapier
+m2819|Red Rapier
+m2820|Chinese Saber
+m2821|Chinese Saber: Sky
+m2822|Chinese Saber: Heaven
+m2823|Doppel KingSaw
+m2824|Black★Rock Shooter's own katana, known for its keen edge.
+m2825|Saber's own holy sword. It turns magic into "light" and unleashes it as the ultimate slash.
+m2826|Black Gold Saw's own giant sword, able to cut steel in two with one swing.
+m2827|Rin's own jeweled sword, which hides enormous power.
+m2828|A bamboo sword for practice. A craftsman put his soul into it, so it's good for combat too.
+m2829|A weapon made from a giant animal bone. Getting hit with this would do more than just hurt.
+m2830|A sword that makes you feel like... a legendary hero. Glows in seven colors. (2 batteries needed)
+m2831|A battle axe. You look intimidating just holding it.
+m2832|A giant ruler. A handy item you can also use for surveying and studying.
+m2833|A sword with seven blades, said to have been brought to earth by the ancient gods.
+m2834|A weapon made by improving a saw. Good for both combat and weekend carpentry.
+m2835|A paper fan for combat. You can also use it to smack your comedy partner.
+m2836|A paper fan for passionate comebacks. It brings out the best in your comedy partner.
+m2837|A legendary paper fan. One swing stirs up a storm of tears and laughter.
+m2838|A fan for festivals. Fight with this, and your allies' spirits will rise too!?
+m2839|A colorful parasol. Open it, and you'll be the star of the racetrack.
+m2840|A famous blade said to cut falling leaves in two when they merely drift against it.
+m2841|A cursed blade said to be forged from the dark of night. Uncannily sharp, with strange powers.
+m2842|A mystic blade forged as an offering by a clan that worshipped the sun.
+m2843|A greatsword for combat. It's lighter than it looks and easy to handle.
+m2844|A demon sword with a berserker's power. One swing spreads destruction all around.
+m2845|A sword forged with ancient techniques. Its power has not faded, even after countless ages.
+m2846|A slender sword for thrusting. Its refined design is a symbol of the spirit of chivalry.
+m2847|A curved, single-edged sword. Its weight and momentum give it a slash not to be taken lightly.
+m2848|Black Gold Saw (Doppel)'s weapon.
+m2849|A slender sword with ominous power. They say there is nothing it cannot pierce.
