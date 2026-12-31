@@ -1,4 +1,6 @@
-# Coverage of build 0.1.5
+# Coverage of build 0.8.0
+
+0.8.0 is byte for byte the same as test build 0.1.5, so the tests below on earlier builds carry over as described.
 
 ## Translation
 

@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.8.0 - 2026-12-31 (first public release)
+
+- The game is byte for byte the same as test build 0.1.5. Only the version number is new, so saves and test results carry over.
+- Everything in the test builds below is included.
+
 ## 0.1.5 - 2026-12-30 (not released)
 
 - Yellow info boxes (Characters, Equipment, shop) no longer show a short blue line at each side. The menu picture's erased area had cut one row off the box's side pieces; it had also cut the bottom off the L/R button icon.
